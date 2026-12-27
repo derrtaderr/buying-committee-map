@@ -49,3 +49,20 @@ test('a rerun keeps the rep\'s edits and lists what changed', () => {
   assert.deepEqual(m.changes.map((c) => c.kind).sort(), ['missing', 'title']);
 });
 test('the first run has nothing to merge with', () => { const a = load(); assert.equal(mergeRun(null, a), a); });
+test('what the rep typed about someone they added survives research finding them', () => {
+  const old = load(); const fresh = load(); const found = fresh.people[1]; old.people = old.people.filter((p) => p.id !== found.id);
+  old.roles = old.roles.filter((r) => r.personId !== found.id); old.reports = old.reports.filter((r) => r.personId !== found.id && r.managerId !== found.id);
+  old.edits = { ...emptyEdits(), added: [{ id: found.id, name: found.name, title: 'Head of Sales, West' }], people: { [found.id]: { note: 'met in May' } } };
+  const p = view(mergeRun(old, fresh)).people.filter((x) => x.id === found.id);
+  assert.equal(p.length, 1); assert.equal(p[0].title, 'Head of Sales, West'); assert.equal(p[0].note, 'met in May'); assert.ok(p[0].sources.length);
+});
+test('selling something else drops the old part of someone not found again', () => {
+  const old = load(); const id = old.roles[0].personId; const fresh = load(); fresh.selling = 'payroll software';
+  fresh.people = fresh.people.filter((p) => p.id !== id); fresh.roles = fresh.roles.filter((r) => r.personId !== id); fresh.reports = [];
+  assert.deepEqual(view(mergeRun(old, fresh)).roles[id], []);
+  fresh.selling = old.selling; assert.equal(view(mergeRun(old, fresh)).roles[id].length, 1);
+});
+test('someone first found as already gone is not listed as new', () => {
+  const old = load(); const fresh = load(); fresh.people.push({ ...fresh.people[0], id: 'x-y', name: 'X Y', status: 'left', statusReason: 'has left' });
+  assert.deepEqual(mergeRun(old, fresh).changes, []);
+});

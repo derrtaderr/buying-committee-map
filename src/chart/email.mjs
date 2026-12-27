@@ -38,6 +38,11 @@ function parseCsv(text) {
   if (f || rows.at(-1).length) rows.at(-1).push(f); else rows.pop();
   const [head = [], ...body] = rows; return body.map((r) => Object.fromEntries(head.map((h, i) => [h.trim(), r[i] ?? ''])));
 }
+/** Takes out every secret-looking setting on this computer, longest first. */
+function scrub(text, env) {
+  const secrets = Object.entries(env).filter(([k, v]) => /KEY|TOKEN|SECRET|PASS|AUTH/i.test(k) && v && v.length >= 6).map(([, v]) => v).sort((x, y) => y.length - x.length);
+  return secrets.flatMap((s) => [s, encodeURIComponent(s)]).reduce((out, s) => out.split(s).join('[key hidden]'), text ?? '');
+}
 const readRow = (path) => { try { return parseCsv(readFileSync(path, 'utf8'))[0]; } catch { return undefined; } };
 
 function run([cmd, ...before], args, signal) {
@@ -80,6 +85,8 @@ export async function findEmail({ name, domain, command = 'verified-email-finder
     const reason = readRow(join(dir, 'unresolved.csv'))?.reason;
     if (reason) throw new EmailProblem(`${REASONS[reason] ?? `No email was found (${reason}).`}${paid}`);
     const said = err.split('\n').find((l) => l.startsWith('refused:'))?.slice(8).trim() ?? err.trim().split('\n').at(-1);
-    throw new EmailProblem(`The email finder stopped${said ? `: ${said.slice(0, 300)}` : ` with code ${code}.`}${paid}`);
+    // Its words go on a page, so no key from this computer may be in them.
+    const clean = scrub(said, env);
+    throw new EmailProblem(`The email finder stopped${clean ? `: ${clean.slice(0, 300)}` : ` with code ${code}.`}${paid}`);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }

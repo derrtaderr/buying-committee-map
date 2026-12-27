@@ -133,7 +133,7 @@ export function mergeRun(previous, fresh) {
   const at = fresh.generatedAt; const changes = []; const kept = [];
   for (const [id, p] of after) {
     const old = before.get(id);
-    if (!old) changes.push({ at, kind: 'new', personId: id, to: p.title });
+    if (!old) { if (p.status !== 'left') changes.push({ at, kind: 'new', personId: id, to: p.title }); }
     else if (p.status === 'left' && old.status !== 'left') changes.push({ at, kind: 'left', personId: id, from: old.title });
     else if (old.title !== p.title) changes.push({ at, kind: 'title', personId: id, from: old.title, to: p.title });
   }
@@ -147,12 +147,19 @@ export function mergeRun(previous, fresh) {
   // The rep added someone by hand and research has now found them: keep one card, theirs.
   const found = new Set(after.keys());
   const edits = { ...emptyEdits(), ...previous.edits };
+  // What the rep typed about someone they added stays on top of what research found.
+  const typed = {};
+  for (const { id, sources, status, statusReason, ...own } of edits.added) {
+    if (found.has(id)) typed[id] = { ...Object.fromEntries(Object.entries(own).filter(([, v]) => v !== '' && v != null)), ...edits.people[id] };
+  }
+  // A part in the deal depends on what is being sold, so an old part is not carried to a new offer.
+  const sameOffer = previous.selling.trim().toLowerCase() === fresh.selling.trim().toLowerCase();
   return {
     ...fresh,
     people: [...fresh.people, ...kept],
-    roles: [...fresh.roles, ...previous.roles.filter((r) => keptIds.has(r.personId))],
+    roles: [...fresh.roles, ...(sameOffer ? previous.roles.filter((r) => keptIds.has(r.personId)) : [])],
     reports: [...fresh.reports, ...previous.reports.filter((r) => keptIds.has(r.personId) && (keptIds.has(r.managerId) || found.has(r.managerId)))],
     changes: [...changes, ...previous.changes].slice(0, 200),
-    edits: { ...edits, added: edits.added.filter((p) => !found.has(p.id)) },
+    edits: { ...edits, people: { ...edits.people, ...typed }, added: edits.added.filter((p) => !found.has(p.id)) },
   };
 }
