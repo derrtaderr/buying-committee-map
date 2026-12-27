@@ -1,0 +1,94 @@
+{
+  "about": "Cards on a leadership page, and a news page that says who reports to whom.",
+  "company": "Copperline Logistics",
+  "domain": "copperline.example",
+  "selling": "software that helps sales reps research accounts",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://copperline.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://copperline.example/leadership",
+      "file": "leadership.html"
+    },
+    {
+      "url": "https://copperline.example/news",
+      "file": "news.html"
+    },
+    {
+      "url": "https://copperline.example/news/sales-operations",
+      "file": "salesops.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Imani Castellanos",
+        "title": "Chief Executive Officer",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/leadership",
+        "quote": "Imani Castellanos Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Theo Brandvold",
+        "title": "Chief Financial Officer",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/leadership",
+        "quote": "Theo Brandvold Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Renata Solberg",
+        "title": "VP of Sales",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/leadership",
+        "quote": "Renata Solberg VP of Sales",
+        "status": "here"
+      },
+      {
+        "name": "Oskar Nwachukwu",
+        "title": "Head of Information Security",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/leadership",
+        "quote": "Oskar Nwachukwu Head of Information Security",
+        "status": "here"
+      },
+      {
+        "name": "Priyanka Dufresne",
+        "title": "Director of Sales Operations",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/leadership",
+        "quote": "Priyanka Dufresne Director of Sales Operations",
+        "status": "here"
+      },
+      {
+        "name": "Callum Reyes-Ito",
+        "title": "Regional Sales Manager",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/leadership",
+        "quote": "Callum Reyes-Ito Regional Sales Manager",
+        "status": "here"
+      },
+      {
+        "name": "Priyanka Dufresne",
+        "title": "Director of Sales Operations",
+        "company": "Copperline Logistics",
+        "url": "https://copperline.example/news/sales-operations",
+        "quote": "Priyanka Dufresne has joined as Director of Sales Operations",
+        "status": "here"
+      }
+    ],
+    "reports": [
+      {
+        "person": "Priyanka Dufresne",
+        "manager": "Renata Solberg",
+        "url": "https://copperline.example/news/sales-operations",
+        "quote": "Priyanka Dufresne reports to Renata Solberg, VP of Sales"
+      }
+    ]
+  }
+}

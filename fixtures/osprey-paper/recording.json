@@ -1,0 +1,71 @@
+{
+  "about": "Old pages, a page with no date, and one source a day under 12 months old.",
+  "company": "Osprey Paper",
+  "domain": "ospreypaper.example",
+  "selling": "maintenance software for the plant",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://ospreypaper.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://ospreypaper.example/about",
+      "file": "about.html"
+    },
+    {
+      "url": "https://ospreypaper.example/press",
+      "file": "press.html"
+    },
+    {
+      "url": "https://ospreypaper.example/press/2024/coo-appointed",
+      "file": "coo.html"
+    },
+    {
+      "url": "https://ospreypaper.example/press/cfo-named",
+      "file": "cfo.html"
+    },
+    {
+      "url": "https://ospreypaper.example/press/it-chief",
+      "file": "it.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Verity Hollis",
+        "title": "Plant Manager",
+        "company": "Osprey Paper",
+        "url": "https://ospreypaper.example/about",
+        "quote": "Verity Hollis is our Plant Manager",
+        "status": "here"
+      },
+      {
+        "name": "Desmond Achebe-Lund",
+        "title": "Chief Operating Officer",
+        "company": "Osprey Paper",
+        "url": "https://ospreypaper.example/press/2024/coo-appointed",
+        "quote": "appointed Desmond Achebe-Lund as Chief Operating Officer",
+        "status": "here"
+      },
+      {
+        "name": "Colette Bramwell",
+        "title": "Chief Financial Officer",
+        "company": "Osprey Paper",
+        "url": "https://ospreypaper.example/press/cfo-named",
+        "quote": "named Colette Bramwell Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Ruben Iyer",
+        "title": "Chief Information Officer",
+        "company": "Osprey Paper",
+        "url": "https://ospreypaper.example/press/it-chief",
+        "quote": "named Ruben Iyer Chief Information Officer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}

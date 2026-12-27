@@ -1,0 +1,97 @@
+{
+  "about": "A home page that is down, two possible managers, lines that are over or backwards, and an offer the title rules do not know.",
+  "company": "Saltmarsh Foods",
+  "domain": "saltmarsh.example",
+  "selling": "artisanal candles",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://foodradio.example/episodes/88",
+      "title": "Episode 88"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://saltmarsh.example/",
+      "error": "refused the connection"
+    },
+    {
+      "url": "https://saltmarsh.example/team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://foodradio.example/episodes/88",
+      "file": "radio.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Yuki Tarrant",
+        "title": "VP Sales, East",
+        "company": "Saltmarsh Foods",
+        "url": "https://saltmarsh.example/team",
+        "quote": "Yuki Tarrant VP Sales, East",
+        "status": "here"
+      },
+      {
+        "name": "Bogdan Ilves",
+        "title": "VP Sales, West",
+        "company": "Saltmarsh Foods",
+        "url": "https://saltmarsh.example/team",
+        "quote": "Bogdan Ilves VP Sales, West",
+        "status": "here"
+      },
+      {
+        "name": "Pilar Winslow",
+        "title": "Sales Manager",
+        "company": "Saltmarsh Foods",
+        "url": "https://saltmarsh.example/team",
+        "quote": "Pilar Winslow Sales Manager",
+        "status": "here"
+      },
+      {
+        "name": "Aurelio Stagg",
+        "title": "Chief Executive Officer",
+        "company": "Saltmarsh Foods",
+        "url": "https://saltmarsh.example/team",
+        "quote": "Aurelio Stagg Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Femi Garrow",
+        "title": "Director of Happiness",
+        "company": "Saltmarsh Foods",
+        "url": "https://saltmarsh.example/team",
+        "quote": "Femi Garrow Director of Happiness",
+        "status": "here"
+      }
+    ],
+    "reports": [
+      {
+        "person": "Pilar Winslow",
+        "manager": "Bogdan Ilves",
+        "url": "https://foodradio.example/episodes/88",
+        "quote": "Pilar Winslow, who used to report to Bogdan Ilves"
+      },
+      {
+        "person": "Yuki Tarrant",
+        "manager": "Bogdan Ilves",
+        "url": "https://foodradio.example/episodes/88",
+        "quote": "Yuki Tarrant and Bogdan Ilves work closely together"
+      },
+      {
+        "person": "Femi Garrow",
+        "manager": "Aurelio Stagg",
+        "url": "https://foodradio.example/episodes/88",
+        "quote": "Femi Garrow, Director of Happiness at Saltmarsh Foods, reports directly to Aurelio Stagg"
+      },
+      {
+        "person": "Aurelio Stagg",
+        "manager": "Femi Garrow",
+        "url": "https://foodradio.example/episodes/88",
+        "quote": "Femi Garrow, Director of Happiness at Saltmarsh Foods, reports directly to Aurelio Stagg"
+      }
+    ]
+  }
+}

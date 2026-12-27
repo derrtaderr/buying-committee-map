@@ -1,0 +1,36 @@
+{
+  "people": {
+    "bettina-aguirre": [
+      "Managing Director",
+      "current"
+    ],
+    "soren-whitlock": [
+      "Chief Information Security Officer",
+      "current"
+    ],
+    "kiran-oduya": [
+      "IT Director",
+      "check"
+    ]
+  },
+  "roles": {
+    "runs": [
+      "kiran-oduya"
+    ],
+    "decides": [
+      "soren-whitlock"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops",
+    "signs"
+  ],
+  "lines": {},
+  "refused": [
+    "Philippa Drummond-Vale",
+    "Arlo Benedetti",
+    "Noor Castellane",
+    "Ezra Fontaine"
+  ]
+}

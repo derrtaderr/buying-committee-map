@@ -1,0 +1,47 @@
+{
+  "about": "Jobs but no names. The model filled them in anyway.",
+  "company": "Quietwater Utilities",
+  "domain": "quietwater.example",
+  "selling": "customer support software",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://quietwater.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://quietwater.example/leadership",
+      "file": "lead.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Customer Support",
+        "title": "Head of Customer Support",
+        "company": "Quietwater Utilities",
+        "url": "https://quietwater.example/leadership",
+        "quote": "the Head of Customer Support meet residents",
+        "status": "here"
+      },
+      {
+        "name": "Harold Quietwater",
+        "title": "Chief Executive Officer",
+        "company": "Quietwater Utilities",
+        "url": "https://quietwater.example/leadership",
+        "quote": "Our Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Jane Doering",
+        "title": "Chief Executive Officer",
+        "company": "Quietwater Utilities",
+        "url": "https://quietwater.example/leadership",
+        "quote": "Jane Doering, Chief Executive Officer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "about": "A table with two people called Daniel Kestrel, one of whom has left. Rob and Robert are one person.",
+  "company": "Marlow Finch",
+  "domain": "marlowfinch.example",
+  "selling": "expense and invoice tools for finance teams",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://marlowfinch.example/blog/closing-faster",
+      "title": "Closing faster"
+    },
+    {
+      "url": "https://yorklawmoves.example/october",
+      "title": "Law moves"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://marlowfinch.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://marlowfinch.example/people",
+      "file": "people.html"
+    },
+    {
+      "url": "https://marlowfinch.example/blog/closing-faster",
+      "file": "blog.html"
+    },
+    {
+      "url": "https://yorklawmoves.example/october",
+      "file": "law.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Grace Obuya",
+        "title": "Chief Financial Officer",
+        "company": "Marlow Finch",
+        "url": "https://marlowfinch.example/people",
+        "quote": "Grace Obuya Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Daniel Kestrel",
+        "title": "Director of Finance",
+        "company": "Marlow Finch",
+        "url": "https://marlowfinch.example/people",
+        "quote": "Daniel Kestrel Director of Finance Leeds",
+        "status": "here"
+      },
+      {
+        "name": "Daniel Kestrel",
+        "title": "Head of Legal",
+        "company": "Marlow Finch",
+        "url": "https://marlowfinch.example/people",
+        "quote": "Daniel Kestrel Head of Legal York",
+        "status": "here"
+      },
+      {
+        "name": "Rob Tanqueray",
+        "title": "Accounts Payable Manager",
+        "company": "Marlow Finch",
+        "url": "https://marlowfinch.example/people",
+        "quote": "Rob Tanqueray Accounts Payable Manager",
+        "status": "here"
+      },
+      {
+        "name": "Robert Tanqueray",
+        "title": "Accounts Payable Manager",
+        "company": "Marlow Finch",
+        "url": "https://marlowfinch.example/blog/closing-faster",
+        "quote": "Robert Tanqueray, Accounts Payable Manager at Marlow Finch",
+        "status": "here"
+      },
+      {
+        "name": "Daniel Kestrel",
+        "title": "Head of Legal",
+        "company": "Marlow Finch",
+        "url": "https://yorklawmoves.example/october",
+        "quote": "Daniel Kestrel, Head of Legal, has left Marlow Finch",
+        "status": "left"
+      }
+    ],
+    "reports": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "people": {
+    "wendell-achterberg": [
+      "Chief People Officer",
+      "left"
+    ],
+    "marisol-okonjo": [
+      "Payroll Manager",
+      "current"
+    ],
+    "finn-dalgaard": [
+      "VP Finance",
+      "left"
+    ],
+    "lucia-farrow": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "joaquin-marlowe": [
+      "Director of Benefits",
+      "left"
+    ]
+  },
+  "roles": {
+    "runs": [
+      "marisol-okonjo"
+    ],
+    "signs": [
+      "lucia-farrow"
+    ]
+  },
+  "gaps": [
+    "decides",
+    "uses",
+    "stops"
+  ],
+  "lines": {},
+  "refused": [
+    "Ada Lindgren"
+  ]
+}

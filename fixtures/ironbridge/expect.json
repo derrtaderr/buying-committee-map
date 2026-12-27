@@ -1,0 +1,56 @@
+{
+  "people": {
+    "leopold-vance": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "hana-prewitt": [
+      "Chief Revenue Officer",
+      "current"
+    ],
+    "ignatius-boll": [
+      "Chief Procurement Officer",
+      "left"
+    ],
+    "celeste-moreau": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "quentin-abara": [
+      "General Counsel",
+      "check"
+    ]
+  },
+  "roles": {
+    "decides": [
+      "hana-prewitt"
+    ],
+    "stops": [
+      "quentin-abara"
+    ],
+    "signs": [
+      "celeste-moreau"
+    ]
+  },
+  "gaps": [
+    "runs",
+    "uses"
+  ],
+  "lines": {
+    "hana-prewitt": [
+      "leopold-vance",
+      "guess"
+    ],
+    "celeste-moreau": [
+      "leopold-vance",
+      "guess"
+    ],
+    "quentin-abara": [
+      "leopold-vance",
+      "guess"
+    ]
+  },
+  "refused": [
+    "Walter Finch"
+  ]
+}

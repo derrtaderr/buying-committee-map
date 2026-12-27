@@ -1,0 +1,224 @@
+{
+  "about": "Apollo records beside one page: a newer job, a side seat, two current jobs, an old record and records that say too little.",
+  "company": "Fennel Robotics",
+  "domain": "fennel.example",
+  "selling": "data analytics dashboards",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://fennel.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://fennel.example/about-us",
+      "file": "about.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Ximena Halloran",
+        "title": "Chief Technology Officer",
+        "company": "Fennel Robotics",
+        "url": "https://fennel.example/about-us",
+        "quote": "Ximena Halloran, Chief Technology Officer",
+        "status": "here"
+      },
+      {
+        "name": "Per Lindqvist-Adeyemi",
+        "title": "Head of Data",
+        "company": "Fennel Robotics",
+        "url": "https://fennel.example/about-us",
+        "quote": "Per Lindqvist-Adeyemi, Head of Data",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "apollo": [
+    {
+      "first_name": "Per",
+      "last_name": "Lindqvist-Adeyemi",
+      "title": "Chief Data Officer",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o9",
+        "name": "Saltcote Foods",
+        "primary_domain": "saltcote.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics",
+          "organization_id": "o1",
+          "title": "Head of Data",
+          "start_date": "2022-03-01",
+          "end_date": "2026-09-01",
+          "current": false
+        },
+        {
+          "organization_name": "Saltcote Foods",
+          "organization_id": "o9",
+          "title": "Chief Data Officer",
+          "start_date": "2026-09-15",
+          "end_date": null,
+          "current": true
+        }
+      ]
+    },
+    {
+      "first_name": "Cosima",
+      "last_name": "Wray",
+      "title": "Analytics Manager",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o1",
+        "name": "Fennel Robotics",
+        "primary_domain": "fennel.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics Inc.",
+          "organization_id": "o1",
+          "title": "Analytics Manager",
+          "start_date": "2024-01-01",
+          "end_date": null,
+          "current": true
+        },
+        {
+          "organization_name": "Harbor Food Bank",
+          "organization_id": "o7",
+          "title": "Board Member",
+          "start_date": "2025-01-01",
+          "end_date": null,
+          "current": true
+        }
+      ]
+    },
+    {
+      "first_name": "Nils",
+      "last_name": "Okafor",
+      "title": "General Counsel",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o1",
+        "name": "Fennel Robotics",
+        "primary_domain": "fennel.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics",
+          "organization_id": "o1",
+          "title": "General Counsel",
+          "start_date": "2021-05-01",
+          "end_date": null,
+          "current": true
+        },
+        {
+          "organization_name": "Pinebrook Legal",
+          "organization_id": "o8",
+          "title": "Partner",
+          "start_date": "2026-02-01",
+          "end_date": null,
+          "current": true
+        }
+      ]
+    },
+    {
+      "first_name": "Ingrid",
+      "last_name": "Paz",
+      "title": "VP Finance",
+      "last_refreshed_at": "2025-06-01T00:00:00Z",
+      "organization": {
+        "id": "o1",
+        "name": "Fennel Robotics",
+        "primary_domain": "fennel.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics",
+          "organization_id": "o1",
+          "title": "VP Finance",
+          "start_date": "2020-02-01",
+          "end_date": null,
+          "current": true
+        }
+      ]
+    },
+    {
+      "first_name": "Dev",
+      "last_name": "Marchetti",
+      "title": "Data Engineer",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o1",
+        "name": "Fennel Robotics",
+        "primary_domain": "fennel.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics",
+          "organization_id": "o1",
+          "title": "Data Engineer",
+          "start_date": "2019-02-01",
+          "end_date": "2024-02-01",
+          "current": false
+        }
+      ]
+    },
+    {
+      "first_name": "Thin",
+      "last_name": "Record",
+      "title": "Director of IT",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o1",
+        "name": "Fennel Robotics",
+        "primary_domain": "fennel.example"
+      },
+      "employment_history": []
+    },
+    {
+      "first_name": "Hidden",
+      "last_name": "S***n",
+      "title": "Director of IT",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o1",
+        "name": "Fennel Robotics",
+        "primary_domain": "fennel.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics",
+          "organization_id": "o1",
+          "title": "Director of IT",
+          "start_date": "2020-02-01",
+          "end_date": null,
+          "current": true
+        }
+      ]
+    },
+    {
+      "first_name": "Otto",
+      "last_name": "Bell",
+      "title": "CFO",
+      "last_refreshed_at": "2026-11-30T00:00:00Z",
+      "organization": {
+        "id": "o5",
+        "name": "Fennel Robotics Group",
+        "primary_domain": "fennelgroup.example"
+      },
+      "employment_history": [
+        {
+          "organization_name": "Fennel Robotics Group",
+          "organization_id": "o5",
+          "title": "CFO",
+          "start_date": "2020-02-01",
+          "end_date": null,
+          "current": true
+        }
+      ]
+    }
+  ]
+}

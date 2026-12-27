@@ -1,0 +1,48 @@
+{
+  "people": {
+    "grace-obuya": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "daniel-kestrel--finance": [
+      "Director of Finance",
+      "current"
+    ],
+    "daniel-kestrel--legal": [
+      "Head of Legal",
+      "left"
+    ],
+    "rob-tanqueray": [
+      "Accounts Payable Manager",
+      "current"
+    ]
+  },
+  "roles": {
+    "runs": [
+      "daniel-kestrel--finance"
+    ],
+    "decides": [
+      "grace-obuya"
+    ],
+    "uses": [
+      "rob-tanqueray"
+    ],
+    "signs": [
+      "grace-obuya"
+    ]
+  },
+  "gaps": [
+    "stops"
+  ],
+  "lines": {
+    "daniel-kestrel--finance": [
+      "grace-obuya",
+      "guess"
+    ],
+    "rob-tanqueray": [
+      "daniel-kestrel--finance",
+      "guess"
+    ]
+  },
+  "refused": []
+}

@@ -1,0 +1,44 @@
+{
+  "people": {
+    "verity-hollis": [
+      "Plant Manager",
+      "check"
+    ],
+    "desmond-achebe-lund": [
+      "Chief Operating Officer",
+      "check"
+    ],
+    "colette-bramwell": [
+      "Chief Financial Officer",
+      "check"
+    ],
+    "ruben-iyer": [
+      "Chief Information Officer",
+      "current"
+    ]
+  },
+  "roles": {
+    "decides": [
+      "desmond-achebe-lund"
+    ],
+    "runs": [
+      "verity-hollis"
+    ],
+    "stops": [
+      "ruben-iyer"
+    ],
+    "signs": [
+      "colette-bramwell"
+    ]
+  },
+  "gaps": [
+    "uses"
+  ],
+  "lines": {
+    "verity-hollis": [
+      "desmond-achebe-lund",
+      "guess"
+    ]
+  },
+  "refused": []
+}

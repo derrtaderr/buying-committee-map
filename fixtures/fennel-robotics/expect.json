@@ -1,0 +1,49 @@
+{
+  "people": {
+    "ximena-halloran": [
+      "Chief Technology Officer",
+      "current"
+    ],
+    "per-lindqvist-adeyemi": [
+      "Head of Data",
+      "left"
+    ],
+    "cosima-wray": [
+      "Analytics Manager",
+      "current"
+    ],
+    "nils-okafor": [
+      "General Counsel",
+      "check"
+    ],
+    "ingrid-paz": [
+      "VP Finance",
+      "check"
+    ],
+    "dev-marchetti": [
+      "Data Engineer",
+      "left"
+    ]
+  },
+  "roles": {
+    "decides": [
+      "ximena-halloran"
+    ],
+    "runs": [
+      "cosima-wray"
+    ],
+    "stops": [
+      "nils-okafor"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "signs"
+  ],
+  "lines": {},
+  "refused": [
+    "Thin Record",
+    "Hidden S***n",
+    "Otto Bell"
+  ]
+}

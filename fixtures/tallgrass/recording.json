@@ -1,0 +1,96 @@
+{
+  "about": "The team page still lists two people who have gone. The model said a third, a former director, still works there.",
+  "company": "Tallgrass Dental",
+  "domain": "tallgrass.example",
+  "selling": "payroll software for clinics",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://hrwire.example/2026/10/14/moves",
+      "title": "People moves this week"
+    },
+    {
+      "url": "https://ledgerdaily.example/tallgrass-finance",
+      "title": "Tallgrass Dental finance head steps down"
+    },
+    {
+      "url": "https://clinicops.example/interview",
+      "title": "Running payroll for 42 clinics"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://tallgrass.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://tallgrass.example/about/our-team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://hrwire.example/2026/10/14/moves",
+      "file": "moves.html"
+    },
+    {
+      "url": "https://ledgerdaily.example/tallgrass-finance",
+      "file": "finance.html"
+    },
+    {
+      "url": "https://clinicops.example/interview",
+      "file": "interview.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Wendell Achterberg",
+        "title": "Chief People Officer",
+        "company": "Tallgrass Dental",
+        "url": "https://tallgrass.example/about/our-team",
+        "quote": "Wendell Achterberg - Chief People Officer",
+        "status": "here"
+      },
+      {
+        "name": "Marisol Okonjo",
+        "title": "Payroll Manager",
+        "company": "Tallgrass Dental",
+        "url": "https://tallgrass.example/about/our-team",
+        "quote": "Marisol Okonjo – Payroll Manager",
+        "status": "here"
+      },
+      {
+        "name": "Finn Dalgaard",
+        "title": "VP Finance",
+        "company": "Tallgrass Dental",
+        "url": "https://tallgrass.example/about/our-team",
+        "quote": "Finn Dalgaard – VP Finance",
+        "status": "here"
+      },
+      {
+        "name": "Lucia Farrow",
+        "title": "Chief Executive Officer",
+        "company": "Tallgrass Dental",
+        "url": "https://tallgrass.example/about/our-team",
+        "quote": "Lucia Farrow – Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Joaquin Marlowe",
+        "title": "Director of Benefits",
+        "company": "Tallgrass Dental",
+        "url": "https://clinicops.example/interview",
+        "quote": "Joaquin Marlowe, former Director of Benefits at Tallgrass Dental",
+        "status": "here"
+      },
+      {
+        "name": "Ada Lindgren",
+        "title": "CFO",
+        "company": "Bluefen Hospitals",
+        "url": "https://hrwire.example/2026/10/14/moves",
+        "quote": "Ada Lindgren was named CFO of Bluefen Hospitals",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}

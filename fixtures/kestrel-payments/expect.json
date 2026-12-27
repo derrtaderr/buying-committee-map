@@ -1,0 +1,47 @@
+{
+  "people": {
+    "anneke-strand": [
+      "Chief Marketing Officer",
+      "current"
+    ],
+    "tobias-ferreira": [
+      "Marketing Manager",
+      "current"
+    ],
+    "judith-amsel": [
+      "Independent Director",
+      "current"
+    ],
+    "rafael-quist": [
+      "Head of Procurement",
+      "current"
+    ]
+  },
+  "roles": {
+    "decides": [
+      "anneke-strand"
+    ],
+    "runs": [
+      "tobias-ferreira"
+    ],
+    "stops": [
+      "rafael-quist"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "signs"
+  ],
+  "lines": {
+    "tobias-ferreira": [
+      "anneke-strand",
+      "guess"
+    ]
+  },
+  "refused": [
+    "Lorna Pickering",
+    "Gideon Marsh",
+    "Mina Holloway",
+    "Dario Penn"
+  ]
+}

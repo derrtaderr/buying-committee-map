@@ -1,0 +1,45 @@
+{
+  "people": {
+    "jose-maria-tejada": [
+      "VP Engineering & Platform",
+      "current"
+    ],
+    "siobhan-o-dwyer": [
+      "Engineering Manager",
+      "current"
+    ],
+    "bram-van-der-zee": [
+      "Chief Executive Officer",
+      "current"
+    ]
+  },
+  "roles": {
+    "decides": [
+      "jose-maria-tejada"
+    ],
+    "runs": [
+      "siobhan-o-dwyer"
+    ],
+    "signs": [
+      "bram-van-der-zee"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "siobhan-o-dwyer": [
+      "jose-maria-tejada",
+      "guess"
+    ],
+    "jose-maria-tejada": [
+      "bram-van-der-zee",
+      "guess"
+    ]
+  },
+  "refused": [
+    "Tamsin Rowe",
+    "Paolo Greer"
+  ]
+}

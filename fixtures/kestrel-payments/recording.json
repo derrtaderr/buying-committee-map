@@ -1,0 +1,96 @@
+{
+  "about": "Customers quoted on the company's own site, a board seat, and a speaker list with several employers.",
+  "company": "Kestrel Payments",
+  "domain": "kestrelpay.example",
+  "selling": "advertising tools for marketing",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://payforum.example/speakers",
+      "title": "PayForum speakers"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://kestrelpay.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://kestrelpay.example/company",
+      "file": "company.html"
+    },
+    {
+      "url": "https://payforum.example/speakers",
+      "file": "speakers.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Lorna Pickering",
+        "title": "Chief Marketing Officer",
+        "company": "Kestrel Payments",
+        "url": "https://kestrelpay.example/",
+        "quote": "Lorna Pickering, Chief Marketing Officer",
+        "status": "here"
+      },
+      {
+        "name": "Gideon Marsh",
+        "title": "CFO",
+        "company": "Kestrel Payments",
+        "url": "https://kestrelpay.example/",
+        "quote": "Gideon Marsh, CFO",
+        "status": "here"
+      },
+      {
+        "name": "Anneke Strand",
+        "title": "Chief Marketing Officer",
+        "company": "Kestrel Payments",
+        "url": "https://kestrelpay.example/company",
+        "quote": "Anneke Strand Chief Marketing Officer",
+        "status": "here"
+      },
+      {
+        "name": "Tobias Ferreira",
+        "title": "Marketing Manager",
+        "company": "Kestrel Payments",
+        "url": "https://kestrelpay.example/company",
+        "quote": "Tobias Ferreira Marketing Manager",
+        "status": "here"
+      },
+      {
+        "name": "Judith Amsel",
+        "title": "Independent Director",
+        "company": "Kestrel Payments",
+        "url": "https://kestrelpay.example/company",
+        "quote": "Judith Amsel Independent Director",
+        "status": "here"
+      },
+      {
+        "name": "Rafael Quist",
+        "title": "Head of Procurement",
+        "company": "Kestrel Payments",
+        "url": "https://payforum.example/speakers",
+        "quote": "Rafael Quist Head of Procurement Kestrel Payments",
+        "status": "here"
+      },
+      {
+        "name": "Mina Holloway",
+        "title": "General Counsel",
+        "company": "Kestrel Payments",
+        "url": "https://payforum.example/speakers",
+        "quote": "Mina Holloway General Counsel",
+        "status": "here"
+      },
+      {
+        "name": "Dario Penn",
+        "title": "Keynote Speaker",
+        "company": "Kestrel Payments",
+        "url": "https://payforum.example/speakers",
+        "quote": "Dario Penn Keynote Speaker Kestrel Payments",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}

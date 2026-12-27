@@ -1,0 +1,46 @@
+{
+  "people": {
+    "yuki-tarrant": [
+      "VP Sales, East",
+      "current"
+    ],
+    "bogdan-ilves": [
+      "VP Sales, West",
+      "current"
+    ],
+    "pilar-winslow": [
+      "Sales Manager",
+      "current"
+    ],
+    "aurelio-stagg": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "femi-garrow": [
+      "Director of Happiness",
+      "current"
+    ]
+  },
+  "roles": {
+    "signs": [
+      "aurelio-stagg"
+    ]
+  },
+  "gaps": [
+    "runs",
+    "decides",
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "femi-garrow": [
+      "aurelio-stagg",
+      "source"
+    ]
+  },
+  "refused": [
+    "Pilar Winslow reports to Bogdan Ilves",
+    "Yuki Tarrant reports to Bogdan Ilves",
+    "Aurelio Stagg reports to Femi Garrow"
+  ]
+}

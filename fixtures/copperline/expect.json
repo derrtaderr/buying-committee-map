@@ -1,0 +1,65 @@
+{
+  "people": {
+    "imani-castellanos": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "theo-brandvold": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "renata-solberg": [
+      "VP of Sales",
+      "current"
+    ],
+    "oskar-nwachukwu": [
+      "Head of Information Security",
+      "current"
+    ],
+    "priyanka-dufresne": [
+      "Director of Sales Operations",
+      "current"
+    ],
+    "callum-reyes-ito": [
+      "Regional Sales Manager",
+      "current"
+    ]
+  },
+  "roles": {
+    "runs": [
+      "priyanka-dufresne"
+    ],
+    "decides": [
+      "renata-solberg"
+    ],
+    "uses": [
+      "callum-reyes-ito"
+    ],
+    "stops": [
+      "oskar-nwachukwu"
+    ],
+    "signs": [
+      "theo-brandvold"
+    ]
+  },
+  "gaps": [],
+  "lines": {
+    "priyanka-dufresne": [
+      "renata-solberg",
+      "source"
+    ],
+    "renata-solberg": [
+      "imani-castellanos",
+      "guess"
+    ],
+    "theo-brandvold": [
+      "imani-castellanos",
+      "guess"
+    ],
+    "callum-reyes-ito": [
+      "renata-solberg",
+      "guess"
+    ]
+  },
+  "refused": []
+}

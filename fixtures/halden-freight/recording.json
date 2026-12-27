@@ -1,0 +1,88 @@
+{
+  "about": "The parent company's board is on the same page, and a sister company is on the parent's site.",
+  "company": "Halden Freight",
+  "domain": "haldenfreight.example",
+  "selling": "cybersecurity training",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://haldengroup.example/leadership",
+      "title": "Halden Group leadership"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://haldenfreight.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://haldenfreight.example/who-we-are",
+      "file": "who.html"
+    },
+    {
+      "url": "https://haldengroup.example/leadership",
+      "file": "group.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Bettina Aguirre",
+        "title": "Managing Director",
+        "company": "Halden Freight",
+        "url": "https://haldenfreight.example/who-we-are",
+        "quote": "Bettina Aguirre Managing Director",
+        "status": "here"
+      },
+      {
+        "name": "Soren Whitlock",
+        "title": "Chief Information Security Officer",
+        "company": "Halden Freight",
+        "url": "https://haldenfreight.example/who-we-are",
+        "quote": "Soren Whitlock Chief Information Security Officer",
+        "status": "here"
+      },
+      {
+        "name": "Philippa Drummond-Vale",
+        "title": "Group Chief Executive Officer",
+        "company": "Halden Freight",
+        "url": "https://haldenfreight.example/who-we-are",
+        "quote": "Philippa Drummond-Vale Group Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Arlo Benedetti",
+        "title": "Chief Financial Officer",
+        "company": "Halden Freight",
+        "url": "https://haldenfreight.example/who-we-are",
+        "quote": "Arlo Benedetti Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Noor Castellane",
+        "title": "General Counsel",
+        "company": "Halden Freight",
+        "url": "https://haldengroup.example/leadership",
+        "quote": "Noor Castellane, General Counsel",
+        "status": "here"
+      },
+      {
+        "name": "Ezra Fontaine",
+        "title": "Head of IT",
+        "company": "Halden Insurance",
+        "url": "https://haldengroup.example/leadership",
+        "quote": "Ezra Fontaine, Head of IT, Halden Insurance",
+        "status": "here"
+      },
+      {
+        "name": "Kiran Oduya",
+        "title": "IT Director",
+        "company": "Halden Freight",
+        "url": "https://haldengroup.example/leadership",
+        "quote": "Kiran Oduya, IT Director, Halden Freight",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "about": "A plain-text filing: past employers, a promotion, a term that ended, a hire from elsewhere and a retirement to come.",
+  "company": "Ironbridge Materials",
+  "domain": "ironbridge.example",
+  "selling": "sales forecasting software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://filings.example/ironbridge/annual-report-2026",
+      "title": "Ironbridge Materials annual report 2026"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ironbridge.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://filings.example/ironbridge/annual-report-2026",
+      "file": "report.txt",
+      "contentType": "text/plain; charset=utf-8"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Leopold Vance",
+        "title": "Chief Executive Officer",
+        "company": "Ironbridge Materials",
+        "url": "https://filings.example/ironbridge/annual-report-2026",
+        "quote": "Leopold Vance, 58, has been Chief Executive Officer since 2017",
+        "status": "here"
+      },
+      {
+        "name": "Hana Prewitt",
+        "title": "Chief Revenue Officer",
+        "company": "Ironbridge Materials",
+        "url": "https://filings.example/ironbridge/annual-report-2026",
+        "quote": "Hana Prewitt, 49, was promoted to Chief Revenue Officer in 2025",
+        "status": "here"
+      },
+      {
+        "name": "Ignatius Boll",
+        "title": "Chief Procurement Officer",
+        "company": "Ironbridge Materials",
+        "url": "https://filings.example/ironbridge/annual-report-2026",
+        "quote": "Ignatius Boll served as Chief Procurement Officer",
+        "status": "here"
+      },
+      {
+        "name": "Celeste Moreau",
+        "title": "Chief Financial Officer",
+        "company": "Ironbridge Materials",
+        "url": "https://filings.example/ironbridge/annual-report-2026",
+        "quote": "Celeste Moreau, 44, joined Ironbridge Materials from Dunmore Steel in 2023 as Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Walter Finch",
+        "title": "Chief Financial Officer",
+        "company": "Ironbridge Materials",
+        "url": "https://filings.example/ironbridge/annual-report-2026",
+        "quote": "as Chief Financial Officer, replacing Walter Finch",
+        "status": "here"
+      },
+      {
+        "name": "Quentin Abara",
+        "title": "General Counsel",
+        "company": "Ironbridge Materials",
+        "url": "https://filings.example/ironbridge/annual-report-2026",
+        "quote": "Quentin Abara, General Counsel",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}

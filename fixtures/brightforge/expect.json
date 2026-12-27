@@ -1,0 +1,37 @@
+{
+  "people": {
+    "odalys-venn": [
+      "Chief Revenue Officer",
+      "current"
+    ],
+    "hugo-sandoval": [
+      "Sales Development Manager",
+      "current"
+    ]
+  },
+  "roles": {
+    "decides": [
+      "odalys-venn"
+    ],
+    "runs": [
+      "hugo-sandoval"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops",
+    "signs"
+  ],
+  "lines": {
+    "hugo-sandoval": [
+      "odalys-venn",
+      "guess"
+    ]
+  },
+  "refused": [
+    "Mallory Crane",
+    "Trent Malloy",
+    "Eve Sharpe",
+    "Victor Plume"
+  ]
+}

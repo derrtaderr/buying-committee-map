@@ -1,0 +1,79 @@
+{
+  "about": "Accents, entities and odd spaces that must match, beside quotes that were made up, moved or borrowed.",
+  "company": "Lumen Orchard",
+  "domain": "lumenorchard.example",
+  "selling": "developer testing tools",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://lumenorchard.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://lumenorchard.example/management",
+      "file": "mgmt.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "José María Tejada",
+        "title": "VP Engineering & Platform",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/management",
+        "quote": "José María Tejada VP Engineering & Platform",
+        "status": "here"
+      },
+      {
+        "name": "Siobhán O'Dwyer",
+        "title": "Engineering Manager",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/management",
+        "quote": "Siobhán O'Dwyer Engineering Manager, Lumen Orchard",
+        "status": "here"
+      },
+      {
+        "name": "Bram van der Zee",
+        "title": "Chief Executive Officer",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/management",
+        "quote": "Bram van der Zee Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Tamsin Rowe",
+        "title": "Chief Technology Officer",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/management",
+        "quote": "Tamsin Rowe, who reports to our Chief Technology Officer",
+        "status": "here"
+      },
+      {
+        "name": "Paolo Greer",
+        "title": "Head of QA",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/management",
+        "quote": "Paolo Greer is Head of QA at Lumen Orchard",
+        "status": "here"
+      },
+      {
+        "name": "Paolo Greer",
+        "title": "Head of QA",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/quality",
+        "quote": "Paolo Greer, Head of QA",
+        "status": "here"
+      },
+      {
+        "name": "Paolo Greer",
+        "title": "Head of QA",
+        "company": "Lumen Orchard",
+        "url": "https://lumenorchard.example/management",
+        "quote": "Lumen Orchard thanks Paolo Greer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  }
+}
