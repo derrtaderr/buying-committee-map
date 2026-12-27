@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="token" content="{{token}}">
+<title>Buying committee</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/chart/page/style.css">
+<script type="module" src="/chart/page/app.mjs"></script>
+</head>
+<body>
+<header class="bar">
+  <div class="what"><h1 id="company"></h1><p id="selling"></p></div>
+  <p id="saved" role="status"></p>
+  <div class="tools">
+    <button id="changes" type="button">What changed</button>
+    <button id="refused" type="button">Left out</button>
+    <button id="undo" type="button" disabled>Undo</button>
+    <button id="csv" type="button">Save CSV</button>
+    <button id="png" type="button">Save image</button>
+    <button id="add" type="button" class="main">Add person</button>
+  </div>
+</header>
+<div id="notice" role="alert" hidden></div>
+<main>
+  <div id="stage">
+    <svg id="chart" role="group" aria-label="Org chart"></svg>
+    <div id="legend" aria-label="What the lines mean"></div>
+    <div id="zoom" role="group" aria-label="Zoom">
+      <button id="out" type="button" aria-label="Zoom out">&minus;</button><span id="level"></span><button id="in" type="button" aria-label="Zoom in">+</button><button id="fit" type="button">Fit</button>
+    </div>
+    <div id="toast" role="status" hidden></div>
+  </div>
+  <aside id="panel" hidden></aside>
+</main>
+</body>
+</html>
