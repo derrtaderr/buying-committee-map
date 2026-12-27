@@ -1,0 +1,133 @@
+{
+  "about": "Two chief executives, accents and entities, regional heads.",
+  "company": "Ostrow & Lévy",
+  "domain": "ostrowlevy.example",
+  "selling": "fleet routing software",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://ostrowlevy.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://ostrowlevy.example/about/leadership",
+      "file": "lead.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Camille Lévy",
+        "title": "Co-Chief Executive Officer",
+        "company": "Ostrow & Lévy",
+        "url": "https://ostrowlevy.example/about/leadership",
+        "quote": "Camille Lévy Co-Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Jonas Ostrow",
+        "title": "Co-Chief Executive Officer",
+        "company": "Ostrow & Lévy",
+        "url": "https://ostrowlevy.example/about/leadership",
+        "quote": "Jonas Ostrow Co-Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Lukáš Dvořák",
+        "title": "Chief Operating Officer",
+        "company": "Ostrow & Lévy",
+        "url": "https://ostrowlevy.example/about/leadership",
+        "quote": "Lukáš Dvořák Chief Operating Officer",
+        "status": "here"
+      },
+      {
+        "name": "Siobhán Ní Dhuibhir",
+        "title": "Vice President, Fleet & Transportation",
+        "company": "Ostrow & Lévy",
+        "url": "https://ostrowlevy.example/about/leadership",
+        "quote": "Siobhán Ní Dhuibhir Vice President, Fleet & Transportation",
+        "status": "here"
+      },
+      {
+        "name": "José Ángel Muñoz-Ferrer",
+        "title": "Regional Director of Logistics – Iberia",
+        "company": "Ostrow & Lévy",
+        "url": "https://ostrowlevy.example/about/leadership",
+        "quote": "José Ángel Muñoz-Ferrer Regional Director of Logistics – Iberia",
+        "status": "here"
+      },
+      {
+        "name": "Anneke van der Zwaan",
+        "title": "Regional Director of Logistics – Benelux",
+        "company": "Ostrow & Lévy",
+        "url": "https://ostrowlevy.example/about/leadership",
+        "quote": "Anneke van der Zwaan Regional Director of Logistics – Benelux",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Camille Lévy",
+      "title": "Co-Chief Executive Officer",
+      "title_quote": "Camille Lévy Co-Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Camille Lévy Co-Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Camille Lévy Co-Chief Executive Officer"
+    },
+    {
+      "name": "Jonas Ostrow",
+      "title": "Co-Chief Executive Officer",
+      "title_quote": "Jonas Ostrow Co-Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Jonas Ostrow Co-Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Jonas Ostrow Co-Chief Executive Officer"
+    },
+    {
+      "name": "Lukáš Dvořák",
+      "title": "Chief Operating Officer",
+      "title_quote": "Lukáš Dvořák Chief Operating Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Lukáš Dvořák Chief Operating Officer",
+      "now": "yes",
+      "now_quote": "Lukáš Dvořák Chief Operating Officer"
+    },
+    {
+      "name": "Siobhán Ní Dhuibhir",
+      "title": "Vice President, Fleet & Transportation",
+      "title_quote": "Siobhán Ní Dhuibhir Vice President, Fleet & Transportation",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Siobhán Ní Dhuibhir Vice President, Fleet & Transportation",
+      "now": "yes",
+      "now_quote": "Siobhán Ní Dhuibhir Vice President, Fleet & Transportation"
+    },
+    {
+      "name": "José Ángel Muñoz-Ferrer",
+      "title": "Regional Director of Logistics – Iberia",
+      "title_quote": "José Ángel Muñoz-Ferrer Regional Director of Logistics – Iberia",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "José Ángel Muñoz-Ferrer Regional Director of Logistics – Iberia",
+      "now": "yes",
+      "now_quote": "José Ángel Muñoz-Ferrer Regional Director of Logistics – Iberia"
+    },
+    {
+      "name": "Anneke van der Zwaan",
+      "title": "Regional Director of Logistics – Benelux",
+      "title_quote": "Anneke van der Zwaan Regional Director of Logistics – Benelux",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Anneke van der Zwaan Regional Director of Logistics – Benelux",
+      "now": "yes",
+      "now_quote": "Anneke van der Zwaan Regional Director of Logistics – Benelux"
+    }
+  ]
+}

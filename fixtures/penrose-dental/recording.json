@@ -1,0 +1,135 @@
+{
+  "about": "Advisors, a testimonial and a guest author, all on the company's own site.",
+  "company": "Penrose Dental Supply",
+  "domain": "penrosedental.example",
+  "selling": "spend management for finance teams",
+  "today": "2026-12-27",
+  "search": [],
+  "pages": [
+    {
+      "url": "https://penrosedental.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://penrosedental.example/about-us",
+      "file": "about.html"
+    },
+    {
+      "url": "https://penrosedental.example/blog/sterile-supply",
+      "file": "blog.html"
+    },
+    {
+      "url": "https://penrosedental.example/resources/webinar",
+      "file": "webinar.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Rosalind Achterberg",
+        "title": "Chief Executive Officer",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/about-us",
+        "quote": "Rosalind Achterberg Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Emeka Sowande",
+        "title": "Chief Financial Officer",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/about-us",
+        "quote": "Emeka Sowande Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Halle Brandvold",
+        "title": "Controller",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/about-us",
+        "quote": "Halle Brandvold Controller",
+        "status": "here"
+      },
+      {
+        "name": "Halvard Quist",
+        "title": "Chief Procurement Officer",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/about-us",
+        "quote": "Halvard Quist Chief Procurement Officer",
+        "status": "here"
+      },
+      {
+        "name": "Ottilie Marsh",
+        "title": "Chief Financial Officer",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/about-us",
+        "quote": "Ottilie Marsh Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Cormac Delacroix",
+        "title": "General Counsel",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/about-us",
+        "quote": "Cormac Delacroix General Counsel",
+        "status": "here"
+      },
+      {
+        "name": "Nadia Fairweather",
+        "title": "Director of Finance",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/",
+        "quote": "Nadia Fairweather Director of Finance",
+        "status": "here"
+      },
+      {
+        "name": "Beatrix Holloway",
+        "title": "Vice President of Procurement",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/blog/sterile-supply",
+        "quote": "By Beatrix Holloway Vice President of Procurement",
+        "status": "here"
+      },
+      {
+        "name": "Gareth Lindholm",
+        "title": "Head of Finance",
+        "company": "Penrose Dental Supply",
+        "url": "https://penrosedental.example/resources/webinar",
+        "quote": "Gareth Lindholm, Head of Finance",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Rosalind Achterberg",
+      "title": "Chief Executive Officer",
+      "title_quote": "Rosalind Achterberg Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Rosalind Achterberg Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Rosalind Achterberg Chief Executive Officer"
+    },
+    {
+      "name": "Emeka Sowande",
+      "title": "Chief Financial Officer",
+      "title_quote": "Emeka Sowande Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Emeka Sowande Chief Financial Officer",
+      "now": "yes",
+      "now_quote": "Emeka Sowande Chief Financial Officer"
+    },
+    {
+      "name": "Halle Brandvold",
+      "title": "Controller",
+      "title_quote": "Halle Brandvold Controller",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Halle Brandvold Controller",
+      "now": "yes",
+      "now_quote": "Halle Brandvold Controller"
+    }
+  ]
+}

@@ -73,5 +73,57 @@
       }
     ],
     "reports": []
-  }
+  },
+  "second": [
+    {
+      "name": "Leopold Vance",
+      "title": "Chief Executive Officer",
+      "title_quote": "Leopold Vance, 58, has been Chief Executive Officer since 2017",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Leopold Vance, 58, has been Chief Executive Officer since 2017",
+      "now": "yes",
+      "now_quote": "Leopold Vance, 58, has been Chief Executive Officer since 2017"
+    },
+    {
+      "name": "Hana Prewitt",
+      "title": "Chief Revenue Officer",
+      "title_quote": "Hana Prewitt, 49, was promoted to Chief Revenue Officer in 2025",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Hana Prewitt, 49, was promoted to Chief Revenue Officer in 2025",
+      "now": "yes",
+      "now_quote": "Hana Prewitt, 49, was promoted to Chief Revenue Officer in 2025"
+    },
+    {
+      "name": "Ignatius Boll",
+      "title": "Chief Procurement Officer",
+      "title_quote": "Ignatius Boll served as Chief Procurement Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Ignatius Boll served as Chief Procurement Officer",
+      "now": "left",
+      "now_quote": "Ignatius Boll served as Chief Procurement Officer from 2019 to 2024."
+    },
+    {
+      "name": "Celeste Moreau",
+      "title": "Chief Financial Officer",
+      "title_quote": "Celeste Moreau, 44, joined Ironbridge Materials from Dunmore Steel in 2023 as Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Celeste Moreau, 44, joined Ironbridge Materials from Dunmore Steel in 2023 as Chief Financial Officer",
+      "now": "yes",
+      "now_quote": "Celeste Moreau, 44, joined Ironbridge Materials from Dunmore Steel in 2023 as Chief Financial Officer"
+    },
+    {
+      "name": "Quentin Abara",
+      "title": "General Counsel",
+      "title_quote": "Quentin Abara, General Counsel",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Quentin Abara, General Counsel",
+      "now": "leaving",
+      "now_quote": "Quentin Abara, General Counsel, will retire in March 2027."
+    }
+  ]
 }

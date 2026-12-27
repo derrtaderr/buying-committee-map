@@ -76,5 +76,27 @@
       }
     ],
     "reports": []
-  }
+  },
+  "second": [
+    {
+      "name": "Odalys Venn",
+      "title": "Chief Revenue Officer",
+      "title_quote": "Odalys Venn, Chief Revenue Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Odalys Venn, Chief Revenue Officer",
+      "now": "yes",
+      "now_quote": "Odalys Venn, Chief Revenue Officer"
+    },
+    {
+      "name": "Hugo Sandoval",
+      "title": "Sales Development Manager",
+      "title_quote": "Hugo Sandoval, Sales Development Manager",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Hugo Sandoval, Sales Development Manager",
+      "now": "yes",
+      "now_quote": "Hugo Sandoval, Sales Development Manager"
+    }
+  ]
 }

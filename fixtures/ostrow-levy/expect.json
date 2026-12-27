@@ -1,0 +1,56 @@
+{
+  "people": {
+    "camille-levy": [
+      "Co-Chief Executive Officer",
+      "current"
+    ],
+    "jonas-ostrow": [
+      "Co-Chief Executive Officer",
+      "current"
+    ],
+    "lukas-dvorak": [
+      "Chief Operating Officer",
+      "current"
+    ],
+    "siobhan-ni-dhuibhir": [
+      "Vice President, Fleet & Transportation",
+      "current"
+    ],
+    "jose-angel-munoz-ferrer": [
+      "Regional Director of Logistics - Iberia",
+      "current"
+    ],
+    "anneke-van-der-zwaan": [
+      "Regional Director of Logistics - Benelux",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "siobhan-ni-dhuibhir"
+    ],
+    "runs": [
+      "jose-angel-munoz-ferrer",
+      "anneke-van-der-zwaan"
+    ],
+    "signs": [
+      "camille-levy",
+      "jonas-ostrow"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "anneke-van-der-zwaan": [
+      "siobhan-ni-dhuibhir",
+      "guess"
+    ],
+    "jose-angel-munoz-ferrer": [
+      "siobhan-ni-dhuibhir",
+      "guess"
+    ]
+  }
+}

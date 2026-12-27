@@ -7,7 +7,7 @@ import { problems, view, ROLES, ROLE_IDS } from '../account-file.mjs';
 import { cleanDomain } from '../checks/company.mjs';
 import { makeApollo } from '../research/apollo.mjs';
 import { makeBudget } from '../research/budget.mjs';
-import { makeClaude, READER } from '../research/claude.mjs';
+import { makeClaude, READER, SEARCH_NOTE } from '../research/claude.mjs';
 import { makeFetcher } from '../research/net.mjs';
 import { openRecording } from '../research/recorded.mjs';
 import { research } from '../research/run.mjs';
@@ -26,14 +26,17 @@ export const HELP = `buying-committee-map: who has to say yes at a company, with
       --apollo                  also ask Apollo with your APOLLO_API_KEY (needs --live)
       --recorded <dir>          replay a saved run instead; no keys, no cost
       --max-people <n>          stop at this many people (default 30)
-      --model <id>              the model that reads pages (default ${READER})
+      --model <id>              the model that reads pages (default ${READER}); another one checks it
   open <file>                   open the chart (--port <n>, --no-open, --email-command <cmd>)
   check <file>                  list every problem in an account file
-  eval                          run the 12 made-up companies and show pass or fail for each rule
+  eval                          run the made-up companies and show pass or fail for each rule
+      --live --max-cost <usd>   have the real models read the made-up pages, with no web search
   demo                          map a made-up company and open it; needs no keys
+
+About --max-cost: ${SEARCH_NOTE}
 `;
 const OPTIONS = { domain: { type: 'string' }, selling: { type: 'string' }, out: { type: 'string' }, recorded: { type: 'string' }, live: { type: 'boolean' }, 'max-cost': { type: 'string' }, apollo: { type: 'boolean' }, 'max-people': { type: 'string' }, model: { type: 'string' }, port: { type: 'string' }, 'no-open': { type: 'boolean' }, 'email-command': { type: 'string' }, help: { type: 'boolean', short: 'h' } };
-const ALLOWED = { map: ['domain', 'selling', 'out', 'recorded', 'live', 'max-cost', 'apollo', 'max-people', 'model'], open: ['port', 'no-open', 'email-command'], check: [], eval: [], demo: ['out', 'port', 'no-open', 'email-command'] };
+const ALLOWED = { map: ['domain', 'selling', 'out', 'recorded', 'live', 'max-cost', 'apollo', 'max-people', 'model'], open: ['port', 'no-open', 'email-command'], check: [], eval: ['live', 'max-cost', 'model'], demo: ['out', 'port', 'no-open', 'email-command'] };
 const whole = (v, name, min, max) => { const n = Number(v); if (!Number.isInteger(n) || n < min || n > max) throw new PlainError(`--${name} needs a whole number from ${min} to ${max}`); return n; };
 
 export async function main(argv, { env = process.env, out = (s) => process.stdout.write(`${s}\n`), err = (s) => process.stderr.write(`${s}\n`), fetchImpl = fetch, fetchPage, chart = CHART } = {}) {
@@ -49,7 +52,11 @@ export async function main(argv, { env = process.env, out = (s) => process.stdou
     if (command === 'map') return await map(rest[0], o, { env, say, warn: (s) => err(clean(s)), fetchImpl, fetchPage });
     if (command === 'check') { const w = problems(readAccount(rest[0])); say(w.length ? `${w.length} problem${w.length > 1 ? 's' : ''}:\n  ${w.join('\n  ')}` : 'no problems'); return w.length ? 1 : 0; }
     if (command === 'open') return await open(resolve(rest[0]), o, say, chart);
-    if (command === 'eval') return (await runEval({ say })) ? 0 : 1;
+    if (command === 'eval') {
+      if (!o.live && (o['max-cost'] || o.model)) throw new PlainError(`eval ${o.model ? '--model' : '--max-cost'} needs --live`); if (o.live && o['max-cost'] === undefined) throw new PlainError('--live needs --max-cost, the most this run may spend in dollars');
+      let live = null; if (o.live) { const budget = makeBudget(Number(o['max-cost'])); live = { budget, models: makeClaude({ key: env.ANTHROPIC_API_KEY, budget, fetchImpl, model: o.model }) }; }
+      try { return (await runEval({ say, live })) ? 0 : 1; } catch (e) { if (live?.budget.spent) err(clean(`Spent about $${live.budget.spent.toFixed(2)} before it stopped.`)); throw e; }
+    }
     const dir = join(FIXTURES, 'copperline'); const file = resolve(o.out ?? join(mkdtempSync(join(tmpdir(), 'buying-committee-map-')), 'demo.account.json'));
     const { recording: r } = openRecording(dir);
     await map(r.company, { domain: r.domain, selling: r.selling, recorded: dir, out: file }, { env, say });
@@ -109,7 +116,7 @@ export function summary(a, before, fresh, file) {
     lines.push('', 'What changed since the last run:', ...(news.length ? news.map((c) => `  ${say[c.kind](c)}`) : ['  nothing']));
   }
   if (a.refusals.length) lines.push('', `Not used (${a.refusals.length}):`, ...a.refusals.slice(0, 15).map((r) => `  ${r.text}: ${r.reason}`), ...(a.refusals.length > 15 ? [`  and ${a.refusals.length - 15} more in the file`] : []));
-  if (a.mode === 'live') lines.push('', `Spent about $${a.spend.usd.toFixed(2)} of $${a.spend.limitUsd.toFixed(2)}.`);
+  if (a.mode === 'live') lines.push('', `Spent about $${a.spend.usd.toFixed(2)} of $${a.spend.limitUsd.toFixed(2)}.`, SEARCH_NOTE);
   if (!fresh.run.complete) lines.push('This run did not finish. The lines above say why.');
   return [...lines, '', `Saved to ${file}`].join('\n');
 }

@@ -1,0 +1,54 @@
+{
+  "people": {
+    "gideon-strand": [
+      "Chief Operating Officer",
+      "left|check"
+    ],
+    "yusra-kamal": [
+      "Vice President of Sales",
+      "left|check"
+    ],
+    "dmitri-vasko": [
+      "Chief People Officer",
+      "left|check"
+    ],
+    "calla-winterbourne": [
+      "Director of Sales Operations",
+      "left|check"
+    ],
+    "paloma-ruiz-keller": [
+      "Chief Financial Officer",
+      "left|check"
+    ],
+    "kestutis-vale": [
+      "Chief Information Security Officer",
+      "left|check"
+    ],
+    "imani-rusk": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "elin-corvo": [
+      "Chief People Officer",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "signs": [
+      "imani-rusk"
+    ]
+  },
+  "gaps": [
+    "runs",
+    "decides",
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "elin-corvo": [
+      "imani-rusk",
+      "guess"
+    ]
+  }
+}

@@ -92,5 +92,57 @@
       }
     ],
     "reports": []
-  }
+  },
+  "second": [
+    {
+      "name": "Wendell Achterberg",
+      "title": "Chief People Officer",
+      "title_quote": "Wendell Achterberg - Chief People Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Wendell Achterberg - Chief People Officer",
+      "now": "left",
+      "now_quote": "Wendell Achterberg has joined Bluefen Hospitals as Chief People Officer."
+    },
+    {
+      "name": "Marisol Okonjo",
+      "title": "Payroll Manager",
+      "title_quote": "Marisol Okonjo – Payroll Manager",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Marisol Okonjo – Payroll Manager",
+      "now": "yes",
+      "now_quote": "Marisol Okonjo – Payroll Manager"
+    },
+    {
+      "name": "Finn Dalgaard",
+      "title": "VP Finance",
+      "title_quote": "Finn Dalgaard – VP Finance",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Finn Dalgaard – VP Finance",
+      "now": "left",
+      "now_quote": "Finn Dalgaard, VP Finance, has stepped down."
+    },
+    {
+      "name": "Lucia Farrow",
+      "title": "Chief Executive Officer",
+      "title_quote": "Lucia Farrow – Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Lucia Farrow – Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Lucia Farrow – Chief Executive Officer"
+    },
+    {
+      "name": "Joaquin Marlowe",
+      "title": "Director of Benefits",
+      "title_quote": "Joaquin Marlowe, former Director of Benefits at Tallgrass Dental",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Joaquin Marlowe, former Director of Benefits at Tallgrass Dental",
+      "now": "left",
+      "now_quote": "Joaquin Marlowe, former Director of Benefits at Tallgrass Dental"
+    }
+  ]
 }

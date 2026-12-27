@@ -1,0 +1,198 @@
+{
+  "about": "Departures in everyday words, with a team page nobody updated.",
+  "company": "Northfen Robotics",
+  "domain": "northfenrobotics.example",
+  "selling": "sales forecasting software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://robotweek.example/2026/11/18/moves",
+      "title": "Northfen Robotics moves"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://northfenrobotics.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://northfenrobotics.example/team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://northfenrobotics.example/news/strand",
+      "file": "strand.html"
+    },
+    {
+      "url": "https://northfenrobotics.example/news/kamal",
+      "file": "kamal.html"
+    },
+    {
+      "url": "https://northfenrobotics.example/news/vasko",
+      "file": "vasko.html"
+    },
+    {
+      "url": "https://northfenrobotics.example/news/wint",
+      "file": "wint.html"
+    },
+    {
+      "url": "https://northfenrobotics.example/news/ruiz",
+      "file": "ruiz.html"
+    },
+    {
+      "url": "https://robotweek.example/2026/11/18/moves",
+      "file": "moves.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Gideon Strand",
+        "title": "Chief Operating Officer",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Gideon Strand Chief Operating Officer",
+        "status": "here"
+      },
+      {
+        "name": "Yusra Kamal",
+        "title": "Vice President of Sales",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Yusra Kamal Vice President of Sales",
+        "status": "here"
+      },
+      {
+        "name": "Dmitri Vasko",
+        "title": "Chief People Officer",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Dmitri Vasko Chief People Officer",
+        "status": "here"
+      },
+      {
+        "name": "Calla Winterbourne",
+        "title": "Director of Sales Operations",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Calla Winterbourne Director of Sales Operations",
+        "status": "here"
+      },
+      {
+        "name": "Paloma Ruiz-Keller",
+        "title": "Chief Financial Officer",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Paloma Ruiz-Keller Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Kestutis Vale",
+        "title": "Chief Information Security Officer",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Kestutis Vale Chief Information Security Officer",
+        "status": "here"
+      },
+      {
+        "name": "Imani Rusk",
+        "title": "Chief Executive Officer",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/team",
+        "quote": "Imani Rusk Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Elin Corvo",
+        "title": "Chief People Officer",
+        "company": "Northfen Robotics",
+        "url": "https://northfenrobotics.example/news/vasko",
+        "quote": "Elin Corvo has taken the reins as Chief People Officer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Gideon Strand",
+      "title": "Chief Operating Officer",
+      "title_quote": "Gideon Strand Chief Operating Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Gideon Strand Chief Operating Officer",
+      "now": "left",
+      "now_quote": "Gideon Strand, Chief Operating Officer, is hanging up his hat."
+    },
+    {
+      "name": "Yusra Kamal",
+      "title": "Vice President of Sales",
+      "title_quote": "Yusra Kamal Vice President of Sales",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Yusra Kamal Vice President of Sales",
+      "now": "left",
+      "now_quote": "This week we said goodbye to Yusra Kamal, Vice President of Sales, as she begins her next chapter."
+    },
+    {
+      "name": "Dmitri Vasko",
+      "title": "Chief People Officer",
+      "title_quote": "Dmitri Vasko Chief People Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Dmitri Vasko Chief People Officer",
+      "now": "left",
+      "now_quote": "Corvo follows Dmitri Vasko, whose tenure ended in August."
+    },
+    {
+      "name": "Calla Winterbourne",
+      "title": "Director of Sales Operations",
+      "title_quote": "Calla Winterbourne Director of Sales Operations",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Calla Winterbourne Director of Sales Operations",
+      "now": "left",
+      "now_quote": "Calla Winterbourne, Director of Sales Operations, has moved on from Northfen Robotics to pursue other opportunities."
+    },
+    {
+      "name": "Paloma Ruiz-Keller",
+      "title": "Chief Financial Officer",
+      "title_quote": "Paloma Ruiz-Keller Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Paloma Ruiz-Keller Chief Financial Officer",
+      "now": "left",
+      "now_quote": "Northfen Robotics thanks Paloma Ruiz-Keller, Chief Financial Officer, for her service."
+    },
+    {
+      "name": "Kestutis Vale",
+      "title": "Chief Information Security Officer",
+      "title_quote": "Kestutis Vale Chief Information Security Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Kestutis Vale Chief Information Security Officer",
+      "now": "left",
+      "now_quote": "Kestutis Vale has been tapped to lead security at Osier Dynamics."
+    },
+    {
+      "name": "Imani Rusk",
+      "title": "Chief Executive Officer",
+      "title_quote": "Imani Rusk Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Imani Rusk Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Imani Rusk Chief Executive Officer"
+    },
+    {
+      "name": "Elin Corvo",
+      "title": "Chief People Officer",
+      "title_quote": "Elin Corvo has taken the reins as Chief People Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Elin Corvo has taken the reins as Chief People Officer",
+      "now": "yes",
+      "now_quote": "Elin Corvo has taken the reins as Chief People Officer"
+    }
+  ]
+}

@@ -220,5 +220,27 @@
         }
       ]
     }
+  ],
+  "second": [
+    {
+      "name": "Ximena Halloran",
+      "title": "Chief Technology Officer",
+      "title_quote": "Ximena Halloran, Chief Technology Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Ximena Halloran, Chief Technology Officer",
+      "now": "yes",
+      "now_quote": "Ximena Halloran, Chief Technology Officer"
+    },
+    {
+      "name": "Per Lindqvist-Adeyemi",
+      "title": "Head of Data",
+      "title_quote": "Per Lindqvist-Adeyemi, Head of Data",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Per Lindqvist-Adeyemi, Head of Data",
+      "now": "yes",
+      "now_quote": "Per Lindqvist-Adeyemi, Head of Data"
+    }
   ]
 }

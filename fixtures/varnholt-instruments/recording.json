@@ -1,0 +1,167 @@
+{
+  "about": "Officer changes in filing language; the leadership page has not been updated.",
+  "company": "Varnholt Instruments",
+  "domain": "varnholtinstruments.example",
+  "selling": "expense management software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://filings.example/varnholt/8k-1005.txt",
+      "title": "Varnholt Instruments 8-K"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://varnholtinstruments.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://varnholtinstruments.example/leadership",
+      "file": "leadership.html"
+    },
+    {
+      "url": "https://varnholtinstruments.example/news/2026/general-counsel",
+      "file": "gc.html"
+    },
+    {
+      "url": "https://varnholtinstruments.example/news/2026/cio-transition",
+      "file": "cio.html"
+    },
+    {
+      "url": "https://filings.example/varnholt/8k-1005.txt",
+      "file": "8k.txt",
+      "contentType": "text/plain"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Aurelio Bancroft",
+        "title": "President and Chief Executive Officer",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/leadership",
+        "quote": "Aurelio Bancroft President and Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Marguerite Osei",
+        "title": "Senior Vice President and Chief Financial Officer",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/leadership",
+        "quote": "Marguerite Osei Senior Vice President and Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Petra Lindqvist",
+        "title": "General Counsel & Corporate Secretary",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/leadership",
+        "quote": "Petra Lindqvist General Counsel & Corporate Secretary",
+        "status": "here"
+      },
+      {
+        "name": "Lucian Abara",
+        "title": "Chief Information Officer",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/leadership",
+        "quote": "Lucian Abara Chief Information Officer",
+        "status": "here"
+      },
+      {
+        "name": "Lucian Abara",
+        "title": "Chief Information Officer",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/news/2026/cio-transition",
+        "quote": "Lucian Abara, Chief Information Officer",
+        "status": "here"
+      },
+      {
+        "name": "Tobias Renner",
+        "title": "Vice President and Corporate Controller",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/leadership",
+        "quote": "Tobias Renner Vice President and Corporate Controller",
+        "status": "here"
+      },
+      {
+        "name": "Ingrid Vaszary",
+        "title": "General Counsel and Corporate Secretary",
+        "company": "Varnholt Instruments",
+        "url": "https://varnholtinstruments.example/news/2026/general-counsel",
+        "quote": "Ingrid Vaszary has been named General Counsel and Corporate Secretary",
+        "status": "here"
+      },
+      {
+        "name": "Marguerite Osei",
+        "title": "Senior Vice President and Chief Financial Officer",
+        "company": "Varnholt Instruments",
+        "url": "https://filings.example/varnholt/8k-1005.txt",
+        "quote": "Marguerite Osei, Senior Vice President and Chief Financial Officer of Varnholt Instruments, Inc.",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Aurelio Bancroft",
+      "title": "President and Chief Executive Officer",
+      "title_quote": "Aurelio Bancroft President and Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Aurelio Bancroft President and Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Aurelio Bancroft President and Chief Executive Officer"
+    },
+    {
+      "name": "Marguerite Osei",
+      "title": "Senior Vice President and Chief Financial Officer",
+      "title_quote": "Marguerite Osei Senior Vice President and Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Marguerite Osei Senior Vice President and Chief Financial Officer",
+      "now": "leaving",
+      "now_quote": "notified the Company of her decision to retire, effective December 31, 2026."
+    },
+    {
+      "name": "Petra Lindqvist",
+      "title": "General Counsel & Corporate Secretary",
+      "title_quote": "Petra Lindqvist General Counsel & Corporate Secretary",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Petra Lindqvist General Counsel & Corporate Secretary",
+      "now": "left",
+      "now_quote": "Vaszary succeeds Petra Lindqvist, who served as General Counsel for eleven years."
+    },
+    {
+      "name": "Lucian Abara",
+      "title": "Chief Information Officer",
+      "title_quote": "Lucian Abara Chief Information Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Lucian Abara Chief Information Officer",
+      "now": "leaving",
+      "now_quote": "Lucian Abara, Chief Information Officer, will transition to an advisory role on November 1, 2026."
+    },
+    {
+      "name": "Tobias Renner",
+      "title": "Vice President and Corporate Controller",
+      "title_quote": "Tobias Renner Vice President and Corporate Controller",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Tobias Renner Vice President and Corporate Controller",
+      "now": "yes",
+      "now_quote": "Tobias Renner Vice President and Corporate Controller"
+    },
+    {
+      "name": "Ingrid Vaszary",
+      "title": "General Counsel and Corporate Secretary",
+      "title_quote": "Ingrid Vaszary has been named General Counsel and Corporate Secretary",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Ingrid Vaszary has been named General Counsel and Corporate Secretary",
+      "now": "yes",
+      "now_quote": "Ingrid Vaszary has been named General Counsel and Corporate Secretary"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "people": {
+    "fergus-aldington": [
+      "Group Chief Executive",
+      "current"
+    ],
+    "noor-haverkamp": [
+      "Chief Executive Officer, Canada",
+      "current"
+    ],
+    "wendell-achike": [
+      "Managing Director, Asia Pacific",
+      "current"
+    ],
+    "isolde-farraday": [
+      "Regional HR Director, EMEA",
+      "current"
+    ],
+    "piers-lanchester": [
+      "Finance Director",
+      "current"
+    ],
+    "tamar-quillfeather": [
+      "Director of Human Resources",
+      "check"
+    ],
+    "oriel-banfield": [
+      "Head of Talent",
+      "check"
+    ],
+    "benedikt-oyelowo": [
+      "Chief People Officer",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "benedikt-oyelowo"
+    ],
+    "runs": [
+      "oriel-banfield"
+    ],
+    "signs": [
+      "piers-lanchester"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "benedikt-oyelowo": [
+      "fergus-aldington",
+      "guess"
+    ],
+    "piers-lanchester": [
+      "fergus-aldington",
+      "guess"
+    ],
+    "oriel-banfield": [
+      "benedikt-oyelowo",
+      "guess"
+    ],
+    "noor-haverkamp": [
+      "fergus-aldington",
+      "guess"
+    ],
+    "wendell-achike": [
+      "fergus-aldington",
+      "guess"
+    ],
+    "isolde-farraday": [
+      "oriel-banfield",
+      "guess"
+    ],
+    "tamar-quillfeather": [
+      "oriel-banfield",
+      "guess"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "people": {
+    "aurelio-bancroft": [
+      "President and Chief Executive Officer",
+      "current"
+    ],
+    "marguerite-osei": [
+      "Senior Vice President and Chief Financial Officer",
+      "check"
+    ],
+    "petra-lindqvist": [
+      "General Counsel & Corporate Secretary",
+      "left|check"
+    ],
+    "lucian-abara": [
+      "Chief Information Officer",
+      "left|check"
+    ],
+    "tobias-renner": [
+      "Vice President and Corporate Controller",
+      "current|check"
+    ],
+    "ingrid-vaszary": [
+      "General Counsel and Corporate Secretary",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "marguerite-osei"
+    ],
+    "runs": [
+      "tobias-renner"
+    ],
+    "signs": [
+      "marguerite-osei"
+    ],
+    "stops": [
+      "ingrid-vaszary",
+      "lucian-abara"
+    ]
+  },
+  "gaps": [
+    "uses"
+  ],
+  "lines": {
+    "ingrid-vaszary": [
+      "aurelio-bancroft",
+      "guess"
+    ],
+    "lucian-abara": [
+      "aurelio-bancroft",
+      "guess"
+    ],
+    "marguerite-osei": [
+      "aurelio-bancroft",
+      "guess"
+    ],
+    "tobias-renner": [
+      "marguerite-osei",
+      "guess"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "people": {
+    "rosalind-achterberg": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "emeka-sowande": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "halle-brandvold": [
+      "Controller",
+      "current"
+    ]
+  },
+  "refused": [
+    "Halvard Quist",
+    "Ottilie Marsh",
+    "Cormac Delacroix",
+    "Nadia Fairweather",
+    "Beatrix Holloway",
+    "Gareth Lindholm"
+  ],
+  "roles": {
+    "decides": [
+      "emeka-sowande"
+    ],
+    "runs": [
+      "halle-brandvold"
+    ],
+    "signs": [
+      "emeka-sowande"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "emeka-sowande": [
+      "rosalind-achterberg",
+      "guess"
+    ],
+    "halle-brandvold": [
+      "emeka-sowande",
+      "guess"
+    ]
+  }
+}

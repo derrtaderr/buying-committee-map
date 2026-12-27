@@ -1,0 +1,46 @@
+{
+  "people": {
+    "delphine-orwell": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "ximena-tarrant": [
+      "Director of Customer Support",
+      "current"
+    ],
+    "lorcan-vey": [
+      "Vice President of Customer Experience",
+      "current"
+    ]
+  },
+  "refused": [
+    "Rodrigo Salcedo",
+    "Gudrun Pfalz",
+    "Marta Quill"
+  ],
+  "roles": {
+    "decides": [
+      "lorcan-vey"
+    ],
+    "runs": [
+      "ximena-tarrant"
+    ],
+    "signs": [
+      "delphine-orwell"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "lorcan-vey": [
+      "delphine-orwell",
+      "guess"
+    ],
+    "ximena-tarrant": [
+      "lorcan-vey",
+      "guess"
+    ]
+  }
+}

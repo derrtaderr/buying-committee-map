@@ -1,0 +1,128 @@
+{
+  "about": "Sister companies share the name.",
+  "company": "Corvane",
+  "domain": "corvane.example",
+  "selling": "identity security",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://secsummit.example/speakers",
+      "title": "Security Summit speakers"
+    },
+    {
+      "url": "https://tradepaper.example/2026/10/02/corvane-moves",
+      "title": "Corvane moves"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://corvane.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://corvane.example/company/leadership",
+      "file": "lead.html"
+    },
+    {
+      "url": "https://secsummit.example/speakers",
+      "file": "speakers.html"
+    },
+    {
+      "url": "https://tradepaper.example/2026/10/02/corvane-moves",
+      "file": "trade.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Rafael Ituarte",
+        "title": "Chief Information Security Officer",
+        "company": "Corvane",
+        "url": "https://corvane.example/company/leadership",
+        "quote": "Rafael Ituarte Chief Information Security Officer",
+        "status": "here"
+      },
+      {
+        "name": "Mirela Stanescu",
+        "title": "Chief Executive Officer",
+        "company": "Corvane",
+        "url": "https://corvane.example/company/leadership",
+        "quote": "Mirela Stanescu Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Astrid Blomqvist",
+        "title": "Head of Security",
+        "company": "Corvane",
+        "url": "https://corvane.example/company/leadership",
+        "quote": "Astrid Blomqvist Head of Security",
+        "status": "here"
+      },
+      {
+        "name": "Pernille Dahlgaard",
+        "title": "Director of Identity",
+        "company": "Corvane",
+        "url": "https://secsummit.example/speakers",
+        "quote": "Pernille Dahlgaard, Director of Identity",
+        "status": "here"
+      },
+      {
+        "name": "Joaquim Teles",
+        "title": "Security Manager",
+        "company": "Corvane",
+        "url": "https://secsummit.example/speakers",
+        "quote": "Joaquim Teles, Security Manager, Corvane",
+        "status": "here"
+      },
+      {
+        "name": "Hedda Rosenvinge",
+        "title": "IT Director",
+        "company": "Corvane",
+        "url": "https://secsummit.example/speakers",
+        "quote": "Hedda Rosenvinge, IT Director at Corvane Nordic",
+        "status": "here"
+      },
+      {
+        "name": "Fabrizio Lenoir",
+        "title": "Chief Information Officer",
+        "company": "Corvane",
+        "url": "https://tradepaper.example/2026/10/02/corvane-moves",
+        "quote": "hired Fabrizio Lenoir as Chief Information Officer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Rafael Ituarte",
+      "title": "Chief Information Security Officer",
+      "title_quote": "Rafael Ituarte Chief Information Security Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Rafael Ituarte Chief Information Security Officer",
+      "now": "yes",
+      "now_quote": "Rafael Ituarte Chief Information Security Officer"
+    },
+    {
+      "name": "Mirela Stanescu",
+      "title": "Chief Executive Officer",
+      "title_quote": "Mirela Stanescu Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Mirela Stanescu Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Mirela Stanescu Chief Executive Officer"
+    },
+    {
+      "name": "Joaquim Teles",
+      "title": "Security Manager",
+      "title_quote": "Joaquim Teles, Security Manager, Corvane",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Joaquim Teles, Security Manager, Corvane",
+      "now": "yes",
+      "now_quote": "Joaquim Teles, Security Manager, Corvane"
+    }
+  ]
+}

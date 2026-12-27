@@ -1,0 +1,190 @@
+{
+  "about": "Dates that are missing, written differently, or belong to the page header; regional chiefs.",
+  "company": "Selkirk Hume",
+  "domain": "selkirkhume.example",
+  "selling": "employee onboarding software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://insurancedaily.example/story/8841",
+      "title": "Selkirk Hume names HR director"
+    },
+    {
+      "url": "https://hrforum.example/speakers",
+      "title": "HR Forum"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://selkirkhume.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://selkirkhume.example/our-people",
+      "file": "people.html"
+    },
+    {
+      "url": "https://insurancedaily.example/story/8841",
+      "file": "story.html"
+    },
+    {
+      "url": "https://hrforum.example/speakers",
+      "file": "speakers.html"
+    },
+    {
+      "url": "https://selkirkhume.example/media/people-chief",
+      "file": "media.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Fergus Aldington",
+        "title": "Group Chief Executive",
+        "company": "Selkirk Hume",
+        "url": "https://selkirkhume.example/our-people",
+        "quote": "Fergus Aldington Group Chief Executive",
+        "status": "here"
+      },
+      {
+        "name": "Noor Haverkamp",
+        "title": "Chief Executive Officer, Canada",
+        "company": "Selkirk Hume",
+        "url": "https://selkirkhume.example/our-people",
+        "quote": "Noor Haverkamp Chief Executive Officer, Canada",
+        "status": "here"
+      },
+      {
+        "name": "Wendell Achike",
+        "title": "Managing Director, Asia Pacific",
+        "company": "Selkirk Hume",
+        "url": "https://selkirkhume.example/our-people",
+        "quote": "Wendell Achike Managing Director, Asia Pacific",
+        "status": "here"
+      },
+      {
+        "name": "Isolde Farraday",
+        "title": "Regional HR Director, EMEA",
+        "company": "Selkirk Hume",
+        "url": "https://selkirkhume.example/our-people",
+        "quote": "Isolde Farraday Regional HR Director, EMEA",
+        "status": "here"
+      },
+      {
+        "name": "Piers Lanchester",
+        "title": "Finance Director",
+        "company": "Selkirk Hume",
+        "url": "https://selkirkhume.example/our-people",
+        "quote": "Piers Lanchester Finance Director",
+        "status": "here"
+      },
+      {
+        "name": "Tamar Quillfeather",
+        "title": "Director of Human Resources",
+        "company": "Selkirk Hume",
+        "url": "https://insurancedaily.example/story/8841",
+        "quote": "named Tamar Quillfeather Director of Human Resources",
+        "status": "here"
+      },
+      {
+        "name": "Oriel Banfield",
+        "title": "Head of Talent",
+        "company": "Selkirk Hume",
+        "url": "https://hrforum.example/speakers",
+        "quote": "Oriel Banfield, Head of Talent, Selkirk Hume",
+        "status": "here"
+      },
+      {
+        "name": "Benedikt Oyelowo",
+        "title": "Chief People Officer",
+        "company": "Selkirk Hume",
+        "url": "https://selkirkhume.example/media/people-chief",
+        "quote": "appointed Benedikt Oyelowo as Chief People Officer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Fergus Aldington",
+      "title": "Group Chief Executive",
+      "title_quote": "Fergus Aldington Group Chief Executive",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Fergus Aldington Group Chief Executive",
+      "now": "yes",
+      "now_quote": "Fergus Aldington Group Chief Executive"
+    },
+    {
+      "name": "Noor Haverkamp",
+      "title": "Chief Executive Officer, Canada",
+      "title_quote": "Noor Haverkamp Chief Executive Officer, Canada",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Noor Haverkamp Chief Executive Officer, Canada",
+      "now": "yes",
+      "now_quote": "Noor Haverkamp Chief Executive Officer, Canada"
+    },
+    {
+      "name": "Wendell Achike",
+      "title": "Managing Director, Asia Pacific",
+      "title_quote": "Wendell Achike Managing Director, Asia Pacific",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Wendell Achike Managing Director, Asia Pacific",
+      "now": "yes",
+      "now_quote": "Wendell Achike Managing Director, Asia Pacific"
+    },
+    {
+      "name": "Isolde Farraday",
+      "title": "Regional HR Director, EMEA",
+      "title_quote": "Isolde Farraday Regional HR Director, EMEA",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Isolde Farraday Regional HR Director, EMEA",
+      "now": "yes",
+      "now_quote": "Isolde Farraday Regional HR Director, EMEA"
+    },
+    {
+      "name": "Piers Lanchester",
+      "title": "Finance Director",
+      "title_quote": "Piers Lanchester Finance Director",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Piers Lanchester Finance Director",
+      "now": "yes",
+      "now_quote": "Piers Lanchester Finance Director"
+    },
+    {
+      "name": "Tamar Quillfeather",
+      "title": "Director of Human Resources",
+      "title_quote": "named Tamar Quillfeather Director of Human Resources",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "named Tamar Quillfeather Director of Human Resources",
+      "now": "yes",
+      "now_quote": "named Tamar Quillfeather Director of Human Resources"
+    },
+    {
+      "name": "Oriel Banfield",
+      "title": "Head of Talent",
+      "title_quote": "Oriel Banfield, Head of Talent, Selkirk Hume",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Oriel Banfield, Head of Talent, Selkirk Hume",
+      "now": "yes",
+      "now_quote": "Oriel Banfield, Head of Talent, Selkirk Hume"
+    },
+    {
+      "name": "Benedikt Oyelowo",
+      "title": "Chief People Officer",
+      "title_quote": "appointed Benedikt Oyelowo as Chief People Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "appointed Benedikt Oyelowo as Chief People Officer",
+      "now": "yes",
+      "now_quote": "appointed Benedikt Oyelowo as Chief People Officer"
+    }
+  ]
+}

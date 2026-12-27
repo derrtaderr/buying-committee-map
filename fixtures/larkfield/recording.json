@@ -1,0 +1,112 @@
+{
+  "about": "Right words, wrong title or employer.",
+  "company": "Larkfield Credit Union",
+  "domain": "larkfieldcu.example",
+  "selling": "cybersecurity training",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://cusummit.example/agenda",
+      "title": "Credit Union Summit"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://larkfieldcu.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://larkfieldcu.example/team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://larkfieldcu.example/news/core-upgrade",
+      "file": "news.html"
+    },
+    {
+      "url": "https://cusummit.example/agenda",
+      "file": "agenda.html"
+    }
+  ],
+  "answer": {
+    "people": [
+      {
+        "name": "Colm Dacey",
+        "title": "Chief Executive Officer",
+        "company": "Larkfield Credit Union",
+        "url": "https://larkfieldcu.example/team",
+        "quote": "Colm Dacey Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Thandeka Nkosi",
+        "title": "Chief Information Security Officer",
+        "company": "Larkfield Credit Union",
+        "url": "https://larkfieldcu.example/team",
+        "quote": "Thandeka Nkosi Deputy Chief Information Security Officer",
+        "status": "here"
+      },
+      {
+        "name": "Bertil Hagen",
+        "title": "President",
+        "company": "Larkfield Credit Union",
+        "url": "https://larkfieldcu.example/team",
+        "quote": "Bertil Hagen Vice President, Human Resources",
+        "status": "here"
+      },
+      {
+        "name": "Yolanda Prewitt",
+        "title": "Chief Financial Officer",
+        "company": "Larkfield Credit Union",
+        "url": "https://larkfieldcu.example/team",
+        "quote": "Yolanda Prewitt Executive Assistant, Office of the Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Owen Mbeki",
+        "title": "Chief Technology Officer",
+        "company": "Larkfield Credit Union",
+        "url": "https://larkfieldcu.example/news/core-upgrade",
+        "quote": "Owen Mbeki and Chief Technology Officer Lena Sorby",
+        "status": "here"
+      },
+      {
+        "name": "Fenna Drost",
+        "title": "Chief Risk Officer",
+        "company": "Larkfield Credit Union",
+        "url": "https://larkfieldcu.example/news/core-upgrade",
+        "quote": "Fenna Drost thanked Chief Risk Officer Ivo Castell",
+        "status": "here"
+      },
+      {
+        "name": "Priya Nandakumar",
+        "title": "VP of Information Security",
+        "company": "Larkfield Credit Union",
+        "url": "https://cusummit.example/agenda",
+        "quote": "Priya Nandakumar, VP of Information Security",
+        "status": "here"
+      },
+      {
+        "name": "Suri Whitcombe",
+        "title": "IT Director",
+        "company": "Larkfield Credit Union",
+        "url": "https://cusummit.example/agenda",
+        "quote": "Suri Whitcombe, IT Director, with Larkfield Credit Union",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Colm Dacey",
+      "title": "Chief Executive Officer",
+      "title_quote": "Colm Dacey Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Colm Dacey Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Colm Dacey Chief Executive Officer"
+    }
+  ]
+}

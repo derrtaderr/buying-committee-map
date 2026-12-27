@@ -90,5 +90,67 @@
         "quote": "Priyanka Dufresne reports to Renata Solberg, VP of Sales"
       }
     ]
-  }
+  },
+  "second": [
+    {
+      "name": "Imani Castellanos",
+      "title": "Chief Executive Officer",
+      "title_quote": "Imani Castellanos Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Imani Castellanos Chief Executive Officer",
+      "now": "yes",
+      "now_quote": "Imani Castellanos Chief Executive Officer"
+    },
+    {
+      "name": "Theo Brandvold",
+      "title": "Chief Financial Officer",
+      "title_quote": "Theo Brandvold Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Theo Brandvold Chief Financial Officer",
+      "now": "yes",
+      "now_quote": "Theo Brandvold Chief Financial Officer"
+    },
+    {
+      "name": "Renata Solberg",
+      "title": "VP of Sales",
+      "title_quote": "Renata Solberg VP of Sales",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Renata Solberg VP of Sales",
+      "now": "yes",
+      "now_quote": "Renata Solberg VP of Sales"
+    },
+    {
+      "name": "Oskar Nwachukwu",
+      "title": "Head of Information Security",
+      "title_quote": "Oskar Nwachukwu Head of Information Security",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Oskar Nwachukwu Head of Information Security",
+      "now": "yes",
+      "now_quote": "Oskar Nwachukwu Head of Information Security"
+    },
+    {
+      "name": "Priyanka Dufresne",
+      "title": "Director of Sales Operations",
+      "title_quote": "Priyanka Dufresne Director of Sales Operations",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Priyanka Dufresne Director of Sales Operations",
+      "now": "yes",
+      "now_quote": "Priyanka Dufresne Director of Sales Operations"
+    },
+    {
+      "name": "Callum Reyes-Ito",
+      "title": "Regional Sales Manager",
+      "title_quote": "Callum Reyes-Ito Regional Sales Manager",
+      "employer": "this_company",
+      "employer_name": "",
+      "employer_quote": "Callum Reyes-Ito Regional Sales Manager",
+      "now": "yes",
+      "now_quote": "Callum Reyes-Ito Regional Sales Manager"
+    }
+  ]
 }

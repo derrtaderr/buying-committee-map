@@ -1,0 +1,47 @@
+{
+  "people": {
+    "rafael-ituarte": [
+      "Chief Information Security Officer",
+      "current"
+    ],
+    "mirela-stanescu": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "joaquim-teles": [
+      "Security Manager",
+      "current"
+    ]
+  },
+  "refused": [
+    "Astrid Blomqvist",
+    "Pernille Dahlgaard",
+    "Hedda Rosenvinge",
+    "Fabrizio Lenoir"
+  ],
+  "roles": {
+    "decides": [
+      "rafael-ituarte"
+    ],
+    "runs": [
+      "joaquim-teles"
+    ],
+    "signs": [
+      "mirela-stanescu"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "rafael-ituarte": [
+      "mirela-stanescu",
+      "guess"
+    ],
+    "joaquim-teles": [
+      "rafael-ituarte",
+      "guess"
+    ]
+  }
+}
