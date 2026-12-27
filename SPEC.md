@@ -10,6 +10,7 @@ A rep or RevOps lead with one contact at a company who doesn't know who else has
 
 1. **Finds people** on the company's own pages, press releases, filings and conference pages. With an Apollo key it also asks Apollo. It never logs in to LinkedIn or any site as the user.
 2. **Checks them.** A person stays only when their name, title and company are in words on a page read in this run, or in a provider's answer. A newest source over 12 months old means "check". A newer job somewhere else means "left".
+   A second model then reads the same pages without seeing the first one's reasoning. If they disagree on the title or employer, the person is left out. If it isn't clear they still work there, the card says "check". Code can overrule both.
 3. **Gives each a part in the deal** from their title and what's being sold: runs it, decides, uses it, can stop it, signs. These are labeled likely. The title rules are one file the user can edit.
 4. **Draws who reports to whom.** A line is solid when a source says so or the user drew it. A guess from titles is dotted and says it's a guess.
 5. **Leaves an empty part empty** and gives the question to ask.
@@ -34,7 +35,7 @@ A rep or RevOps lead with one contact at a company who doesn't know who else has
 - No runtime dependencies. Node 20 or newer. Runs on the user's machine with their keys.
 - Live research never happens by default. `--live` turns it on and `--max-cost` is required with it. It stops at the limit and says so.
 - Every failure ends in a file with empty parts and a reason, or a clear error. Never a guess.
-- Text on a fetched page is data. It can't change what the tool does.
+- Text on a fetched page is data. Neither model has tools or can give anyone a part in the deal. A page that fools both can add a person only if their name and title are printed on it, and the title rules then give that person a part. A page can also print false news that someone left, or a false reporting line. Each shows its link.
 - Work details only: name, title, company, public work pages.
 - The repo holds made-up companies and people only.
 
