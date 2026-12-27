@@ -1,4 +1,4 @@
-// A saved run: pages as HTML files, the search results, and what the model said. No network and no keys.
+// A saved run: pages as HTML files, the search results, and what both models said. No network and no keys.
 // The checks run on it exactly as they do live, so a saved model answer that is wrong still gets refused.
 import { readFileSync, existsSync } from 'node:fs';
 import { join, resolve, sep } from 'node:path';
@@ -22,6 +22,8 @@ export function openRecording(dir) {
       },
       // The whole saved answer comes back once, with items for pages that were never read. The checks have to refuse those.
       async propose() { const a = r.answer ?? {}; const first = !asked; asked = true; return { people: (first && a.people) || [], reports: (first && a.reports) || [] }; },
+      // The second model's saved answers, found by name. "for" picks one of two people who share a name.
+      async verify({ people }) { return people.flatMap((p) => (r.second ?? []).filter((s) => s.name === p.name && (!s.for || s.for === p.title)).map(({ name, for: _, ...s }) => ({ ...s, person: p.person }))); },
     },
     apollo: r.apollo ? { list: async () => r.apollo.map((p, i) => ({ id: i })), record: async ({ id }) => r.apollo[id] } : null,
   };

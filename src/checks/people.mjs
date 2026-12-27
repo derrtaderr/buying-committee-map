@@ -10,7 +10,7 @@ import { LABEL, PLACE, TITLE_WORD } from './words.mjs';
 import { isInstruction } from './instructions.mjs';
 
 const MAX_QUOTE = 600;
-const NOT_A_JOB = /^(?:(?:keynote|guest|featured|panel) )?(?:speaker|panelist|moderator|author|guest|host|customer|client|attendee|contributor|winner|alumn\w+|student|employee|team member|staff)s?$/i;
+const NOT_A_JOB = /^(?:(?:keynote|guest|featured|panel) )?(?:speaker|panelist|moderator|author|guest|host|customer|client|attendee|contributor|champion|signer|approver|decision[- ]maker|winner|alumn\w+|student|employee|team member|staff)s?$/i;
 // Between a name and a title, these say the title is somebody else's.
 const SOMEONE_ELSE = /\b(reports? to|reporting to|works? (?:with|for|alongside)|alongside|replac\w+|thank\w*|office of|(?:advis[eo]r|assistant|secretary|aide|counsel|deputy) (?:to|for)|succeed\w*|together with|on behalf of|under (?:the|our)|hired by|led by|managed by|said (?:the|our))\b/i;
 const yearBefore = (today) => { const d = new Date(`${today}T00:00:00Z`); d.setUTCFullYear(d.getUTCFullYear() - 1); return d.toISOString().slice(0, 10); };
@@ -90,7 +90,7 @@ function gate(raw, { byUrl, company, related, names, also, rules }) {
   }
   if (cut) return no(cut);
   let where = null; let at = null;
-  for (const s of spots) { where = employerAt(page, s, s.start + tie.title.end, company, related, others, also); at = s; if (where.ours) break; }
+  for (const s of spots) { where = employerAt(page, s, s.start + tie.title.end, company, related, others, also, { titleStart: s.start + tie.title.start, self: name }); at = s; if (where.ours) break; }
   if (!where.ours) return no(where.why);
   return { claim: { kind: 'page', name, title, quote, page, at, doubt: raw.status === 'left' || raw.status === 'unsure' } };
 }
@@ -164,6 +164,9 @@ function settle(claims, namesakes, { company, names, today, rules }) {
   return person;
 }
 
+/** Notes for the rest of the run that do not belong in the file. */
+const hide = (person, variants, fromPage) => Object.defineProperties(person, { variants: { value: variants }, fromPage: { value: fromPage } });
+
 /** Keeps an id on the same person from run to run, even when a second person with the name turns up. */
 function giveIds(groups, previous, rules) {
   const used = new Set();
@@ -199,11 +202,11 @@ export function checkPeople({ proposals, pages, records = [], company, rules, to
     return parts.map((part) => {
       part.pages = pages.filter((p) => all.some((c) => findAll(p.flat, c.name).length));
       const person = settle(part, parts.filter((x) => x !== part), { company, names, today, rules });
-      return Object.defineProperty(person, 'variants', { value: [...new Set(all.map((c) => c.name))], enumerable: false });
+      return hide(person, [...new Set(all.map((c) => c.name))], part.some((c) => c.kind === 'page'));
     });
   });
   giveIds(groups, previous, rules);
-  const people = groups.flat().map((p) => Object.defineProperty({ id: p.id, ...p }, 'variants', { value: p.variants, enumerable: false }));
+  const people = groups.flat().map((p) => hide({ id: p.id, ...p }, p.variants, p.fromPage));
   // Someone already known to have left does not come back on a page older than the news.
   for (const p of people) {
     const was = previous.find((o) => o.id === p.id && o.status === 'left'); if (!was || p.status === 'left') continue;

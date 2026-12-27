@@ -3,6 +3,7 @@ import { VERSION, emptyEdits } from '../account-file.mjs';
 import { makeCompany } from '../checks/company.mjs';
 import { checkPeople } from '../checks/people.mjs';
 import { checkReports } from '../checks/reports.mjs';
+import { applySecond, passagesFor } from '../checks/second.mjs';
 import { assignRoles, guessReports, readOffer } from '../roles/roles.mjs';
 import { readTitle } from '../roles/titles.mjs';
 import { readRecord } from './apollo.mjs';
@@ -12,6 +13,7 @@ import { isSkipped } from './net.mjs';
 import { GUESSES, ownLinks, orderHits, queries } from './plan.mjs';
 
 const MAX_PAGES = 16; const PAGE_CHARS = 24_000; const BATCH_CHARS = 60_000;
+const SECOND_PEOPLE = 12; const SECOND_CHARS = 40_000; // how much one call of the second check holds
 
 export async function research({ name, domain, selling, provider, apollo = null, rules, today, now = () => new Date().toISOString(), mode, previous = null, maxPeople = 30, budget = null, log = () => {} }) {
   const company = makeCompany(name, domain); const notes = []; const pages = []; const tried = new Set(); let stopped = null;
@@ -62,16 +64,32 @@ export async function research({ name, domain, selling, provider, apollo = null,
     }
   });
   // 5. Apollo, when asked for.
-  const records = []; let apolloFailed = false;
+  const records = []; let apolloFailed = false; let stopped2 = false;
   if (apollo) await guard(async () => {
     try { for (const p of await apollo.list(company.domain, maxPeople)) { const r = await apollo.record(p); if (r) records.push(readRecord(r, { company, today, fetchedAt: now() })); } } catch (e) { if (e instanceof LimitReached) throw e; apolloFailed = true; note(`Apollo stopped: ${e.message}`); }
   });
 
-  // From here on it is code only.
   const checked = checkPeople({ proposals: said.people, pages, records, company, rules, today, previous: previous?.people ?? [] });
   const rank = (p) => readTitle(p.title, rules).rank; const parts = new Set(assignRoles(checked.people, selling, rules).roles.map((r) => r.personId));
   const sorted = [...checked.people].sort((a, b) => Number(parts.has(b.id)) - Number(parts.has(a.id)) || rank(b) - rank(a) || a.name.localeCompare(b.name));
-  const people = sorted.slice(0, maxPeople); const cut = sorted.slice(maxPeople);
+  // 6. A second model, one that never sees the first one's answer, has to agree about everyone who came from a page.
+  const people = []; const refused = []; const queue = [...sorted];
+  while (queue.length && people.length < maxPeople) {
+    const group = []; let chars = 0; let room = maxPeople - people.length;
+    while (queue.length && room > 0 && group.length < SECOND_PEOPLE) {
+      if (!queue[0].fromPage) { people.push(queue.shift()); room--; continue; }
+      const p = passagesFor(queue[0], pages); const n = JSON.stringify(p.passages).length; if (group.length && chars + n > SECOND_CHARS) break;
+      group.push({ person: queue.shift(), ...p }); chars += n; room--;
+    }
+    if (!group.length) continue;
+    let answers = null;
+    if (!stopped2) await guard(async () => {
+      try { answers = await provider.verify({ company: { name: company.name, domain: company.domain }, today, people: group.map((g, i) => ({ person: i + 1, name: g.person.name, title: g.person.title, passages: g.passages })) }); } catch (e) { if (e instanceof LimitReached) stopped2 = true; if (e instanceof LimitReached || e.fatal) throw e; failed++; note(`the second check failed: ${e.message}`); }
+    });
+    if (!answers) { for (const g of group) refused.push({ text: `${g.person.name}, ${g.person.title}`, reason: 'the second check did not run, so they were not added' }); continue; }
+    const r = applySecond({ asked: group, answers, company, today }); people.push(...r.kept); refused.push(...r.refusals);
+  }
+  const cut = queue;
   for (const p of cut) note(`left out, because the list stops at ${maxPeople} people`, `${p.name}, ${p.title}`);
   const kept = new Set(people.map((p) => p.id));
   const sourced = checkReports({ proposals: said.reports, pages, lookup: (n) => checked.lookup(n).filter((p) => kept.has(p.id)), company, today });
@@ -84,7 +102,9 @@ export async function research({ name, domain, selling, provider, apollo = null,
   return {
     version: VERSION, company: { name: company.name, domain: company.domain }, selling, generatedAt: now(), mode, spend,
     // complete is false when some of the looking did not happen. Then "not found" means nothing.
-    run: { complete: !stopped && !failed && !apolloFailed && (pages.length > 0 || records.length > 0), pagesRead: pages.length, offer: offer?.id ?? null },
-    people, roles, reports: [...sourced.lines, ...guesses], gaps, changes: [], refusals: [...checked.refusals, ...sourced.refusals, ...notes], edits: emptyEdits(),
+    run: { complete: !stopped && !failed && !apolloFailed && (pages.length > 0 || records.length > 0), pagesRead: pages.length, offer: offer?.id ?? null, stopped,
+      // Found, but past --max-people. A rerun must not call them missing.
+      leftOut: cut.map((p) => p.id) },
+    people, roles, reports: [...sourced.lines, ...guesses], gaps, changes: [], refusals: [...checked.refusals, ...refused, ...sourced.refusals, ...notes], edits: emptyEdits(),
   };
 }

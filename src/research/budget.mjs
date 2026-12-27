@@ -27,14 +27,15 @@ export function usageUsd(model, usage = {}) {
 
 export function makeBudget(limit) {
   if (!(Number.isFinite(limit) && limit > 0)) throw new PlainError('--max-cost needs an amount in dollars above zero, like --max-cost 2');
-  let spent = 0; let held = 0;
+  let spent = 0; let held = 0; let passed = '';
   return {
     get spent() { return spent; }, limit,
-    /** Runs `call` only if its worst case fits. `actual(answer)` says what it really cost. No answer means the worst case is counted. */
-    async pay(worst, what, call, actual) {
-      if (spent + held + worst > limit + 1e-9) throw new LimitReached(`stopped at the spending limit: ${what} could cost up to $${worst.toFixed(2)}, and $${Math.max(0, limit - spent - held).toFixed(2)} of $${limit.toFixed(2)} was left`);
+    /** Runs `call` only if its worst case fits. `actual(answer)` says what it really cost. No answer means the worst case is counted. `keep` is room to leave for what has to follow. */
+    async pay(worst, what, call, actual, keep = 0) {
+      if (passed) throw new LimitReached(passed);
+      if (spent + held + worst + keep > limit + 1e-9) throw new LimitReached(`stopped at the spending limit: ${what}${keep ? ' and checking what it finds' : ''} could cost up to $${(worst + keep).toFixed(2)}, and $${Math.max(0, limit - spent - held).toFixed(2)} of $${limit.toFixed(2)} was left`);
       held += worst; let cost = worst;
-      try { const answer = await call(); cost = actual(answer); return answer; } catch (e) { if (e.unbilled) cost = 0; throw e; } finally { held -= worst; spent += cost; }
+      try { const answer = await call(); cost = actual(answer); return answer; } catch (e) { if (e.unbilled) cost = 0; throw e; } finally { held -= worst; spent += cost; if (spent > limit + 1e-9) passed ||= `stopped: ${what} cost more than was set aside and passed the limit of $${limit.toFixed(2)} by $${(spent - limit).toFixed(2)}`; }
     },
   };
 }

@@ -26,8 +26,8 @@ export function previousRun(file, domain) {
 /** Puts a run on top of the file as it is now, so edits made while research ran are kept. */
 export function mergeInto(previous, fresh) {
   if (!previous) return fresh;
-  const m = mergeRun(previous, fresh); if (fresh.run.complete) return m;
-  // Part of the looking did not happen, so nobody is marked as missing.
-  const found = new Set(fresh.people.map((p) => p.id)); const old = new Map(previous.people.map((p) => [p.id, p]));
-  return { ...m, people: m.people.map((p) => (found.has(p.id) ? p : old.get(p.id))), changes: m.changes.filter((c) => !(c.kind === 'missing' && c.at === fresh.generatedAt && !found.has(c.personId))) };
+  const m = mergeRun(previous, fresh); const leftOut = new Set(fresh.run.leftOut); if (fresh.run.complete && !leftOut.size) return m;
+  // Part of the looking did not happen, so nobody is marked as missing. Someone past --max-people was found, so they are not missing either.
+  const found = new Set(fresh.people.map((p) => p.id)); const spare = (id) => !found.has(id) && (!fresh.run.complete || leftOut.has(id)); const old = new Map(previous.people.map((p) => [p.id, p]));
+  return { ...m, people: m.people.map((p) => (spare(p.id) ? old.get(p.id) : p)), changes: m.changes.filter((c) => !(c.kind === 'missing' && c.at === fresh.generatedAt && spare(c.personId))) };
 }
