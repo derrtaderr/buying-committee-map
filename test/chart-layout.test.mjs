@@ -24,7 +24,7 @@ test('people on one layer share a top edge, and a manager is always above', () =
   assert.equal(l.nodes['marcus-oyelaran'].y, l.nodes['elena-voss'].y);
   for (const f of ['northwind', 'harborline']) { const w = view(load(f)); const m = place(w); for (const [id, b] of Object.entries(w.managers)) assert.ok(m.nodes[id].y >= m.nodes[b].y + m.nodes[b].h); }
 });
-test('30 people fit a laptop at a readable size', () => assert.ok(place(view(load('harborline'))).width <= 2100));
+test('30 people fit a laptop at a readable size', () => assert.ok(place(view(load('harborline'))).width <= 1980));
 test('nobody without a known manager gets a line, and they sit under a label', () => {
   const l = layout({ ids: ['a', 'b', 'c'], managers: { b: 'a' }, lines: { b: 'source' }, heights: { a: 90, b: 90, c: 90 } });
   const label = l.labels.find((x) => x.text === 'No known manager');
