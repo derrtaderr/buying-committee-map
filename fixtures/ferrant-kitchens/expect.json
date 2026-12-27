@@ -1,0 +1,77 @@
+{
+  "people": {
+    "lisbet-nakagawa": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "raoul-steyn": [
+      "Chief Information Officer",
+      "current"
+    ],
+    "hester-blom": [
+      "VP, Legal",
+      "current"
+    ],
+    "ambrose-keating": [
+      "Founder and Chief Executive Officer",
+      "current"
+    ],
+    "delphine-okafor-reed": [
+      "VP of People Operations",
+      "current"
+    ],
+    "gunnar-prewitt": [
+      "Director of Restaurant Systems",
+      "left"
+    ],
+    "magnus-tiller": [
+      "Director of Restaurant Systems",
+      "current"
+    ],
+    "oona-vasquez-lind": [
+      "Regional Operations Manager, Midwest",
+      "current"
+    ],
+    "philippa-roan": [
+      "Assistant to Chief Financial Officer",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "delphine-okafor-reed"
+    ],
+    "uses": [
+      "oona-vasquez-lind"
+    ],
+    "stops": [
+      "hester-blom",
+      "raoul-steyn"
+    ],
+    "signs": [
+      "lisbet-nakagawa"
+    ]
+  },
+  "gaps": [
+    "runs"
+  ],
+  "lines": {
+    "lisbet-nakagawa": [
+      "ambrose-keating",
+      "guess"
+    ],
+    "raoul-steyn": [
+      "ambrose-keating",
+      "guess"
+    ],
+    "delphine-okafor-reed": [
+      "ambrose-keating",
+      "guess"
+    ],
+    "hester-blom": [
+      "ambrose-keating",
+      "guess"
+    ]
+  }
+}

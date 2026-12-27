@@ -1,0 +1,261 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Coldspur Energy",
+  "domain": "coldspurenergy.example",
+  "selling": "field service management",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://gridtalkpod.example/episodes/112-lines-in-winter",
+      "title": "Grid Talk 112: Lines in winter, with Coldspur Energy"
+    },
+    {
+      "url": "https://gridtalkpod.example/episodes/118-listener-mail",
+      "title": "Grid Talk 118: Listener mail"
+    },
+    {
+      "url": "https://coldspurenergy.example/about/group",
+      "title": "Coldspur Energy and the Aldermoor Group"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://coldspurenergy.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://coldspurenergy.example/about/team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://coldspurenergy.example/about/group",
+      "file": "group.html"
+    },
+    {
+      "url": "https://gridtalkpod.example/episodes/112-lines-in-winter",
+      "file": "ep112.html"
+    },
+    {
+      "url": "https://gridtalkpod.example/episodes/118-listener-mail",
+      "file": "ep118.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "field service",
+      "operations"
+    ],
+    "runs": [
+      "field service",
+      "operations"
+    ],
+    "uses": [
+      "field service"
+    ],
+    "stops": [
+      "it",
+      "security"
+    ],
+    "why": "It schedules and tracks crews in the field, so the field service budget pays for it."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Stellan Arbuthnot",
+        "title": "Chief Executive Officer",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Stellan Arbuthnot | Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Valentina Krog",
+        "title": "Chief Operating Officer",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Valentina Krog | Chief Operating Officer",
+        "status": "here"
+      },
+      {
+        "name": "Henrike Boateng",
+        "title": "Chief Financial Officer",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Henrike Boateng | Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Josiah Penhallow",
+        "title": "VP of Field Operations",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Josiah Penhallow | VP of Field Operations",
+        "status": "here"
+      },
+      {
+        "name": "Fintan Morrow",
+        "title": "Director of Health and Safety",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Fintan Morrow | Director of Health and Safety",
+        "status": "here"
+      },
+      {
+        "name": "Zuleika Harmon",
+        "title": "Director of Information Technology",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Zuleika Harmon | Director of Information Technology",
+        "status": "here"
+      },
+      {
+        "name": "Merrick Tolland",
+        "title": "Director of Customer Programs",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Merrick Tolland | Director of Customer Programs",
+        "status": "here"
+      },
+      {
+        "name": "Corwin Estrada-Webb",
+        "title": "Procurement Manager",
+        "company": "Coldspur Energy",
+        "url": "https://coldspurenergy.example/about/team",
+        "quote": "Corwin Estrada-Webb | Procurement Manager",
+        "status": "here"
+      },
+      {
+        "name": "Josiah Penhallow",
+        "title": "VP of Field Operations",
+        "company": "Coldspur Energy",
+        "url": "https://gridtalkpod.example/episodes/112-lines-in-winter",
+        "quote": "Josiah Penhallow, VP of Field Operations at Coldspur Energy",
+        "status": "here"
+      },
+      {
+        "name": "Valentina Krog",
+        "title": "Chief Operating Officer",
+        "company": "Coldspur Energy",
+        "url": "https://gridtalkpod.example/episodes/112-lines-in-winter",
+        "quote": "Valentina Krog, Chief Operating Officer at Coldspur Energy",
+        "status": "here"
+      },
+      {
+        "name": "Ignatius Colby",
+        "title": "VP of Field Operations",
+        "company": "Coldspur Energy",
+        "url": "https://gridtalkpod.example/episodes/112-lines-in-winter",
+        "quote": "Ignatius Colby, VP of Field Operations at Coldspur Energy in the years before Josiah",
+        "status": "left"
+      },
+      {
+        "name": "Merrick Tolland",
+        "title": "Director of Customer Programs",
+        "company": "Coldspur Energy",
+        "url": "https://gridtalkpod.example/episodes/118-listener-mail",
+        "quote": "Merrick Tolland, Director of Customer Programs at Coldspur Energy when we booked it in spring",
+        "status": "unsure"
+      }
+    ],
+    "reports": [
+      {
+        "person": "Josiah Penhallow",
+        "manager": "Valentina Krog",
+        "url": "https://gridtalkpod.example/episodes/112-lines-in-winter",
+        "quote": "Josiah Penhallow reports to Valentina Krog, Chief Operating Officer at Coldspur Energy"
+      }
+    ]
+  },
+  "second": [
+    {
+      "name": "Henrike Boateng",
+      "title": "Chief Financial Officer",
+      "title_quote": "Henrike Boateng | Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Henrike Boateng | Chief Financial Officer"
+    },
+    {
+      "name": "Zuleika Harmon",
+      "title": "Director of Information Technology",
+      "title_quote": "Zuleika Harmon | Director of Information Technology",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Zuleika Harmon | Director of Information Technology"
+    },
+    {
+      "name": "Stellan Arbuthnot",
+      "title": "Chief Executive Officer",
+      "title_quote": "Stellan Arbuthnot | Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Stellan Arbuthnot | Chief Executive Officer"
+    },
+    {
+      "name": "Valentina Krog",
+      "title": "Chief Operating Officer",
+      "title_quote": "Valentina Krog | Chief Operating Officer",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Valentina Krog | Chief Operating Officer"
+    },
+    {
+      "name": "Ignatius Colby",
+      "title": "VP of Field Operations",
+      "title_quote": "Ignatius Colby, VP of Field Operations",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Ignatius Colby, VP of Field Operations at Coldspur Energy",
+      "now": "left",
+      "now_quote": "Ignatius Colby, VP of Field Operations at Coldspur Energy in the years before Josiah, restores canoes in Maine these days and sent us a voice memo."
+    },
+    {
+      "name": "Josiah Penhallow",
+      "title": "VP of Field Operations",
+      "title_quote": "Josiah Penhallow, VP of Field Operations",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Josiah Penhallow, VP of Field Operations at Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Josiah Penhallow | VP of Field Operations"
+    },
+    {
+      "name": "Fintan Morrow",
+      "title": "Director of Health and Safety",
+      "title_quote": "Fintan Morrow | Director of Health and Safety",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Fintan Morrow | Director of Health and Safety"
+    },
+    {
+      "name": "Merrick Tolland",
+      "title": "Director of Customer Programs",
+      "title_quote": "Merrick Tolland | Director of Customer Programs",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Merrick Tolland | Director of Customer Programs"
+    },
+    {
+      "name": "Corwin Estrada-Webb",
+      "title": "Procurement Manager",
+      "title_quote": "Corwin Estrada-Webb | Procurement Manager",
+      "employer": "this_company",
+      "employer_name": "Coldspur Energy",
+      "employer_quote": "Our team | Coldspur Energy",
+      "now": "yes",
+      "now_quote": "Corwin Estrada-Webb | Procurement Manager"
+    }
+  ]
+}

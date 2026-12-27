@@ -1,0 +1,81 @@
+{
+  "people": {
+    "emeka-thornquist": [
+      "Senior Vice President, General Counsel and Secretary",
+      "current"
+    ],
+    "keiko-arrizabalaga": [
+      "Executive Vice President and Chief Financial Officer",
+      "current"
+    ],
+    "priyanka-stroud": [
+      "Vice President and Chief Accounting Officer",
+      "current"
+    ],
+    "anton-reuss": [
+      "Director of Indirect Sourcing",
+      "current"
+    ],
+    "hollis-brandvold": [
+      "President and Chief Executive Officer",
+      "current"
+    ],
+    "farouk-lindemann": [
+      "Senior Vice President, Manufacturing",
+      "left"
+    ],
+    "marisol-enderby": [
+      "Senior Vice President, Manufacturing",
+      "current"
+    ],
+    "sunniva-delacroix-boyd": [
+      "Senior Vice President, Worldwide Sales",
+      "current"
+    ],
+    "gwendolyn-mbeki-strand": [
+      "Director, Internal Audit",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "keiko-arrizabalaga"
+    ],
+    "runs": [
+      "priyanka-stroud"
+    ],
+    "stops": [
+      "emeka-thornquist",
+      "anton-reuss"
+    ],
+    "signs": [
+      "keiko-arrizabalaga"
+    ]
+  },
+  "gaps": [
+    "uses"
+  ],
+  "lines": {
+    "emeka-thornquist": [
+      "hollis-brandvold",
+      "guess"
+    ],
+    "keiko-arrizabalaga": [
+      "hollis-brandvold",
+      "guess"
+    ],
+    "priyanka-stroud": [
+      "keiko-arrizabalaga",
+      "guess"
+    ],
+    "marisol-enderby": [
+      "hollis-brandvold",
+      "guess"
+    ],
+    "sunniva-delacroix-boyd": [
+      "hollis-brandvold",
+      "guess"
+    ]
+  }
+}

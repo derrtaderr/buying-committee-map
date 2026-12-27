@@ -1,0 +1,62 @@
+{
+  "people": {
+    "agidius-rohrl": [
+      "Exportleiter",
+      "check"
+    ],
+    "anouk-desiree-fassler": [
+      "Leiterin IT",
+      "current"
+    ],
+    "bjorn-øverland": [
+      "Werkleiter Linz",
+      "check"
+    ],
+    "francoise-grunwald-petit": [
+      "Leiterin Recht und Compliance",
+      "current"
+    ],
+    "gotz-vannier": [
+      "Kaufmännischer Leiter",
+      "current"
+    ],
+    "hannelore-weißgerber": [
+      "Leiterin Einkauf",
+      "left"
+    ],
+    "jordis-krahenbuhl": [
+      "Geschäftsführerin",
+      "current"
+    ],
+    "søren-muhlbach": [
+      "Leiter Einkauf",
+      "current"
+    ],
+    "umit-karagoz": [
+      "Produktionsleiter",
+      "current"
+    ],
+    "zaneta-konigsberger": [
+      "Leiterin Qualitätssicherung",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "runs": [
+      "zaneta-konigsberger"
+    ],
+    "stops": [
+      "francoise-grunwald-petit",
+      "anouk-desiree-fassler"
+    ],
+    "signs": [
+      "jordis-krahenbuhl"
+    ]
+  },
+  "gaps": [
+    "decides",
+    "uses"
+  ],
+  "lines": {}
+}

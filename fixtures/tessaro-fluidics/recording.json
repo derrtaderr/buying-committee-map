@@ -1,0 +1,264 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Tessaro Fluidics",
+  "domain": "tessarofluidics.example",
+  "selling": "procurement software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://daytonindustry.example/2026/11/12/tessaro-quality-delays",
+      "title": "Tessaro Fluidics works through quality delays in Dayton"
+    },
+    {
+      "url": "https://tessarofluidics.example/news/2026-09-14/new-hands-at-dayton",
+      "title": "New hands at Dayton"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://tessarofluidics.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://tessarofluidics.example/team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://tessarofluidics.example/news/2026-09-14/new-hands-at-dayton",
+      "file": "dayton.html"
+    },
+    {
+      "url": "https://daytonindustry.example/2026/11/12/tessaro-quality-delays",
+      "file": "trade.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "procurement",
+      "finance"
+    ],
+    "runs": [
+      "procurement"
+    ],
+    "uses": [
+      "procurement"
+    ],
+    "stops": [
+      "finance",
+      "it",
+      "security"
+    ],
+    "why": "Procurement owns buying and its tools, so it pays for them."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Maren Oduya",
+        "title": "Chief Executive Officer",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Maren Oduya Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Callum Reyes-Whitford",
+        "title": "Chief Financial Officer",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Callum Reyes-Whitford Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Ingrid Paszek",
+        "title": "VP, Supply Chain",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Ingrid Paszek VP, Supply Chain",
+        "status": "here"
+      },
+      {
+        "name": "Dmitri Halloway",
+        "title": "VP, Operations",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Dmitri Halloway VP, Operations",
+        "status": "here"
+      },
+      {
+        "name": "Tobias Quennell",
+        "title": "Director of Procurement",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Tobias Quennell Director of Procurement",
+        "status": "here"
+      },
+      {
+        "name": "Rosalind Achterberg",
+        "title": "Director of Quality",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Rosalind Achterberg Director of Quality",
+        "status": "here"
+      },
+      {
+        "name": "Shreya Vantongeren",
+        "title": "General Counsel",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Shreya Vantongeren General Counsel",
+        "status": "here"
+      },
+      {
+        "name": "Luc Abernethy-Diaz",
+        "title": "Head of Information Security",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Luc Abernethy-Diaz Head of Information Security",
+        "status": "here"
+      },
+      {
+        "name": "Winifred Sorkin",
+        "title": "Executive Assistant to the Chief Executive Officer",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/team",
+        "quote": "Winifred Sorkin Executive Assistant to the Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Dmitri Halloway",
+        "title": "VP, Operations",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/news/2026-09-14/new-hands-at-dayton",
+        "quote": "After eleven years as VP, Operations, Dmitri Halloway has handed over the keys to the Dayton plant",
+        "status": "left"
+      },
+      {
+        "name": "Perpetua Nkemelu",
+        "title": "VP, Operations",
+        "company": "Tessaro Fluidics",
+        "url": "https://tessarofluidics.example/news/2026-09-14/new-hands-at-dayton",
+        "quote": "Perpetua Nkemelu, VP, Operations, now walks the floor every morning.",
+        "status": "here"
+      },
+      {
+        "name": "Rosalind Achterberg",
+        "title": "Director of Quality",
+        "company": "Tessaro Fluidics",
+        "url": "https://daytonindustry.example/2026/11/12/tessaro-quality-delays",
+        "quote": "Rosalind Achterberg, Director of Quality at Tessaro Fluidics, has not been seen at the Dayton site since August.",
+        "status": "unsure"
+      },
+      {
+        "name": "Tobias Quennell",
+        "title": "Director of Procurement",
+        "company": "Tessaro Fluidics",
+        "url": "https://daytonindustry.example/2026/11/12/tessaro-quality-delays",
+        "quote": "Tobias Quennell, Director of Procurement at Tessaro Fluidics",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Callum Reyes-Whitford",
+      "title": "Chief Financial Officer",
+      "title_quote": "Callum Reyes-Whitford\nChief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Callum Reyes-Whitford\nChief Financial Officer"
+    },
+    {
+      "name": "Shreya Vantongeren",
+      "title": "General Counsel",
+      "title_quote": "Shreya Vantongeren\nGeneral Counsel",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Shreya Vantongeren\nGeneral Counsel"
+    },
+    {
+      "name": "Luc Abernethy-Diaz",
+      "title": "Head of Information Security",
+      "title_quote": "Luc Abernethy-Diaz\nHead of Information Security",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Luc Abernethy-Diaz\nHead of Information Security"
+    },
+    {
+      "name": "Tobias Quennell",
+      "title": "Director of Procurement",
+      "title_quote": "Tobias Quennell, Director of Procurement",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Tobias Quennell, Director of Procurement at Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Tobias Quennell, Director of Procurement at Tessaro Fluidics, said castings from a new foundry should clear the backlog by spring."
+    },
+    {
+      "name": "Maren Oduya",
+      "title": "Chief Executive Officer",
+      "title_quote": "Maren Oduya\nChief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Maren Oduya\nChief Executive Officer"
+    },
+    {
+      "name": "Dmitri Halloway",
+      "title": "VP, Operations",
+      "title_quote": "Dmitri Halloway\nVP, Operations",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "left",
+      "now_quote": "After eleven years as VP, Operations, Dmitri Halloway has handed over the keys to the Dayton plant and is enjoying a slower life by the lake."
+    },
+    {
+      "name": "Ingrid Paszek",
+      "title": "VP, Supply Chain",
+      "title_quote": "Ingrid Paszek\nVP, Supply Chain",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Ingrid Paszek\nVP, Supply Chain"
+    },
+    {
+      "name": "Perpetua Nkemelu",
+      "title": "VP, Operations",
+      "title_quote": "Perpetua Nkemelu, VP, Operations",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "New hands at Dayton | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Perpetua Nkemelu, VP, Operations, now walks the floor every morning."
+    },
+    {
+      "name": "Rosalind Achterberg",
+      "title": "Director of Quality",
+      "title_quote": "Rosalind Achterberg, Director of Quality",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Rosalind Achterberg, Director of Quality at Tessaro Fluidics",
+      "now": "unclear",
+      "now_quote": "A spokesperson declined to say whether the director would be back, or whether the post was open."
+    },
+    {
+      "name": "Winifred Sorkin",
+      "title": "Executive Assistant to the Chief Executive Officer",
+      "title_quote": "Winifred Sorkin\nExecutive Assistant to the Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Tessaro Fluidics",
+      "employer_quote": "Our team | Tessaro Fluidics",
+      "now": "yes",
+      "now_quote": "Winifred Sorkin\nExecutive Assistant to the Chief Executive Officer"
+    }
+  ]
+}

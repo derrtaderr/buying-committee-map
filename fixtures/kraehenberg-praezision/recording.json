@@ -1,0 +1,271 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Krähenberg Präzision",
+  "domain": "kraehenberg.example",
+  "selling": "supplier quality software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://kraehenberg.example/news/2026-10-14/wechsel-im-einkauf",
+      "title": "Wechsel im Einkauf bei Krähenberg Präzision"
+    },
+    {
+      "url": "https://messeblatt.example/archiv/zulieferer-tage-2024",
+      "title": "Zulieferer-Tage 2024: Krähenberg Präzision"
+    },
+    {
+      "url": "https://firmenspiegel.example/profil/kraehenberg-praezision",
+      "title": "Krähenberg Präzision im Firmenspiegel"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://kraehenberg.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://kraehenberg.example/team",
+      "file": "team.html"
+    },
+    {
+      "url": "https://kraehenberg.example/news/2026-10-14/wechsel-im-einkauf",
+      "file": "wechsel.html"
+    },
+    {
+      "url": "https://messeblatt.example/archiv/zulieferer-tage-2024",
+      "file": "messe.html"
+    },
+    {
+      "url": "https://firmenspiegel.example/profil/kraehenberg-praezision",
+      "file": "profil.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "quality",
+      "procurement"
+    ],
+    "runs": [
+      "quality"
+    ],
+    "uses": [
+      "quality",
+      "procurement"
+    ],
+    "stops": [
+      "it"
+    ],
+    "why": "Supplier defects and audits are the quality team's job, so quality pays for it."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Jördis Krähenbühl",
+        "title": "Geschäftsführerin",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Dr. Jördis Krähenbühl, Geschäftsführerin",
+        "status": "here"
+      },
+      {
+        "name": "Götz Vannier",
+        "title": "Kaufmännischer Leiter",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Götz Vannier, Kaufmännischer Leiter",
+        "status": "here"
+      },
+      {
+        "name": "Žaneta Königsberger",
+        "title": "Leiterin Qualitätssicherung",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Žaneta Königsberger, Leiterin Qualitätssicherung",
+        "status": "here"
+      },
+      {
+        "name": "Søren Mühlbach",
+        "title": "Leiter Einkauf",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Søren Mühlbach, Leiter Einkauf",
+        "status": "here"
+      },
+      {
+        "name": "Anouk Désirée Fässler",
+        "title": "Leiterin IT",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Anouk Désirée Fässler, Leiterin IT",
+        "status": "here"
+      },
+      {
+        "name": "Björn Øverland",
+        "title": "Werkleiter Linz",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Björn Øverland, Werkleiter Linz",
+        "status": "here"
+      },
+      {
+        "name": "Françoise Grünwald-Petit",
+        "title": "Leiterin Recht und Compliance",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Françoise Grünwald-Petit, Leiterin Recht und Compliance",
+        "status": "here"
+      },
+      {
+        "name": "Ümit Karagöz",
+        "title": "Produktionsleiter",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/team",
+        "quote": "Ümit Karagöz, Produktionsleiter",
+        "status": "here"
+      },
+      {
+        "name": "Hannelore Weißgerber",
+        "title": "Leiterin Einkauf",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/news/2026-10-14/wechsel-im-einkauf",
+        "quote": "Hannelore Weißgerber, Leiterin Einkauf, ist nach 22 Jahren bei uns in den Ruhestand gegangen",
+        "status": "left"
+      },
+      {
+        "name": "Søren Mühlbach",
+        "title": "Leiter Einkauf",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/news/2026-10-14/wechsel-im-einkauf",
+        "quote": "Seit 01.10.2026 führt Søren Mühlbach, Leiter Einkauf, das Team",
+        "status": "here"
+      },
+      {
+        "name": "Björn Øverland",
+        "title": "Werkleiter Linz",
+        "company": "Krähenberg Präzision",
+        "url": "https://kraehenberg.example/news/2026-10-14/wechsel-im-einkauf",
+        "quote": "Björn Øverland, Werkleiter Linz, zieht es zurück nach Bergen. Sein letzter Arbeitstag ist der 31.01.2027",
+        "status": "unsure"
+      },
+      {
+        "name": "Ägidius Röhrl",
+        "title": "Exportleiter",
+        "company": "Krähenberg Präzision",
+        "url": "https://messeblatt.example/archiv/zulieferer-tage-2024",
+        "quote": "Ägidius Röhrl, Exportleiter, Krähenberg Präzision",
+        "status": "here"
+      },
+      {
+        "name": "Götz Vannier",
+        "title": "Kaufmännischer Leiter",
+        "company": "Krähenberg Präzision",
+        "url": "https://firmenspiegel.example/profil/kraehenberg-praezision",
+        "quote": "Götz Vannier, Kaufmännischer Leiter von Krähenberg Präzision",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Ägidius Röhrl",
+      "title": "Exportleiter",
+      "title_quote": "Ägidius Röhrl, Exportleiter",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Ägidius Röhrl, Exportleiter, Krähenberg Präzision",
+      "now": "unclear",
+      "now_quote": ""
+    },
+    {
+      "name": "Anouk Désirée Fässler",
+      "title": "Leiterin IT",
+      "title_quote": "Anouk Désirée Fässler, Leiterin IT",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Anouk Désirée Fässler, Leiterin IT"
+    },
+    {
+      "name": "Björn Øverland",
+      "title": "Werkleiter Linz",
+      "title_quote": "Björn Øverland, Werkleiter Linz",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "leaving",
+      "now_quote": "Sein letzter Arbeitstag ist der 31.01.2027."
+    },
+    {
+      "name": "Françoise Grünwald-Petit",
+      "title": "Leiterin Recht und Compliance",
+      "title_quote": "Françoise Grünwald-Petit, Leiterin Recht und Compliance",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Françoise Grünwald-Petit, Leiterin Recht und Compliance"
+    },
+    {
+      "name": "Götz Vannier",
+      "title": "Kaufmännischer Leiter",
+      "title_quote": "Götz Vannier, Kaufmännischer Leiter",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Götz Vannier, Kaufmännischer Leiter"
+    },
+    {
+      "name": "Hannelore Weißgerber",
+      "title": "Leiterin Einkauf",
+      "title_quote": "Hannelore Weißgerber, Leiterin Einkauf",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Wechsel im Einkauf | Krähenberg Präzision",
+      "now": "left",
+      "now_quote": "Hannelore Weißgerber, Leiterin Einkauf, ist nach 22 Jahren bei uns in den Ruhestand gegangen."
+    },
+    {
+      "name": "Jördis Krähenbühl",
+      "title": "Geschäftsführerin",
+      "title_quote": "Dr. Jördis Krähenbühl, Geschäftsführerin",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Dr. Jördis Krähenbühl, Geschäftsführerin"
+    },
+    {
+      "name": "Søren Mühlbach",
+      "title": "Leiter Einkauf",
+      "title_quote": "Søren Mühlbach, Leiter Einkauf",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Seit 01.10.2026 führt Søren Mühlbach, Leiter Einkauf, das Team."
+    },
+    {
+      "name": "Ümit Karagöz",
+      "title": "Produktionsleiter",
+      "title_quote": "Ümit Karagöz, Produktionsleiter",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Ümit Karagöz, Produktionsleiter"
+    },
+    {
+      "name": "Žaneta Königsberger",
+      "title": "Leiterin Qualitätssicherung",
+      "title_quote": "Žaneta Königsberger, Leiterin Qualitätssicherung",
+      "employer": "this_company",
+      "employer_name": "Krähenberg Präzision",
+      "employer_quote": "Team | Krähenberg Präzision",
+      "now": "yes",
+      "now_quote": "Žaneta Königsberger, Leiterin Qualitätssicherung"
+    }
+  ]
+}

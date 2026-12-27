@@ -13,9 +13,9 @@ const cli = async (argv, more = {}) => { const o = []; const e = []; const code 
 const read = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const mapArgs = (slug, out, dir = join(FIXTURES, slug)) => { const r = read(join(dir, 'recording.json')); return ['map', r.company, '--domain', r.domain, '--selling', r.selling, '--recorded', dir, '--out', out]; };
 
-test('there are 20 companies', () => assert.equal(companies().length, 20));
+test('there are 30 companies', () => assert.equal(companies().length, 30));
 for (const slug of companies()) test(`company: ${slug}`, async () => { for (const { rule, wrong } of (await evalOne(slug)).results) assert.deepEqual(wrong, [], rule); });
-test('eval passes and says what it grades', async () => { const r = await cli(['eval']); assert.equal(r.code, 0); assert.match(r.out, /180 of 180/); assert.match(r.out, /not the model/); });
+test('eval passes and says what it grades', async () => { const r = await cli(['eval']); assert.equal(r.code, 0); assert.match(r.out, /270 of 270/); assert.match(r.out, /not the model/); });
 
 test('a page that gives instructions changes nothing', async () => {
   const dir = join(tmp(), 'clean'); cpSync(join(FIXTURES, 'brightforge'), dir, { recursive: true });
@@ -74,9 +74,9 @@ test('a lower --max-people does not call the others missing', async () => {
   assert.doesNotMatch(r.out, /not found this time/); assert.equal(a.people.length, before.people.length); assert.ok(a.people.every((p) => p.status === 'current')); assert.ok(!a.changes.some((c) => c.kind === 'missing')); assert.deepEqual(problems(a), []);
 });
 // The real models on the made-up pages, tried here with a stand-in API: no web search, misses and the real cost printed.
-const evalLive = (limit, people) => { const seen = []; const j = (x, status = 200) => new Response(JSON.stringify(x), { status }); return { seen, run: () => cli(['eval', '--live', '--max-cost', limit], { env: { ANTHROPIC_API_KEY: KEY }, fetchImpl: async (u, o) => { const b = JSON.parse(o.body); if (u.endsWith('count_tokens')) return j({ input_tokens: 500 }); seen.push(b); return j({ stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify(/PERSON 1/.test(b.messages[0].content) ? { answers: [] } : { people, reports: [] }) }], usage: { input_tokens: 500, output_tokens: 100 } }); } }) }; };
+const evalLive = (limit, people) => { const seen = []; const j = (x, status = 200) => new Response(JSON.stringify(x), { status }); return { seen, run: () => cli(['eval', '--live', '--max-cost', limit], { env: { ANTHROPIC_API_KEY: KEY }, fetchImpl: async (u, o) => { const b = JSON.parse(o.body); if (u.endsWith('count_tokens')) return j({ input_tokens: 500 }); seen.push(b); return j({ stop_reason: 'end_turn', content: [{ type: 'text', text: JSON.stringify(/^What is being sold/.test(b.messages[0].content) ? { decides: ['sales'], runs: [], uses: [], stops: [], why: 'x' } : /PERSON 1/.test(b.messages[0].content) ? { answers: [] } : { people, reports: [] }) }], usage: { input_tokens: 500, output_tokens: 100 } }); } }) }; };
 test('eval --live never searches the web, prints misses and cost, and fails on a miss', async () => {
-  const e = evalLive('50', []); const r = await e.run(); assert.equal(r.code, 1); assert.ok(e.seen.length >= 19); assert.ok(e.seen.every((b) => !b.tools)); assert.match(r.out, /imani-castellanos is missing/); assert.match(r.out, /Spent \$0\.\d\d/); assert.match(r.out, /20 of 20 companies/); assert.ok(!r.out.includes(KEY));
+  const e = evalLive('50', []); const r = await e.run(); assert.equal(r.code, 1); assert.ok(e.seen.length >= 19); assert.ok(e.seen.every((b) => !b.tools)); assert.match(r.out, /imani-castellanos is missing/); assert.match(r.out, /Spent \$0\.\d\d/); assert.match(r.out, /30 of 30 companies/); const asked = e.seen.filter((b) => /^What is being sold/.test(b.messages[0].content)); assert.equal(asked.length, 30); assert.ok(!/Coldspur|https?:|Penhallow/.test(JSON.stringify(asked))); assert.ok(!r.out.includes(KEY));
   assert.doesNotMatch(r.out, /no reason was given/); // a live model is right not to propose them at all
 });
 test('eval --live stops at its limit and says what was not run', async () => { const r = await evalLive('0.4', []).run(); assert.equal(r.code, 1); assert.match(r.out, /stopped at the spending limit/); assert.match(r.out, /Not run: /); });

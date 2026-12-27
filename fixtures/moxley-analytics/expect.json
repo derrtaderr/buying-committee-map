@@ -1,0 +1,86 @@
+{
+  "people": {
+    "nils-haverford": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "ottilie-brannigan": [
+      "Chief Information Security Officer",
+      "current"
+    ],
+    "marguerite-pell": [
+      "Head of Legal",
+      "current"
+    ],
+    "philomena-grant-ito": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "alaric-boone": [
+      "Chief Data Officer",
+      "left"
+    ],
+    "soren-adeyemi-clarke": [
+      "Acting Chief Technology Officer",
+      "current"
+    ],
+    "caspian-rourke": [
+      "VP of Partnerships",
+      "current"
+    ],
+    "leocadia-frost": [
+      "VP of Clinical Products",
+      "check"
+    ],
+    "elspeth-moreau": [
+      "Director of Compliance",
+      "current"
+    ],
+    "joan-whitlock": [
+      "Controller",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "ottilie-brannigan"
+    ],
+    "runs": [
+      "marguerite-pell"
+    ],
+    "signs": [
+      "nils-haverford"
+    ]
+  },
+  "gaps": [
+    "uses",
+    "stops"
+  ],
+  "lines": {
+    "elspeth-moreau": [
+      "marguerite-pell",
+      "source"
+    ],
+    "nils-haverford": [
+      "philomena-grant-ito",
+      "guess"
+    ],
+    "ottilie-brannigan": [
+      "philomena-grant-ito",
+      "guess"
+    ],
+    "soren-adeyemi-clarke": [
+      "philomena-grant-ito",
+      "guess"
+    ],
+    "caspian-rourke": [
+      "philomena-grant-ito",
+      "guess"
+    ],
+    "joan-whitlock": [
+      "nils-haverford",
+      "guess"
+    ]
+  }
+}

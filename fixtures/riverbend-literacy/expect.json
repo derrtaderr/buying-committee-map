@@ -1,0 +1,75 @@
+{
+  "people": {
+    "isidore-fitch": [
+      "Finance Director",
+      "current"
+    ],
+    "abel-stroman": [
+      "Deputy Executive Director",
+      "current"
+    ],
+    "constance-ferreira-bloom": [
+      "Executive Director",
+      "current"
+    ],
+    "marisela-dunne": [
+      "Program Director",
+      "check"
+    ],
+    "wren-takahashi": [
+      "Director of Development",
+      "current"
+    ],
+    "clementine-rusk": [
+      "Grants Manager",
+      "current"
+    ],
+    "mabel-oyinlola": [
+      "Donor Database Manager",
+      "current"
+    ],
+    "petra-lindqvist": [
+      "Volunteer Programs Manager",
+      "current"
+    ],
+    "barnaby-ecklund": [
+      "Major Gifts Officer",
+      "left"
+    ],
+    "effie-langstrom": [
+      "Executive Assistant to the Executive Director",
+      "current"
+    ],
+    "jasper-nwosu-hale": [
+      "IT and Facilities Coordinator",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "runs": [
+      "wren-takahashi"
+    ],
+    "uses": [
+      "clementine-rusk",
+      "mabel-oyinlola"
+    ],
+    "signs": [
+      "isidore-fitch"
+    ]
+  },
+  "gaps": [
+    "decides",
+    "stops"
+  ],
+  "lines": {
+    "clementine-rusk": [
+      "wren-takahashi",
+      "guess"
+    ],
+    "mabel-oyinlola": [
+      "wren-takahashi",
+      "guess"
+    ]
+  }
+}

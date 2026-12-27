@@ -1,0 +1,64 @@
+{
+  "people": {
+    "lucan-dray": [
+      "Warehouse Manager",
+      "current"
+    ],
+    "percival-stokes": [
+      "Warehouse Manager",
+      "left"
+    ],
+    "natalia-pemberwick": [
+      "President",
+      "current"
+    ],
+    "fenella-crouch": [
+      "Controller",
+      "current"
+    ],
+    "ansel-brightwater": [
+      "Service Manager",
+      "current"
+    ],
+    "barrow-eastlake": [
+      "Purchasing Manager",
+      "current"
+    ],
+    "gwyneira-holt": [
+      "Showroom Manager",
+      "check"
+    ],
+    "idris-fallowfield": [
+      "Sales Manager",
+      "check"
+    ],
+    "odhran-sleight": [
+      "Operations Manager",
+      "current"
+    ],
+    "ximena-thorvald": [
+      "Web and IT Manager",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "runs": [
+      "odhran-sleight"
+    ],
+    "uses": [
+      "barrow-eastlake",
+      "lucan-dray"
+    ],
+    "stops": [
+      "fenella-crouch"
+    ],
+    "signs": [
+      "natalia-pemberwick"
+    ]
+  },
+  "gaps": [
+    "decides"
+  ],
+  "lines": {}
+}

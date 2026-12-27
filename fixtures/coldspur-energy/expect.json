@@ -1,0 +1,70 @@
+{
+  "people": {
+    "henrike-boateng": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "zuleika-harmon": [
+      "Director of Information Technology",
+      "current"
+    ],
+    "stellan-arbuthnot": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "valentina-krog": [
+      "Chief Operating Officer",
+      "current"
+    ],
+    "ignatius-colby": [
+      "VP of Field Operations",
+      "left"
+    ],
+    "josiah-penhallow": [
+      "VP of Field Operations",
+      "current"
+    ],
+    "fintan-morrow": [
+      "Director of Health and Safety",
+      "current"
+    ],
+    "merrick-tolland": [
+      "Director of Customer Programs",
+      "check"
+    ],
+    "corwin-estrada-webb": [
+      "Procurement Manager",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "josiah-penhallow"
+    ],
+    "stops": [
+      "zuleika-harmon"
+    ],
+    "signs": [
+      "henrike-boateng"
+    ]
+  },
+  "gaps": [
+    "runs",
+    "uses"
+  ],
+  "lines": {
+    "josiah-penhallow": [
+      "valentina-krog",
+      "source"
+    ],
+    "henrike-boateng": [
+      "stellan-arbuthnot",
+      "guess"
+    ],
+    "valentina-krog": [
+      "stellan-arbuthnot",
+      "guess"
+    ]
+  }
+}

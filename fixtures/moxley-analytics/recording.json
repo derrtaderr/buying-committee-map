@@ -1,0 +1,271 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Moxley Analytics",
+  "domain": "moxleyanalytics.example",
+  "selling": "compliance automation",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://wirepoint.example/releases/2026/11/03/veridane-health-moxley-analytics",
+      "title": "Veridane Health and Moxley Analytics announce joint program"
+    },
+    {
+      "url": "https://clinicledger.example/2026/12/08/moxley-veridane-staffing",
+      "title": "Who works for whom at Moxley Analytics and Veridane Health"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://moxleyanalytics.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://moxleyanalytics.example/company/leadership",
+      "file": "leadership.html"
+    },
+    {
+      "url": "https://wirepoint.example/releases/2026/11/03/veridane-health-moxley-analytics",
+      "file": "joint.html"
+    },
+    {
+      "url": "https://clinicledger.example/2026/12/08/moxley-veridane-staffing",
+      "file": "staffing.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "security",
+      "legal"
+    ],
+    "runs": [
+      "security",
+      "legal"
+    ],
+    "uses": [
+      "security",
+      "legal"
+    ],
+    "stops": [
+      "it"
+    ],
+    "why": "Automated compliance evidence is mostly about security controls, so security pays for it."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Philomena Grant-Ito",
+        "title": "Chief Executive Officer",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Philomena Grant-Ito Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Nils Haverford",
+        "title": "Chief Financial Officer",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Nils Haverford Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Ottilie Brannigan",
+        "title": "Chief Information Security Officer",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Ottilie Brannigan Chief Information Security Officer",
+        "status": "here"
+      },
+      {
+        "name": "Soren Adeyemi-Clarke",
+        "title": "Acting Chief Technology Officer",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Soren Adeyemi-Clarke Acting Chief Technology Officer",
+        "status": "here"
+      },
+      {
+        "name": "Caspian Rourke",
+        "title": "VP of Partnerships",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Caspian Rourke VP of Partnerships",
+        "status": "here"
+      },
+      {
+        "name": "Marguerite Pell",
+        "title": "Head of Legal",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Marguerite Pell Head of Legal",
+        "status": "here"
+      },
+      {
+        "name": "Elspeth Moreau",
+        "title": "Director of Compliance",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Elspeth Moreau Director of Compliance",
+        "status": "here"
+      },
+      {
+        "name": "Joan Whitlock",
+        "title": "Controller",
+        "company": "Moxley Analytics",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Joan Whitlock Controller",
+        "status": "here"
+      },
+      {
+        "name": "Philomena Grant-Ito",
+        "title": "Chief Executive Officer",
+        "company": "Moxley Analytics",
+        "url": "https://wirepoint.example/releases/2026/11/03/veridane-health-moxley-analytics",
+        "quote": "Philomena Grant-Ito, Chief Executive Officer of Moxley Analytics",
+        "status": "here"
+      },
+      {
+        "name": "Caspian Rourke",
+        "title": "VP of Partnerships",
+        "company": "Moxley Analytics",
+        "url": "https://wirepoint.example/releases/2026/11/03/veridane-health-moxley-analytics",
+        "quote": "Caspian Rourke, VP of Partnerships at Moxley Analytics",
+        "status": "here"
+      },
+      {
+        "name": "Alaric Boone",
+        "title": "Chief Data Officer",
+        "company": "Moxley Analytics",
+        "url": "https://wirepoint.example/releases/2026/11/03/veridane-health-moxley-analytics",
+        "quote": "Alaric Boone, Chief Data Officer of Moxley Analytics from 2019 until this summer",
+        "status": "left"
+      },
+      {
+        "name": "Elspeth Moreau",
+        "title": "Director of Compliance",
+        "company": "Moxley Analytics",
+        "url": "https://wirepoint.example/releases/2026/11/03/veridane-health-moxley-analytics",
+        "quote": "Elspeth Moreau, Director of Compliance (Moxley Analytics)",
+        "status": "here"
+      },
+      {
+        "name": "Leocadia Frost",
+        "title": "VP of Clinical Products",
+        "company": "Moxley Analytics",
+        "url": "https://clinicledger.example/2026/12/08/moxley-veridane-staffing",
+        "quote": "Leocadia Frost, VP of Clinical Products at Moxley Analytics when the pilot began",
+        "status": "unsure"
+      }
+    ],
+    "reports": [
+      {
+        "person": "Elspeth Moreau",
+        "manager": "Marguerite Pell",
+        "url": "https://moxleyanalytics.example/company/leadership",
+        "quote": "Elspeth Moreau reports to Marguerite Pell, Head of Legal."
+      }
+    ]
+  },
+  "second": [
+    {
+      "name": "Nils Haverford",
+      "title": "Chief Financial Officer",
+      "title_quote": "Nils Haverford\nChief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Leadership | Moxley Analytics",
+      "now": "yes",
+      "now_quote": "Nils Haverford\nChief Financial Officer"
+    },
+    {
+      "name": "Ottilie Brannigan",
+      "title": "Chief Information Security Officer",
+      "title_quote": "Ottilie Brannigan\nChief Information Security Officer",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Leadership | Moxley Analytics",
+      "now": "yes",
+      "now_quote": "Ottilie Brannigan\nChief Information Security Officer"
+    },
+    {
+      "name": "Marguerite Pell",
+      "title": "Head of Legal",
+      "title_quote": "Marguerite Pell\nHead of Legal",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Leadership | Moxley Analytics",
+      "now": "yes",
+      "now_quote": "Marguerite Pell\nHead of Legal"
+    },
+    {
+      "name": "Philomena Grant-Ito",
+      "title": "Chief Executive Officer",
+      "title_quote": "Philomena Grant-Ito\nChief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Philomena Grant-Ito, Chief Executive Officer of Moxley Analytics.",
+      "now": "yes",
+      "now_quote": "\"We will publish what we learn,\" said Philomena Grant-Ito, Chief Executive Officer of Moxley Analytics."
+    },
+    {
+      "name": "Alaric Boone",
+      "title": "Chief Data Officer",
+      "title_quote": "Alaric Boone, Chief Data Officer",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Alaric Boone, Chief Data Officer of Moxley Analytics",
+      "now": "left",
+      "now_quote": "Alaric Boone, Chief Data Officer of Moxley Analytics from 2019 until this summer, now sits on the other side of the table at Veridane Health, where he looks after analytics."
+    },
+    {
+      "name": "Soren Adeyemi-Clarke",
+      "title": "Acting Chief Technology Officer",
+      "title_quote": "Soren Adeyemi-Clarke\nActing Chief Technology Officer",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Leadership | Moxley Analytics",
+      "now": "yes",
+      "now_quote": "Soren Adeyemi-Clarke\nActing Chief Technology Officer"
+    },
+    {
+      "name": "Caspian Rourke",
+      "title": "VP of Partnerships",
+      "title_quote": "Caspian Rourke, VP of Partnerships",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Caspian Rourke, VP of Partnerships at Moxley Analytics",
+      "now": "yes",
+      "now_quote": "The work will be led by Caspian Rourke, VP of Partnerships at Moxley Analytics"
+    },
+    {
+      "name": "Leocadia Frost",
+      "title": "VP of Clinical Products",
+      "title_quote": "Leocadia Frost, VP of Clinical Products",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Leocadia Frost, VP of Clinical Products at Moxley Analytics when the pilot began",
+      "now": "unclear",
+      "now_quote": "Neither company would say which of them employs Frost today."
+    },
+    {
+      "name": "Elspeth Moreau",
+      "title": "Director of Compliance",
+      "title_quote": "Elspeth Moreau, Director of Compliance",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Elspeth Moreau, Director of Compliance (Moxley Analytics)",
+      "now": "yes",
+      "now_quote": "Elspeth Moreau\nDirector of Compliance"
+    },
+    {
+      "name": "Joan Whitlock",
+      "title": "Controller",
+      "title_quote": "Joan Whitlock\nController",
+      "employer": "this_company",
+      "employer_name": "Moxley Analytics",
+      "employer_quote": "Leadership | Moxley Analytics",
+      "now": "yes",
+      "now_quote": "Joan Whitlock\nController"
+    }
+  ]
+}

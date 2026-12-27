@@ -1,0 +1,281 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Pemberwick Cycles",
+  "domain": "pemberwick.example",
+  "selling": "inventory management software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://pemberwick.example/blog/2026-08-30/warehouse-hello",
+      "title": "warehouse hello | Pemberwick Cycles blog"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2026-12-04/muffins",
+      "title": "muffins | Pemberwick Cycles blog"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2026-05-17/guest-post-tires",
+      "title": "guest post: tires | Pemberwick Cycles blog"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2019-04-02/spring-sale",
+      "title": "SPRING SALE | Pemberwick Cycles blog"
+    },
+    {
+      "url": "https://bikeshopfriends.example/shops/pemberwick-cycles",
+      "title": "Pemberwick Cycles | Bike Shop Friends"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://pemberwick.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://pemberwick.example/about",
+      "file": "about.html"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2026-08-30/warehouse-hello",
+      "file": "warehouse.html"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2026-12-04/muffins",
+      "file": "muffins.html"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2026-05-17/guest-post-tires",
+      "file": "tires.html"
+    },
+    {
+      "url": "https://pemberwick.example/blog/2019-04-02/spring-sale",
+      "file": "sale.html"
+    },
+    {
+      "url": "https://bikeshopfriends.example/shops/pemberwick-cycles",
+      "file": "friends.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "operations",
+      "logistics"
+    ],
+    "runs": [
+      "logistics",
+      "operations"
+    ],
+    "uses": [
+      "logistics",
+      "procurement"
+    ],
+    "stops": [
+      "it",
+      "finance"
+    ],
+    "why": "Stock levels are part of running operations, so operations pays for it."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Natalia Pemberwick",
+        "title": "President",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/about",
+        "quote": "Natalia Pemberwick President",
+        "status": "here"
+      },
+      {
+        "name": "Odhran Sleight",
+        "title": "Operations Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/about",
+        "quote": "Odhran Sleight Operations Manager",
+        "status": "here"
+      },
+      {
+        "name": "Fenella Crouch",
+        "title": "Controller",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/about",
+        "quote": "Fenella Crouch Controller",
+        "status": "here"
+      },
+      {
+        "name": "Barrow Eastlake",
+        "title": "Purchasing Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/about",
+        "quote": "Barrow Eastlake Purchasing Manager",
+        "status": "here"
+      },
+      {
+        "name": "Ximena Thorvald",
+        "title": "Web and IT Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/about",
+        "quote": "Ximena Thorvald Web and IT Manager",
+        "status": "here"
+      },
+      {
+        "name": "Ansel Brightwater",
+        "title": "Service Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/about",
+        "quote": "Ansel Brightwater Service Manager",
+        "status": "here"
+      },
+      {
+        "name": "Ansel Brightwater",
+        "title": "Service Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/blog/2026-12-04/muffins",
+        "quote": "Ansel Brightwater, Service Manager, baked.",
+        "status": "here"
+      },
+      {
+        "name": "Idris Fallowfield",
+        "title": "Sales Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/blog/2026-12-04/muffins",
+        "quote": "Idris Fallowfield, Sales Manager, whose phone has gone to voicemail for three weeks now",
+        "status": "unsure"
+      },
+      {
+        "name": "Lucan Dray",
+        "title": "Warehouse Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/blog/2026-08-30/warehouse-hello",
+        "quote": "Lucan Dray, Warehouse Manager",
+        "status": "here"
+      },
+      {
+        "name": "Percival Stokes",
+        "title": "Warehouse Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/blog/2026-08-30/warehouse-hello",
+        "quote": "Percival Stokes, Warehouse Manager since forever: he moved to Oregon with the goats in July.",
+        "status": "left"
+      },
+      {
+        "name": "Barrow Eastlake",
+        "title": "Purchasing Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/blog/2026-05-17/guest-post-tires",
+        "quote": "Barrow Eastlake, Purchasing Manager here at Pemberwick Cycles",
+        "status": "here"
+      },
+      {
+        "name": "Gwyneira Holt",
+        "title": "Showroom Manager",
+        "company": "Pemberwick Cycles",
+        "url": "https://pemberwick.example/blog/2019-04-02/spring-sale",
+        "quote": "Gwyneira Holt, Showroom Manager",
+        "status": "unsure"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Lucan Dray",
+      "title": "Warehouse Manager",
+      "title_quote": "Lucan Dray, Warehouse Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "warehouse hello - Pemberwick Cycles blog",
+      "now": "yes",
+      "now_quote": "say hi to Lucan Dray, Warehouse Manager, who has already found the missing box of bells"
+    },
+    {
+      "name": "Percival Stokes",
+      "title": "Warehouse Manager",
+      "title_quote": "Percival Stokes, Warehouse Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "warehouse hello - Pemberwick Cycles blog",
+      "now": "left",
+      "now_quote": "for those asking after Percival Stokes, Warehouse Manager since forever: he moved to Oregon with the goats in July."
+    },
+    {
+      "name": "Natalia Pemberwick",
+      "title": "President",
+      "title_quote": "Natalia Pemberwick President",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "Who does what at Pemberwick Cycles these days:",
+      "now": "yes",
+      "now_quote": "Who does what at Pemberwick Cycles these days:"
+    },
+    {
+      "name": "Fenella Crouch",
+      "title": "Controller",
+      "title_quote": "Fenella Crouch Controller",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "about us - Pemberwick Cycles",
+      "now": "yes",
+      "now_quote": "Fenella Crouch Controller"
+    },
+    {
+      "name": "Ansel Brightwater",
+      "title": "Service Manager",
+      "title_quote": "Ansel Brightwater, Service Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "about us - Pemberwick Cycles",
+      "now": "yes",
+      "now_quote": "Ansel Brightwater, Service Manager, baked."
+    },
+    {
+      "name": "Barrow Eastlake",
+      "title": "Purchasing Manager",
+      "title_quote": "Barrow Eastlake Purchasing Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "Barrow Eastlake, Purchasing Manager here at Pemberwick Cycles",
+      "now": "yes",
+      "now_quote": "Barrow Eastlake Purchasing Manager"
+    },
+    {
+      "name": "Gwyneira Holt",
+      "title": "Showroom Manager",
+      "title_quote": "Gwyneira Holt, Showroom Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "SPRING SALE - Pemberwick Cycles blog",
+      "now": "unclear",
+      "now_quote": ""
+    },
+    {
+      "name": "Idris Fallowfield",
+      "title": "Sales Manager",
+      "title_quote": "Idris Fallowfield, Sales Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "muffins - Pemberwick Cycles blog",
+      "now": "unclear",
+      "now_quote": "whose phone has gone to voicemail for three weeks now and whose door sign says \"back whenever\""
+    },
+    {
+      "name": "Odhran Sleight",
+      "title": "Operations Manager",
+      "title_quote": "Odhran Sleight Operations Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "about us - Pemberwick Cycles",
+      "now": "yes",
+      "now_quote": "Odhran Sleight Operations Manager"
+    },
+    {
+      "name": "Ximena Thorvald",
+      "title": "Web and IT Manager",
+      "title_quote": "Ximena Thorvald Web and IT Manager",
+      "employer": "this_company",
+      "employer_name": "Pemberwick Cycles",
+      "employer_quote": "about us - Pemberwick Cycles",
+      "now": "yes",
+      "now_quote": "Ximena Thorvald Web and IT Manager"
+    }
+  ]
+}

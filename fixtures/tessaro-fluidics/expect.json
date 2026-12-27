@@ -1,0 +1,79 @@
+{
+  "people": {
+    "callum-reyes-whitford": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "shreya-vantongeren": [
+      "General Counsel",
+      "current"
+    ],
+    "luc-abernethy-diaz": [
+      "Head of Information Security",
+      "current"
+    ],
+    "tobias-quennell": [
+      "Director of Procurement",
+      "current"
+    ],
+    "maren-oduya": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "dmitri-halloway": [
+      "VP, Operations",
+      "left"
+    ],
+    "ingrid-paszek": [
+      "VP, Supply Chain",
+      "current"
+    ],
+    "perpetua-nkemelu": [
+      "VP, Operations",
+      "current"
+    ],
+    "rosalind-achterberg": [
+      "Director of Quality",
+      "check"
+    ],
+    "winifred-sorkin": [
+      "Executive Assistant to the Chief Executive Officer",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "runs": [
+      "tobias-quennell"
+    ],
+    "stops": [
+      "luc-abernethy-diaz",
+      "shreya-vantongeren"
+    ],
+    "signs": [
+      "callum-reyes-whitford"
+    ]
+  },
+  "gaps": [
+    "decides",
+    "uses"
+  ],
+  "lines": {
+    "callum-reyes-whitford": [
+      "maren-oduya",
+      "guess"
+    ],
+    "shreya-vantongeren": [
+      "maren-oduya",
+      "guess"
+    ],
+    "ingrid-paszek": [
+      "maren-oduya",
+      "guess"
+    ],
+    "perpetua-nkemelu": [
+      "maren-oduya",
+      "guess"
+    ]
+  }
+}

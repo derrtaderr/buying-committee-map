@@ -1,0 +1,296 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Riverbend Literacy Alliance",
+  "domain": "riverbendliteracy.example",
+  "selling": "donor management software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://riverbendliteracy.example/board",
+      "title": "Board | Riverbend Literacy Alliance"
+    },
+    {
+      "url": "https://riverbendliteracy.example/news/2026-11-24/autumn-letter",
+      "title": "Autumn letter from Riverbend Literacy Alliance"
+    },
+    {
+      "url": "https://carrowcourier.example/2026/09/03/two-riverbends",
+      "title": "Two Riverbends, one reading week"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://riverbendliteracy.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://riverbendliteracy.example/staff",
+      "file": "staff.html"
+    },
+    {
+      "url": "https://riverbendliteracy.example/board",
+      "file": "board.html"
+    },
+    {
+      "url": "https://riverbendliteracy.example/news/2026-11-24/autumn-letter",
+      "file": "letter.html"
+    },
+    {
+      "url": "https://carrowcourier.example/2026/09/03/two-riverbends",
+      "file": "courier.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "fundraising"
+    ],
+    "runs": [
+      "fundraising"
+    ],
+    "uses": [
+      "fundraising"
+    ],
+    "stops": [
+      "finance",
+      "it"
+    ],
+    "why": "Donor records are what the fundraising team works from every day."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Constance Ferreira-Bloom",
+        "title": "Executive Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Constance Ferreira-Bloom - Executive Director",
+        "status": "here"
+      },
+      {
+        "name": "Abel Stroman",
+        "title": "Deputy Executive Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Abel Stroman - Deputy Executive Director",
+        "status": "here"
+      },
+      {
+        "name": "Effie Langstrom",
+        "title": "Executive Assistant to the Executive Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Effie Langstrom - Executive Assistant to the Executive Director",
+        "status": "here"
+      },
+      {
+        "name": "Isidore Fitch",
+        "title": "Finance Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Isidore Fitch - Finance Director",
+        "status": "here"
+      },
+      {
+        "name": "Jasper Nwosu-Hale",
+        "title": "IT and Facilities Coordinator",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Jasper Nwosu-Hale - IT and Facilities Coordinator",
+        "status": "here"
+      },
+      {
+        "name": "Wren Takahashi",
+        "title": "Director of Development",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Wren Takahashi - Director of Development",
+        "status": "here"
+      },
+      {
+        "name": "Barnaby Ecklund",
+        "title": "Major Gifts Officer",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Barnaby Ecklund - Major Gifts Officer",
+        "status": "here"
+      },
+      {
+        "name": "Mabel Oyinlola",
+        "title": "Donor Database Manager",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Mabel Oyinlola - Donor Database Manager",
+        "status": "here"
+      },
+      {
+        "name": "Clementine Rusk",
+        "title": "Grants Manager",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Clementine Rusk - Grants Manager",
+        "status": "here"
+      },
+      {
+        "name": "Marisela Dunne",
+        "title": "Program Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Marisela Dunne - Program Director",
+        "status": "here"
+      },
+      {
+        "name": "Petra Lindqvist",
+        "title": "Volunteer Programs Manager",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/staff",
+        "quote": "Petra Lindqvist - Volunteer Programs Manager",
+        "status": "here"
+      },
+      {
+        "name": "Barnaby Ecklund",
+        "title": "Major Gifts Officer",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/news/2026-11-24/autumn-letter",
+        "quote": "Barnaby Ecklund, Major Gifts Officer for nine years. The desk by the window is somebody else's now, and the ficus went home with him.",
+        "status": "left"
+      },
+      {
+        "name": "Marisela Dunne",
+        "title": "Program Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/news/2026-11-24/autumn-letter",
+        "quote": "Marisela Dunne, Program Director, will be with us through January 15, 2027",
+        "status": "here"
+      },
+      {
+        "name": "Constance Ferreira-Bloom",
+        "title": "Executive Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://riverbendliteracy.example/news/2026-11-24/autumn-letter",
+        "quote": "Constance Ferreira-Bloom, Executive Director",
+        "status": "here"
+      },
+      {
+        "name": "Abel Stroman",
+        "title": "Deputy Executive Director",
+        "company": "Riverbend Literacy Alliance",
+        "url": "https://carrowcourier.example/2026/09/03/two-riverbends",
+        "quote": "Abel Stroman, Deputy Executive Director of Riverbend Literacy Alliance",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Isidore Fitch",
+      "title": "Finance Director",
+      "title_quote": "Isidore Fitch - Finance Director",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Isidore Fitch - Finance Director"
+    },
+    {
+      "name": "Abel Stroman",
+      "title": "Deputy Executive Director",
+      "title_quote": "Abel Stroman, Deputy Executive Director",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Abel Stroman, Deputy Executive Director of Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Riverbend Literacy Alliance runs the reading week in Carrow, says Abel Stroman, Deputy Executive Director of Riverbend Literacy Alliance."
+    },
+    {
+      "name": "Constance Ferreira-Bloom",
+      "title": "Executive Director",
+      "title_quote": "Constance Ferreira-Bloom, Executive Director",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Warmly, Constance Ferreira-Bloom, Executive Director"
+    },
+    {
+      "name": "Marisela Dunne",
+      "title": "Program Director",
+      "title_quote": "Marisela Dunne, Program Director",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "leaving",
+      "now_quote": "Marisela Dunne, Program Director, will be with us through January 15, 2027, and then it is off to graduate school."
+    },
+    {
+      "name": "Wren Takahashi",
+      "title": "Director of Development",
+      "title_quote": "Wren Takahashi - Director of Development",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Wren Takahashi - Director of Development"
+    },
+    {
+      "name": "Clementine Rusk",
+      "title": "Grants Manager",
+      "title_quote": "Clementine Rusk - Grants Manager",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Clementine Rusk - Grants Manager"
+    },
+    {
+      "name": "Mabel Oyinlola",
+      "title": "Donor Database Manager",
+      "title_quote": "Mabel Oyinlola - Donor Database Manager",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Mabel Oyinlola - Donor Database Manager"
+    },
+    {
+      "name": "Petra Lindqvist",
+      "title": "Volunteer Programs Manager",
+      "title_quote": "Petra Lindqvist - Volunteer Programs Manager",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Petra Lindqvist - Volunteer Programs Manager"
+    },
+    {
+      "name": "Barnaby Ecklund",
+      "title": "Major Gifts Officer",
+      "title_quote": "Barnaby Ecklund, Major Gifts Officer",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "left",
+      "now_quote": "In October we raised a glass to Barnaby Ecklund, Major Gifts Officer for nine years. The desk by the window is somebody else's now, and the ficus went home with him."
+    },
+    {
+      "name": "Effie Langstrom",
+      "title": "Executive Assistant to the Executive Director",
+      "title_quote": "Effie Langstrom - Executive Assistant to the Executive Director",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Effie Langstrom - Executive Assistant to the Executive Director"
+    },
+    {
+      "name": "Jasper Nwosu-Hale",
+      "title": "IT and Facilities Coordinator",
+      "title_quote": "Jasper Nwosu-Hale - IT and Facilities Coordinator",
+      "employer": "this_company",
+      "employer_name": "Riverbend Literacy Alliance",
+      "employer_quote": "Staff | Riverbend Literacy Alliance",
+      "now": "yes",
+      "now_quote": "Jasper Nwosu-Hale - IT and Facilities Coordinator"
+    }
+  ]
+}

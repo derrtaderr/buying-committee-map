@@ -1,0 +1,105 @@
+{
+  "people": {
+    "everett-lindqvist-shaw": [
+      "Chief Information Officer",
+      "check"
+    ],
+    "lorna-vickery": [
+      "General Counsel",
+      "current"
+    ],
+    "noor-castellane": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "gideon-marsh": [
+      "VP of Fleet Operations",
+      "current"
+    ],
+    "paulette-idris": [
+      "VP of Fleet Operations",
+      "left"
+    ],
+    "anders-bellweather": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "imogen-tarrant": [
+      "Chief Commercial Officer",
+      "check"
+    ],
+    "selma-traore-finch": [
+      "Chief Operating Officer",
+      "current"
+    ],
+    "joanna-kreutzer": [
+      "Director of Safety and Compliance",
+      "current"
+    ],
+    "malachy-frome": [
+      "Director of Brokerage",
+      "check"
+    ],
+    "ravi-stellenberg": [
+      "Director of Terminal Operations",
+      "current"
+    ],
+    "desmond-achebe-cole": [
+      "Senior Communications Manager",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "gideon-marsh"
+    ],
+    "runs": [
+      "ravi-stellenberg"
+    ],
+    "stops": [
+      "lorna-vickery",
+      "everett-lindqvist-shaw"
+    ],
+    "signs": [
+      "noor-castellane"
+    ]
+  },
+  "gaps": [
+    "uses"
+  ],
+  "lines": {
+    "selma-traore-finch": [
+      "anders-bellweather",
+      "source"
+    ],
+    "everett-lindqvist-shaw": [
+      "anders-bellweather",
+      "guess"
+    ],
+    "lorna-vickery": [
+      "anders-bellweather",
+      "guess"
+    ],
+    "noor-castellane": [
+      "anders-bellweather",
+      "guess"
+    ],
+    "gideon-marsh": [
+      "anders-bellweather",
+      "guess"
+    ],
+    "ravi-stellenberg": [
+      "selma-traore-finch",
+      "guess"
+    ],
+    "imogen-tarrant": [
+      "anders-bellweather",
+      "guess"
+    ],
+    "joanna-kreutzer": [
+      "lorna-vickery",
+      "guess"
+    ]
+  }
+}

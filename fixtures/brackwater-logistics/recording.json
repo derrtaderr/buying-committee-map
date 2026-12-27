@@ -1,0 +1,331 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Brackwater Logistics",
+  "domain": "brackwater.example",
+  "selling": "fleet telematics",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+      "title": "Brackwater Logistics appoints chief operating officer"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-12-10/commercial-leadership",
+      "title": "Brackwater Logistics update on commercial leadership"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-07-22/tacoma-terminal",
+      "title": "Brackwater Logistics opens Tacoma terminal"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-03-18/fleet-operations",
+      "title": "Brackwater Logistics names VP of Fleet Operations"
+    },
+    {
+      "url": "https://brackwater.example/news/2024-05-09/routing-platform",
+      "title": "Brackwater Logistics rolls out routing platform"
+    },
+    {
+      "url": "https://harborwire.example/2026/06/11/brackwater-marine-dredging",
+      "title": "Brackwater Marine wins dredging work"
+    },
+    {
+      "url": "https://freightledger.example/2026/10/27/brackwater-brokerage",
+      "title": "Brackwater Logistics folds brokerage into dispatch"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://brackwater.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://brackwater.example/news",
+      "file": "news.html"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+      "file": "coo.html"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-12-10/commercial-leadership",
+      "file": "commercial.html"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-07-22/tacoma-terminal",
+      "file": "tacoma.html"
+    },
+    {
+      "url": "https://brackwater.example/news/2026-03-18/fleet-operations",
+      "file": "fleet.html"
+    },
+    {
+      "url": "https://brackwater.example/news/2024-05-09/routing-platform",
+      "file": "routing.html"
+    },
+    {
+      "url": "https://harborwire.example/2026/06/11/brackwater-marine-dredging",
+      "file": "marine.html"
+    },
+    {
+      "url": "https://freightledger.example/2026/10/27/brackwater-brokerage",
+      "file": "brokerage.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "logistics",
+      "operations"
+    ],
+    "runs": [
+      "logistics",
+      "operations"
+    ],
+    "uses": [
+      "logistics"
+    ],
+    "stops": [
+      "it",
+      "legal"
+    ],
+    "why": "Fleet telematics tracks the vehicles, and the fleet and logistics team pays for them."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Imogen Tarrant",
+        "title": "Chief Commercial Officer",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-12-10/commercial-leadership",
+        "quote": "Imogen Tarrant, Chief Commercial Officer, will hang up her headset on January 31, 2027",
+        "status": "unsure"
+      },
+      {
+        "name": "Anders Bellweather",
+        "title": "Chief Executive Officer",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-12-10/commercial-leadership",
+        "quote": "said Anders Bellweather, Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Selma Traoré-Finch",
+        "title": "Chief Operating Officer",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+        "quote": "Selma Traoré-Finch, Chief Operating Officer, has joined the company",
+        "status": "here"
+      },
+      {
+        "name": "Anders Bellweather",
+        "title": "Chief Executive Officer",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+        "quote": "Anders Bellweather, Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Noor Castellane",
+        "title": "Chief Financial Officer",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+        "quote": "said Noor Castellane, Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Desmond Achebe-Cole",
+        "title": "Senior Communications Manager",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+        "quote": "Desmond Achebe-Cole, Senior Communications Manager",
+        "status": "here"
+      },
+      {
+        "name": "Gideon Marsh",
+        "title": "VP of Fleet Operations",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-03-18/fleet-operations",
+        "quote": "Gideon Marsh, VP of Fleet Operations, starts this week at Brackwater Logistics",
+        "status": "here"
+      },
+      {
+        "name": "Paulette Idris",
+        "title": "VP of Fleet Operations",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-03-18/fleet-operations",
+        "quote": "Paulette Idris, VP of Fleet Operations, who closed out her final week on March 13",
+        "status": "left"
+      },
+      {
+        "name": "Ravi Stellenberg",
+        "title": "Director of Terminal Operations",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-07-22/tacoma-terminal",
+        "quote": "Ravi Stellenberg, Director of Terminal Operations, led the build",
+        "status": "here"
+      },
+      {
+        "name": "Joanna Kreutzer",
+        "title": "Director of Safety and Compliance",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-07-22/tacoma-terminal",
+        "quote": "Joanna Kreutzer, Director of Safety and Compliance, signed off the yard",
+        "status": "here"
+      },
+      {
+        "name": "Lorna Vickery",
+        "title": "General Counsel",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2026-07-22/tacoma-terminal",
+        "quote": "Lorna Vickery, General Counsel, closed the lease",
+        "status": "here"
+      },
+      {
+        "name": "Everett Lindqvist-Shaw",
+        "title": "Chief Information Officer",
+        "company": "Brackwater Logistics",
+        "url": "https://brackwater.example/news/2024-05-09/routing-platform",
+        "quote": "said Everett Lindqvist-Shaw, Chief Information Officer",
+        "status": "here"
+      },
+      {
+        "name": "Malachy Frome",
+        "title": "Director of Brokerage",
+        "company": "Brackwater Logistics",
+        "url": "https://freightledger.example/2026/10/27/brackwater-brokerage",
+        "quote": "Malachy Frome, Director of Brokerage at Brackwater Logistics, went unmentioned in the memo to carriers",
+        "status": "unsure"
+      }
+    ],
+    "reports": [
+      {
+        "person": "Selma Traoré-Finch",
+        "manager": "Anders Bellweather",
+        "url": "https://brackwater.example/news/2026-10-06/chief-operating-officer",
+        "quote": "Selma Traoré-Finch reports to Anders Bellweather, Chief Executive Officer"
+      }
+    ]
+  },
+  "second": [
+    {
+      "name": "Everett Lindqvist-Shaw",
+      "title": "Chief Information Officer",
+      "title_quote": "said Everett Lindqvist-Shaw, Chief Information Officer",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Every Brackwater Logistics dispatcher now works from one screen.",
+      "now": "unclear",
+      "now_quote": ""
+    },
+    {
+      "name": "Lorna Vickery",
+      "title": "General Counsel",
+      "title_quote": "Lorna Vickery, General Counsel",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics opened a 90-door cross-dock in Tacoma this morning.",
+      "now": "yes",
+      "now_quote": "Lorna Vickery, General Counsel, closed the lease."
+    },
+    {
+      "name": "Noor Castellane",
+      "title": "Chief Financial Officer",
+      "title_quote": "said Noor Castellane, Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics appoints chief operating officer",
+      "now": "yes",
+      "now_quote": "\"We budgeted for this role a year ago,\" said Noor Castellane, Chief Financial Officer."
+    },
+    {
+      "name": "Gideon Marsh",
+      "title": "VP of Fleet Operations",
+      "title_quote": "Gideon Marsh, VP of Fleet Operations",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Gideon Marsh, VP of Fleet Operations, starts this week at Brackwater Logistics.",
+      "now": "yes",
+      "now_quote": "Gideon Marsh, VP of Fleet Operations, starts this week at Brackwater Logistics."
+    },
+    {
+      "name": "Paulette Idris",
+      "title": "VP of Fleet Operations",
+      "title_quote": "Paulette Idris, VP of Fleet Operations",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics names VP of Fleet Operations",
+      "now": "left",
+      "now_quote": "The trucks were previously in the care of Paulette Idris, VP of Fleet Operations, who closed out her final week on March 13 with a barbecue in the Spokane yard."
+    },
+    {
+      "name": "Anders Bellweather",
+      "title": "Chief Executive Officer",
+      "title_quote": "said Anders Bellweather, Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics said today that Imogen Tarrant, Chief Commercial Officer, will hang up her headset on January 31, 2027.",
+      "now": "yes",
+      "now_quote": "\"Imogen built our customer desk from two phones,\" said Anders Bellweather, Chief Executive Officer."
+    },
+    {
+      "name": "Imogen Tarrant",
+      "title": "Chief Commercial Officer",
+      "title_quote": "Imogen Tarrant, Chief Commercial Officer",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics said today that Imogen Tarrant, Chief Commercial Officer",
+      "now": "leaving",
+      "now_quote": "Brackwater Logistics said today that Imogen Tarrant, Chief Commercial Officer, will hang up her headset on January 31, 2027."
+    },
+    {
+      "name": "Selma Traoré-Finch",
+      "title": "Chief Operating Officer",
+      "title_quote": "Selma Traoré-Finch, Chief Operating Officer",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics today announced that Selma Traoré-Finch, Chief Operating Officer, has joined the company from the grocery trade.",
+      "now": "yes",
+      "now_quote": "Selma Traoré-Finch, Chief Operating Officer, has joined the company from the grocery trade."
+    },
+    {
+      "name": "Joanna Kreutzer",
+      "title": "Director of Safety and Compliance",
+      "title_quote": "Joanna Kreutzer, Director of Safety and Compliance",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics opened a 90-door cross-dock in Tacoma this morning.",
+      "now": "yes",
+      "now_quote": "Joanna Kreutzer, Director of Safety and Compliance, signed off the yard last week"
+    },
+    {
+      "name": "Malachy Frome",
+      "title": "Director of Brokerage",
+      "title_quote": "Malachy Frome, Director of Brokerage",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Malachy Frome, Director of Brokerage at Brackwater Logistics",
+      "now": "unclear",
+      "now_quote": ""
+    },
+    {
+      "name": "Ravi Stellenberg",
+      "title": "Director of Terminal Operations",
+      "title_quote": "Ravi Stellenberg, Director of Terminal Operations",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Brackwater Logistics opened a 90-door cross-dock in Tacoma this morning.",
+      "now": "yes",
+      "now_quote": "Ravi Stellenberg, Director of Terminal Operations, led the build."
+    },
+    {
+      "name": "Desmond Achebe-Cole",
+      "title": "Senior Communications Manager",
+      "title_quote": "Desmond Achebe-Cole, Senior Communications Manager",
+      "employer": "this_company",
+      "employer_name": "Brackwater Logistics",
+      "employer_quote": "Media contact: Desmond Achebe-Cole, Senior Communications Manager, press@brackwater.example",
+      "now": "yes",
+      "now_quote": "Media contact: Desmond Achebe-Cole, Senior Communications Manager, press@brackwater.example"
+    }
+  ]
+}

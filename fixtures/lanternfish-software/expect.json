@@ -1,0 +1,102 @@
+{
+  "people": {
+    "jorah-whitcombe": [
+      "Chief Financial Officer",
+      "current"
+    ],
+    "thaddeus-okoro": [
+      "Chief Technology Officer",
+      "current"
+    ],
+    "osric-fenwick": [
+      "Head of Infrastructure",
+      "check"
+    ],
+    "mirela-janssens": [
+      "Director of Data Engineering",
+      "current"
+    ],
+    "paloma-reinholt": [
+      "Senior Manager, Data Platform",
+      "current"
+    ],
+    "quentin-asher": [
+      "Senior Manager, Data Platform",
+      "left"
+    ],
+    "cressida-maupin": [
+      "Chief Executive Officer",
+      "current"
+    ],
+    "anneliese-drummond": [
+      "Chief People Officer",
+      "current"
+    ],
+    "bastian-crewe": [
+      "VP Product",
+      "check"
+    ],
+    "kwabena-strick": [
+      "VP, Customer Success",
+      "current"
+    ],
+    "viveca-ostrander": [
+      "VP Engineering",
+      "left"
+    ],
+    "ezekiel-brandt-oyelaran": [
+      "Staff Platform Engineer",
+      "current"
+    ]
+  },
+  "refused": [],
+  "roles": {
+    "decides": [
+      "thaddeus-okoro"
+    ],
+    "runs": [
+      "mirela-janssens"
+    ],
+    "uses": [
+      "paloma-reinholt",
+      "ezekiel-brandt-oyelaran"
+    ],
+    "stops": [
+      "osric-fenwick"
+    ],
+    "signs": [
+      "jorah-whitcombe"
+    ]
+  },
+  "gaps": [],
+  "lines": {
+    "jorah-whitcombe": [
+      "cressida-maupin",
+      "guess"
+    ],
+    "thaddeus-okoro": [
+      "cressida-maupin",
+      "guess"
+    ],
+    "paloma-reinholt": [
+      "mirela-janssens",
+      "guess"
+    ],
+    "ezekiel-brandt-oyelaran": [
+      "thaddeus-okoro",
+      "guess"
+    ],
+    "anneliese-drummond": [
+      "cressida-maupin",
+      "guess"
+    ],
+    "bastian-crewe": [
+      "cressida-maupin",
+      "guess"
+    ],
+    "kwabena-strick": [
+      "cressida-maupin",
+      "guess"
+    ]
+  }
+}

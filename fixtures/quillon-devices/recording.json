@@ -1,0 +1,254 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Quillon Devices",
+  "domain": "quillondevices.example",
+  "selling": "spend management platform",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://filings.example/quillon-devices/annual-report-2025",
+      "title": "Quillon Devices, Inc. annual report, executive officers"
+    },
+    {
+      "url": "https://filings.example/quillon-devices/current-report-2026-08-19",
+      "title": "Quillon Devices, Inc. current report, officer changes"
+    },
+    {
+      "url": "https://callnotes.example/2026/10/29/quillon-devices-q3",
+      "title": "Quillon Devices third quarter call"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://quillondevices.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://quillondevices.example/about",
+      "file": "about.html"
+    },
+    {
+      "url": "https://filings.example/quillon-devices/annual-report-2025",
+      "file": "annual.html"
+    },
+    {
+      "url": "https://filings.example/quillon-devices/current-report-2026-08-19",
+      "file": "current-report.html"
+    },
+    {
+      "url": "https://callnotes.example/2026/10/29/quillon-devices-q3",
+      "file": "call.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "finance"
+    ],
+    "runs": [
+      "finance",
+      "procurement"
+    ],
+    "uses": [
+      "finance",
+      "procurement"
+    ],
+    "stops": [
+      "it",
+      "security"
+    ],
+    "why": "Company spending is controlled by finance, so finance pays for it."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Anton Reuss",
+        "title": "Director of Indirect Sourcing",
+        "company": "Quillon Devices",
+        "url": "https://quillondevices.example/about",
+        "quote": "Anton Reuss, Director of Indirect Sourcing",
+        "status": "here"
+      },
+      {
+        "name": "Gwendolyn Mbeki-Strand",
+        "title": "Director, Internal Audit",
+        "company": "Quillon Devices",
+        "url": "https://quillondevices.example/about",
+        "quote": "Gwendolyn Mbeki-Strand, Director, Internal Audit",
+        "status": "here"
+      },
+      {
+        "name": "Hollis Brandvold",
+        "title": "President and Chief Executive Officer",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/annual-report-2025",
+        "quote": "Hollis Brandvold 58 President and Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Keiko Arrizabalaga",
+        "title": "Executive Vice President and Chief Financial Officer",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/annual-report-2025",
+        "quote": "Keiko Arrizabalaga 51 Executive Vice President and Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Emeka Thornquist",
+        "title": "Senior Vice President, General Counsel and Secretary",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/annual-report-2025",
+        "quote": "Emeka Thornquist 47 Senior Vice President, General Counsel and Secretary",
+        "status": "here"
+      },
+      {
+        "name": "Sunniva Delacroix-Boyd",
+        "title": "Senior Vice President, Worldwide Sales",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/annual-report-2025",
+        "quote": "Sunniva Delacroix-Boyd 49 Senior Vice President, Worldwide Sales",
+        "status": "here"
+      },
+      {
+        "name": "Farouk Lindemann",
+        "title": "Senior Vice President, Manufacturing",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/annual-report-2025",
+        "quote": "Farouk Lindemann 55 Senior Vice President, Manufacturing",
+        "status": "here"
+      },
+      {
+        "name": "Farouk Lindemann",
+        "title": "Senior Vice President, Manufacturing",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/current-report-2026-08-19",
+        "quote": "Farouk Lindemann, Senior Vice President, Manufacturing, notified the Company of his decision to pursue other interests, and his employment concluded the same day.",
+        "status": "left"
+      },
+      {
+        "name": "Marisol Enderby",
+        "title": "Senior Vice President, Manufacturing",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/current-report-2026-08-19",
+        "quote": "Marisol Enderby, Senior Vice President, Manufacturing, assumed her duties.",
+        "status": "here"
+      },
+      {
+        "name": "Priyanka Stroud",
+        "title": "Vice President and Chief Accounting Officer",
+        "company": "Quillon Devices",
+        "url": "https://filings.example/quillon-devices/current-report-2026-08-19",
+        "quote": "Name: Priyanka Stroud Title: Vice President and Chief Accounting Officer",
+        "status": "here"
+      },
+      {
+        "name": "Hollis Brandvold",
+        "title": "President and Chief Executive Officer",
+        "company": "Quillon Devices",
+        "url": "https://callnotes.example/2026/10/29/quillon-devices-q3",
+        "quote": "Hollis Brandvold, President and Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Keiko Arrizabalaga",
+        "title": "Executive Vice President and Chief Financial Officer",
+        "company": "Quillon Devices",
+        "url": "https://callnotes.example/2026/10/29/quillon-devices-q3",
+        "quote": "Keiko Arrizabalaga, Executive Vice President and Chief Financial Officer",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Emeka Thornquist",
+      "title": "Senior Vice President, General Counsel and Secretary",
+      "title_quote": "Emeka Thornquist 47 Senior Vice President, General Counsel and Secretary",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices, Inc.",
+      "employer_quote": "Quillon Devices, Inc. annual report for fiscal 2025",
+      "now": "yes",
+      "now_quote": "Emeka Thornquist 47 Senior Vice President, General Counsel and Secretary"
+    },
+    {
+      "name": "Keiko Arrizabalaga",
+      "title": "Executive Vice President and Chief Financial Officer",
+      "title_quote": "Keiko Arrizabalaga, Executive Vice President and Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices",
+      "employer_quote": "Quillon Devices third quarter call",
+      "now": "yes",
+      "now_quote": "Keiko Arrizabalaga, Executive Vice President and Chief Financial Officer"
+    },
+    {
+      "name": "Priyanka Stroud",
+      "title": "Vice President and Chief Accounting Officer",
+      "title_quote": "Name: Priyanka Stroud\nTitle: Vice President and Chief Accounting Officer",
+      "employer": "this_company",
+      "employer_name": "QUILLON DEVICES, INC.",
+      "employer_quote": "QUILLON DEVICES, INC.\nBy: /s/ Priyanka Stroud",
+      "now": "yes",
+      "now_quote": "By: /s/ Priyanka Stroud"
+    },
+    {
+      "name": "Anton Reuss",
+      "title": "Director of Indirect Sourcing",
+      "title_quote": "Anton Reuss, Director of Indirect Sourcing",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices",
+      "employer_quote": "About | Quillon Devices",
+      "now": "yes",
+      "now_quote": "New suppliers start with Anton Reuss, Director of Indirect Sourcing."
+    },
+    {
+      "name": "Hollis Brandvold",
+      "title": "President and Chief Executive Officer",
+      "title_quote": "Hollis Brandvold, President and Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices",
+      "employer_quote": "Quillon Devices third quarter call",
+      "now": "yes",
+      "now_quote": "Hollis Brandvold: Prices held. We expect the same next quarter."
+    },
+    {
+      "name": "Farouk Lindemann",
+      "title": "Senior Vice President, Manufacturing",
+      "title_quote": "Farouk Lindemann, Senior Vice President, Manufacturing",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices, Inc.",
+      "employer_quote": "Quillon Devices, Inc. current report",
+      "now": "left",
+      "now_quote": "On August 14, 2026, Farouk Lindemann, Senior Vice President, Manufacturing, notified the Company of his decision to pursue other interests, and his employment concluded the same day."
+    },
+    {
+      "name": "Marisol Enderby",
+      "title": "Senior Vice President, Manufacturing",
+      "title_quote": "Marisol Enderby, Senior Vice President, Manufacturing",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices, Inc.",
+      "employer_quote": "Quillon Devices, Inc. current report",
+      "now": "yes",
+      "now_quote": "On August 17, 2026, Marisol Enderby, Senior Vice President, Manufacturing, assumed her duties."
+    },
+    {
+      "name": "Sunniva Delacroix-Boyd",
+      "title": "Senior Vice President, Worldwide Sales",
+      "title_quote": "Sunniva Delacroix-Boyd 49 Senior Vice President, Worldwide Sales",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices, Inc.",
+      "employer_quote": "Quillon Devices, Inc. annual report for fiscal 2025",
+      "now": "yes",
+      "now_quote": "Sunniva Delacroix-Boyd 49 Senior Vice President, Worldwide Sales"
+    },
+    {
+      "name": "Gwendolyn Mbeki-Strand",
+      "title": "Director, Internal Audit",
+      "title_quote": "Gwendolyn Mbeki-Strand, Director, Internal Audit",
+      "employer": "this_company",
+      "employer_name": "Quillon Devices",
+      "employer_quote": "About | Quillon Devices",
+      "now": "yes",
+      "now_quote": "Concerns about how we buy go to Gwendolyn Mbeki-Strand, Director, Internal Audit."
+    }
+  ]
+}

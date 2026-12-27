@@ -1,0 +1,308 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Lanternfish Software",
+  "domain": "lanternfish.example",
+  "selling": "data warehouse observability",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://dataharborsummit.example/2026/agenda",
+      "title": "Data Harbor Summit 2026 agenda"
+    },
+    {
+      "url": "https://dataharborsummit.example/2023/agenda",
+      "title": "Data Harbor Summit 2023 agenda"
+    },
+    {
+      "url": "https://lanternfish.example/blog/2026-11-20/friday-notes",
+      "title": "Friday notes from Lanternfish Software"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://lanternfish.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://lanternfish.example/about/leadership",
+      "file": "leadership.html"
+    },
+    {
+      "url": "https://lanternfish.example/blog/2026-11-20/friday-notes",
+      "file": "notes.html"
+    },
+    {
+      "url": "https://dataharborsummit.example/2026/agenda",
+      "file": "agenda-2026.html"
+    },
+    {
+      "url": "https://dataharborsummit.example/2023/agenda",
+      "file": "agenda-2023.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "engineering",
+      "data"
+    ],
+    "runs": [
+      "data",
+      "engineering"
+    ],
+    "uses": [
+      "data",
+      "engineering"
+    ],
+    "stops": [
+      "security"
+    ],
+    "why": "Watching a data warehouse is part of running the data platform, which engineering usually pays for."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Cressida Maupin",
+        "title": "Chief Executive Officer",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/about/leadership",
+        "quote": "Cressida Maupin Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Jorah Whitcombe",
+        "title": "Chief Financial Officer",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/about/leadership",
+        "quote": "Jorah Whitcombe Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Thaddeus Okoro",
+        "title": "Chief Technology Officer",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/about/leadership",
+        "quote": "Thaddeus Okoro Chief Technology Officer",
+        "status": "here"
+      },
+      {
+        "name": "Anneliese Drummond",
+        "title": "Chief People Officer",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/about/leadership",
+        "quote": "Anneliese Drummond Chief People Officer",
+        "status": "here"
+      },
+      {
+        "name": "Bastian Crewe",
+        "title": "VP Product",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/about/leadership",
+        "quote": "Bastian Crewe VP Product",
+        "status": "here"
+      },
+      {
+        "name": "Kwabena Strick",
+        "title": "VP, Customer Success",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/about/leadership",
+        "quote": "Kwabena Strick VP, Customer Success",
+        "status": "here"
+      },
+      {
+        "name": "Viveca Ostrander",
+        "title": "VP Engineering",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/blog/2026-11-20/friday-notes",
+        "quote": "Viveca Ostrander, VP Engineering, spent last Friday packing a box, and on Monday she started as chief technology officer at Meridian Grid",
+        "status": "left"
+      },
+      {
+        "name": "Paloma Reinholt",
+        "title": "Senior Manager, Data Platform",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/blog/2026-11-20/friday-notes",
+        "quote": "Paloma Reinholt, Senior Manager, Data Platform, got the nightly loads under an hour",
+        "status": "here"
+      },
+      {
+        "name": "Quentin Asher",
+        "title": "Senior Manager, Data Platform",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/blog/2026-11-20/friday-notes",
+        "quote": "Quentin Asher, Senior Manager, Data Platform, whose badge stopped working in June, as he put it on the way out",
+        "status": "left"
+      },
+      {
+        "name": "Bastian Crewe",
+        "title": "VP Product",
+        "company": "Lanternfish Software",
+        "url": "https://lanternfish.example/blog/2026-11-20/friday-notes",
+        "quote": "goodbye around the desk of Bastian Crewe, VP Product, on Thursday",
+        "status": "unsure"
+      },
+      {
+        "name": "Thaddeus Okoro",
+        "title": "Chief Technology Officer",
+        "company": "Lanternfish Software",
+        "url": "https://dataharborsummit.example/2026/agenda",
+        "quote": "Thaddeus Okoro, Chief Technology Officer, Lanternfish Software",
+        "status": "here"
+      },
+      {
+        "name": "Mirela Janssens",
+        "title": "Director of Data Engineering",
+        "company": "Lanternfish Software",
+        "url": "https://dataharborsummit.example/2026/agenda",
+        "quote": "Mirela Janssens, Director of Data Engineering, Lanternfish Software",
+        "status": "here"
+      },
+      {
+        "name": "Ezekiel Brandt-Oyelaran",
+        "title": "Staff Platform Engineer",
+        "company": "Lanternfish Software",
+        "url": "https://dataharborsummit.example/2026/agenda",
+        "quote": "Ezekiel Brandt-Oyelaran, Staff Platform Engineer, Lanternfish Software",
+        "status": "here"
+      },
+      {
+        "name": "Viveca Ostrander",
+        "title": "VP Engineering",
+        "company": "Lanternfish Software",
+        "url": "https://dataharborsummit.example/2026/agenda",
+        "quote": "Viveca Ostrander, VP Engineering, Lanternfish Software",
+        "status": "here"
+      },
+      {
+        "name": "Osric Fenwick",
+        "title": "Head of Infrastructure",
+        "company": "Lanternfish Software",
+        "url": "https://dataharborsummit.example/2023/agenda",
+        "quote": "Osric Fenwick, Head of Infrastructure, Lanternfish Software",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Jorah Whitcombe",
+      "title": "Chief Financial Officer",
+      "title_quote": "Jorah Whitcombe\nChief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Leadership | Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Jorah Whitcombe\nChief Financial Officer"
+    },
+    {
+      "name": "Thaddeus Okoro",
+      "title": "Chief Technology Officer",
+      "title_quote": "Thaddeus Okoro, Chief Technology Officer",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Thaddeus Okoro, Chief Technology Officer, Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Thaddeus Okoro\nChief Technology Officer"
+    },
+    {
+      "name": "Osric Fenwick",
+      "title": "Head of Infrastructure",
+      "title_quote": "Osric Fenwick, Head of Infrastructure",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Osric Fenwick, Head of Infrastructure, Lanternfish Software",
+      "now": "unclear",
+      "now_quote": ""
+    },
+    {
+      "name": "Mirela Janssens",
+      "title": "Director of Data Engineering",
+      "title_quote": "Mirela Janssens, Director of Data Engineering",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Mirela Janssens, Director of Data Engineering, Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Mirela Janssens, Director of Data Engineering"
+    },
+    {
+      "name": "Paloma Reinholt",
+      "title": "Senior Manager, Data Platform",
+      "title_quote": "Paloma Reinholt, Senior Manager, Data Platform",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Friday notes | Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Paloma Reinholt, Senior Manager, Data Platform, got the nightly loads under an hour."
+    },
+    {
+      "name": "Quentin Asher",
+      "title": "Senior Manager, Data Platform",
+      "title_quote": "Quentin Asher, Senior Manager, Data Platform",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Friday notes | Lanternfish Software",
+      "now": "left",
+      "now_quote": "She inherited the group from Quentin Asher, Senior Manager, Data Platform, whose badge stopped working in June, as he put it on the way out."
+    },
+    {
+      "name": "Cressida Maupin",
+      "title": "Chief Executive Officer",
+      "title_quote": "Cressida Maupin\nChief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Leadership | Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Cressida Maupin\nChief Executive Officer"
+    },
+    {
+      "name": "Anneliese Drummond",
+      "title": "Chief People Officer",
+      "title_quote": "Anneliese Drummond\nChief People Officer",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Leadership | Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Anneliese Drummond\nChief People Officer"
+    },
+    {
+      "name": "Bastian Crewe",
+      "title": "VP Product",
+      "title_quote": "Bastian Crewe, VP Product",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Leadership | Lanternfish Software",
+      "now": "unclear",
+      "now_quote": ""
+    },
+    {
+      "name": "Kwabena Strick",
+      "title": "VP, Customer Success",
+      "title_quote": "Kwabena Strick\nVP, Customer Success",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Leadership | Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Kwabena Strick\nVP, Customer Success"
+    },
+    {
+      "name": "Viveca Ostrander",
+      "title": "VP Engineering",
+      "title_quote": "Viveca Ostrander, VP Engineering",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Viveca Ostrander, VP Engineering, Lanternfish Software",
+      "now": "left",
+      "now_quote": "Viveca Ostrander, VP Engineering, spent last Friday packing a box, and on Monday she started as chief technology officer at Meridian Grid."
+    },
+    {
+      "name": "Ezekiel Brandt-Oyelaran",
+      "title": "Staff Platform Engineer",
+      "title_quote": "Ezekiel Brandt-Oyelaran, Staff Platform Engineer",
+      "employer": "this_company",
+      "employer_name": "Lanternfish Software",
+      "employer_quote": "Ezekiel Brandt-Oyelaran, Staff Platform Engineer, Lanternfish Software",
+      "now": "yes",
+      "now_quote": "Ezekiel Brandt-Oyelaran, Staff Platform Engineer"
+    }
+  ]
+}

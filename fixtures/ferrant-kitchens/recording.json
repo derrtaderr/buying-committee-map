@@ -1,0 +1,247 @@
+{
+  "about": "From a blind test: people who saw only the requests wrote both models' answers. The answer about departments was written by hand.",
+  "company": "Ferrant Kitchens",
+  "domain": "ferrantkitchens.example",
+  "selling": "workforce scheduling software",
+  "today": "2026-12-27",
+  "search": [
+    {
+      "url": "https://shiftloom.example/customers/ferrant-kitchens",
+      "title": "How Ferrant Kitchens fills every shift"
+    },
+    {
+      "url": "https://ferrantkitchens.example/stories/harbor-and-vine",
+      "title": "Ferrant Kitchens and Harbor & Vine Hotels"
+    },
+    {
+      "url": "https://restaurantbuyers.example/companies/ferrant-kitchens",
+      "title": "Ferrant Kitchens company profile"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://ferrantkitchens.example/",
+      "file": "home.html"
+    },
+    {
+      "url": "https://ferrantkitchens.example/leadership",
+      "file": "leadership.html"
+    },
+    {
+      "url": "https://ferrantkitchens.example/stories/harbor-and-vine",
+      "file": "harbor.html"
+    },
+    {
+      "url": "https://shiftloom.example/customers/ferrant-kitchens",
+      "file": "shiftloom.html"
+    },
+    {
+      "url": "https://restaurantbuyers.example/companies/ferrant-kitchens",
+      "file": "profile.html"
+    }
+  ],
+  "teams": {
+    "decides": [
+      "people",
+      "operations"
+    ],
+    "runs": [
+      "operations",
+      "people"
+    ],
+    "uses": [
+      "operations"
+    ],
+    "stops": [
+      "it",
+      "legal",
+      "finance"
+    ],
+    "why": "Staff schedules and labor rules usually sit with the people team."
+  },
+  "answer": {
+    "people": [
+      {
+        "name": "Ambrose Keating",
+        "title": "Founder and Chief Executive Officer",
+        "company": "Ferrant Kitchens",
+        "url": "https://ferrantkitchens.example/leadership",
+        "quote": "Ambrose Keating, Founder and Chief Executive Officer",
+        "status": "here"
+      },
+      {
+        "name": "Lisbet Nakagawa",
+        "title": "Chief Financial Officer",
+        "company": "Ferrant Kitchens",
+        "url": "https://ferrantkitchens.example/leadership",
+        "quote": "Lisbet Nakagawa, Chief Financial Officer",
+        "status": "here"
+      },
+      {
+        "name": "Delphine Okafor-Reed",
+        "title": "VP of People Operations",
+        "company": "Ferrant Kitchens",
+        "url": "https://ferrantkitchens.example/leadership",
+        "quote": "Delphine Okafor-Reed, VP of People Operations",
+        "status": "here"
+      },
+      {
+        "name": "Raoul Steyn",
+        "title": "Chief Information Officer",
+        "company": "Ferrant Kitchens",
+        "url": "https://ferrantkitchens.example/leadership",
+        "quote": "Raoul Steyn, Chief Information Officer",
+        "status": "here"
+      },
+      {
+        "name": "Hester Blom",
+        "title": "VP, Legal",
+        "company": "Ferrant Kitchens",
+        "url": "https://ferrantkitchens.example/leadership",
+        "quote": "Hester Blom, VP, Legal",
+        "status": "here"
+      },
+      {
+        "name": "Philippa Roan",
+        "title": "Assistant to Chief Financial Officer",
+        "company": "Ferrant Kitchens",
+        "url": "https://ferrantkitchens.example/leadership",
+        "quote": "Philippa Roan, Assistant to Chief Financial Officer Lisbet Nakagawa",
+        "status": "here"
+      },
+      {
+        "name": "Delphine Okafor-Reed",
+        "title": "VP of People Operations",
+        "company": "Ferrant Kitchens",
+        "url": "https://shiftloom.example/customers/ferrant-kitchens",
+        "quote": "Delphine Okafor-Reed, VP of People Operations at Ferrant Kitchens",
+        "status": "here"
+      },
+      {
+        "name": "Magnus Tiller",
+        "title": "Director of Restaurant Systems",
+        "company": "Ferrant Kitchens",
+        "url": "https://shiftloom.example/customers/ferrant-kitchens",
+        "quote": "Magnus Tiller, Director of Restaurant Systems at Ferrant Kitchens",
+        "status": "here"
+      },
+      {
+        "name": "Gunnar Prewitt",
+        "title": "Director of Restaurant Systems",
+        "company": "Ferrant Kitchens",
+        "url": "https://shiftloom.example/customers/ferrant-kitchens",
+        "quote": "Gunnar Prewitt, Director of Restaurant Systems until last winter",
+        "status": "left"
+      },
+      {
+        "name": "Oona Vasquez-Lind",
+        "title": "Regional Operations Manager, Midwest",
+        "company": "Ferrant Kitchens",
+        "url": "https://shiftloom.example/customers/ferrant-kitchens",
+        "quote": "Oona Vasquez-Lind, Regional Operations Manager, Midwest, at Ferrant Kitchens",
+        "status": "here"
+      },
+      {
+        "name": "Lisbet Nakagawa",
+        "title": "Chief Financial Officer",
+        "company": "Ferrant Kitchens",
+        "url": "https://restaurantbuyers.example/companies/ferrant-kitchens",
+        "quote": "Lisbet Nakagawa, Chief Financial Officer of Ferrant Kitchens",
+        "status": "here"
+      }
+    ],
+    "reports": []
+  },
+  "second": [
+    {
+      "name": "Lisbet Nakagawa",
+      "title": "Chief Financial Officer",
+      "title_quote": "Lisbet Nakagawa, Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Leadership | Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Lisbet Nakagawa, Chief Financial Officer"
+    },
+    {
+      "name": "Raoul Steyn",
+      "title": "Chief Information Officer",
+      "title_quote": "Raoul Steyn, Chief Information Officer",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Leadership | Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Raoul Steyn, Chief Information Officer"
+    },
+    {
+      "name": "Hester Blom",
+      "title": "VP, Legal",
+      "title_quote": "Hester Blom, VP, Legal",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Leadership | Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Hester Blom, VP, Legal"
+    },
+    {
+      "name": "Ambrose Keating",
+      "title": "Founder and Chief Executive Officer",
+      "title_quote": "Ambrose Keating, Founder and Chief Executive Officer",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Leadership | Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Ambrose Keating, Founder and Chief Executive Officer"
+    },
+    {
+      "name": "Delphine Okafor-Reed",
+      "title": "VP of People Operations",
+      "title_quote": "Delphine Okafor-Reed, VP of People Operations",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Leadership | Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Delphine Okafor-Reed, VP of People Operations"
+    },
+    {
+      "name": "Gunnar Prewitt",
+      "title": "Director of Restaurant Systems",
+      "title_quote": "Gunnar Prewitt, Director of Restaurant Systems",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "How Ferrant Kitchens fills every shift",
+      "now": "left",
+      "now_quote": "The job had been that of Gunnar Prewitt, Director of Restaurant Systems until last winter."
+    },
+    {
+      "name": "Magnus Tiller",
+      "title": "Director of Restaurant Systems",
+      "title_quote": "Magnus Tiller, Director of Restaurant Systems",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Magnus Tiller, Director of Restaurant Systems at Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "The rollout belonged to Magnus Tiller, Director of Restaurant Systems at Ferrant Kitchens."
+    },
+    {
+      "name": "Oona Vasquez-Lind",
+      "title": "Regional Operations Manager, Midwest",
+      "title_quote": "Oona Vasquez-Lind, Regional Operations Manager, Midwest",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Oona Vasquez-Lind, Regional Operations Manager, Midwest, at Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Oona Vasquez-Lind, Regional Operations Manager, Midwest, at Ferrant Kitchens, was the first to go live."
+    },
+    {
+      "name": "Philippa Roan",
+      "title": "Assistant to Chief Financial Officer",
+      "title_quote": "Philippa Roan, Assistant to Chief Financial Officer",
+      "employer": "this_company",
+      "employer_name": "Ferrant Kitchens",
+      "employer_quote": "Leadership | Ferrant Kitchens",
+      "now": "yes",
+      "now_quote": "Meetings are booked by Philippa Roan, Assistant to Chief Financial Officer Lisbet Nakagawa."
+    }
+  ]
+}
