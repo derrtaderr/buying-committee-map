@@ -41,3 +41,5 @@ test('any other employer beside the person is a refusal', () => {
   out(/Birch Foods/, '<blockquote>Good flour.</blockquote><p>Ann Lee</p><p>CFO</p><p>Birch Foods</p><p>We ship in two days.</p>', 'Ann Lee', 'CFO', 'Ann Lee CFO'); out(/Advisory Board/, '<h2>Advisory Board</h2><h3>Ann Lee</h3><p>CFO</p>', 'Ann Lee', 'CFO', 'Ann Lee CFO');
   out(/host/, '<p>May 1, 2026</p><p>Ann Lee, CFO, with Acorn Mills as host.</p>', 'Ann Lee', 'CFO', 'Ann Lee, CFO', N);
 });
+test('an employer in front of the title, or a customer of ours, is another employer', () => { out(/Birch Foods/, '<p>May 1, 2026</p><p>Birch Foods CFO Ann Lee praised Acorn Mills.</p>', 'Ann Lee', 'CFO', 'CFO Ann Lee', N); out(/customer/, '<p>Ann Lee, CFO at our customer Birch, said so.</p>', 'Ann Lee', 'CFO', 'Ann Lee, CFO'); });
+test('a person\'s own name after the title is not an employer', () => { ok('<p>As CFO, Ann Lee leads finance.</p>', 'Ann Lee', 'CFO', 'As CFO, Ann Lee'); ok('<p>Our CFO Ann Lee leads finance.</p>', 'Ann Lee', 'CFO', 'CFO Ann Lee'); });

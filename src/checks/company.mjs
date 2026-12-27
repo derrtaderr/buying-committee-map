@@ -75,19 +75,21 @@ const ORG = /\b(?:Inc|LLC|Ltd|Corp|Group|Partners|Company|Co|Bank|Hospitals?|Cli
  * Whose person is this? `at` is where the quote sits; `names` are the other people on the page; `also` are other names we go by.
  * Returns { ours: true } or { ours: false, why }. Any other employer beside the person is a refusal.
  */
-export function employerAt(page, at, titleEnd, company, related, names, also = []) {
+export function employerAt(page, at, titleEnd, company, related, names, also = [], { titleStart = titleEnd, self = '' } = {}) {
   const k = blockAt(page, titleEnd); const block = page.blocks[k] ?? { start: 0, end: page.flat.length }; const no = (why) => ({ ours: false, why });
   const next = names.flatMap((n) => findAll(page.flat, n)).filter((x) => x.start >= titleEnd).reduce((a, x) => Math.min(a, x.start), Infinity);
   /** 'ours', another company's name, or '' when it is no company. */
   const whose = (raw) => {
     const t = trimEnd(raw.replace(/^the /i, '')); if (also.some((n) => legal(n).join(' ') === legal(t).join(' '))) return 'ours';
     if (company.longerName(t, names)) return company.longerName(t, names); if (company.in(t) || company.is(t)) return 'ours';
-    return PLACE.test(t) || TITLE_WORD.test(t.split(' ')[0]) || NOT_A_COMPANY.test(t) || names.some((n) => findAll(t, n).length) ? '' : t;
+    return PLACE.test(t) || TITLE_WORD.test(t.split(' ')[0]) || NOT_A_COMPANY.test(t) || [self, ...names].some((n) => n && findAll(t, n).length) ? '' : t;
   };
   // The rest of the line the title is on.
   const line = page.flat.slice(titleEnd, Math.min(block.end, next, titleEnd + 140)).split(/[;!?]|\.(?= |$)/)[0];
   const m = line.match(new RegExp(`^((?:(?! at | @ | with | of | for )[^.]){0,60}?)(?:^| )(at|@|with|of|for) (?:the )?(${CAP})(.{0,40})`, 'u'));
-  let placed = '';
+  let placed = ''; const guest = line.match(/^.{0,30}?\b(?:at|from|with|for|of) (?:our|a|the|one of our) (customers?|clients?|partners?|suppliers?|vendors?)\b/i); if (guest) return no(`the page puts them at a ${guest[1].toLowerCase()} of ${company.name}`);
+  // "Birch Foods CFO Ann Lee"
+  const front = page.flat.slice(block.start ?? 0, titleStart).match(new RegExp(`(?:^|[ "'(])(${CAP}) $`, 'u'))?.[1]; const theirs = front?.includes(' ') ? whose(front) : ''; if (theirs && theirs !== 'ours') return no(`the page puts them at ${theirs}`);
   if (m && !DOING.test(m[1]) && !company.in(m[1])) {
     placed = whose(m[3]); if (placed && placed !== 'ours') return no(`the page puts them at ${placed}`);
     if (placed && m[2] === 'with' && /^ as (?:the |an? )?(?:host|sponsor|partner|client|customer|guest|moderator|organi[sz]er)\b/i.test(m[4])) return no(`the page names ${company.name} as the host or partner, not as their employer`);
