@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "company": {
+    "name": "Northwind Robotics",
+    "domain": "northwind.example"
+  },
+  "selling": "a tool that researches accounts for sales reps",
+  "generatedAt": "2026-12-20T09:00:00Z",
+  "mode": "recorded",
+  "spend": {
+    "usd": 0,
+    "limitUsd": 1
+  },
+  "people": [
+    {
+      "id": "dana-whitfield",
+      "name": "Dana Whitfield",
+      "title": "Chief Executive Officer",
+      "team": "Executive",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://northwind.example/leadership",
+          "title": "Leadership | Northwind Robotics",
+          "quote": "Dana Whitfield, Chief Executive Officer, founded Northwind Robotics",
+          "fetchedAt": "2026-12-20T09:00:00Z",
+          "publishedAt": "2026-09-01"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "marcus-oyelaran",
+      "name": "Marcus Oyelaran",
+      "title": "VP Sales",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://northwind.example/leadership",
+          "title": "Leadership | Northwind Robotics",
+          "quote": "Marcus Oyelaran, VP Sales, leads the revenue team",
+          "fetchedAt": "2026-12-20T09:00:00Z",
+          "publishedAt": "2026-09-01"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "priya-raman",
+      "name": "Priya Raman",
+      "title": "Director of Revenue Operations",
+      "team": "Revenue Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://northwind.example/news/revops-hire",
+          "title": "Leadership | Northwind Robotics",
+          "quote": "Priya Raman, Director of Revenue Operations, reports to Marcus Oyelaran",
+          "fetchedAt": "2026-12-20T09:00:00Z",
+          "publishedAt": "2026-09-01"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "elena-voss",
+      "name": "Elena Voss",
+      "title": "Head of Security",
+      "team": "Security",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://northwind.example/leadership",
+          "title": "Leadership | Northwind Robotics",
+          "quote": "Elena Voss, Head of Security, oversees vendor reviews",
+          "fetchedAt": "2026-12-20T09:00:00Z",
+          "publishedAt": "2026-09-01"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "tom-achebe",
+      "name": "Tom Achebe",
+      "title": "Sales Development Manager",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://events.example/speakers/tom-achebe",
+          "title": "Leadership | Northwind Robotics",
+          "quote": "Tom Achebe, Sales Development Manager, spoke about outbound",
+          "fetchedAt": "2026-12-20T09:00:00Z",
+          "publishedAt": "2026-09-01"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "grace-lindqvist",
+      "name": "Grace Lindqvist",
+      "title": "Chief Financial Officer",
+      "team": "Finance",
+      "status": "check",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://northwind.example/leadership",
+          "title": "Leadership | Northwind Robotics",
+          "quote": "Grace Lindqvist, Chief Financial Officer, joined in 2023",
+          "fetchedAt": "2026-12-20T09:00:00Z",
+          "publishedAt": "2026-09-01"
+        }
+      ],
+      "links": {},
+      "email": null,
+      "statusReason": "the newest source is over 12 months old"
+    }
+  ],
+  "roles": [
+    {
+      "personId": "priya-raman",
+      "role": "runs",
+      "why": "runs revenue operations, the team that would own this"
+    },
+    {
+      "personId": "marcus-oyelaran",
+      "role": "decides",
+      "why": "leads sales, whose budget this comes from"
+    },
+    {
+      "personId": "tom-achebe",
+      "role": "uses",
+      "why": "manages the reps who would use it"
+    },
+    {
+      "personId": "elena-voss",
+      "role": "stops",
+      "why": "oversees vendor reviews"
+    },
+    {
+      "personId": "grace-lindqvist",
+      "role": "stops",
+      "why": "finance often reviews new spend"
+    }
+  ],
+  "reports": [
+    {
+      "personId": "priya-raman",
+      "managerId": "marcus-oyelaran",
+      "basis": "source",
+      "quote": "Priya Raman, Director of Revenue Operations, reports to Marcus Oyelaran",
+      "url": "https://northwind.example/news/revops-hire"
+    },
+    {
+      "personId": "marcus-oyelaran",
+      "managerId": "dana-whitfield",
+      "basis": "guess"
+    },
+    {
+      "personId": "grace-lindqvist",
+      "managerId": "dana-whitfield",
+      "basis": "guess"
+    },
+    {
+      "personId": "elena-voss",
+      "managerId": "dana-whitfield",
+      "basis": "guess"
+    },
+    {
+      "personId": "tom-achebe",
+      "managerId": "marcus-oyelaran",
+      "basis": "guess"
+    }
+  ],
+  "gaps": [
+    {
+      "role": "signs",
+      "ask": "Who signs the contract, and what do they need first?"
+    }
+  ],
+  "changes": [],
+  "refusals": [
+    {
+      "text": "Leo Marsh, Chief Technology Officer",
+      "reason": "the quote was not on the page it named"
+    }
+  ],
+  "edits": {
+    "people": {},
+    "added": [],
+    "removed": [],
+    "roles": {},
+    "reports": {}
+  }
+}

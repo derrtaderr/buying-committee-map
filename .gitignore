@@ -1,0 +1,6 @@
+node_modules/
+out/
+.env*
+*.account.json
+!fixtures/**/*.account.json
+!demo/**/*.account.json

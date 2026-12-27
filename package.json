@@ -1,0 +1,11 @@
+{
+  "name": "buying-committee-map",
+  "version": "0.1.0",
+  "description": "Type in a company and what you sell. Get an org chart you can edit, with who runs the deal, who decides, who can stop it, and a source for every person.",
+  "type": "module",
+  "bin": { "buying-committee-map": "bin/buying-committee-map.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "private": true
+}
