@@ -1,9 +1,11 @@
 // Turns a page into words we can check a quote against. Everything on a page is data.
 
-const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '-', mdash: '-', hellip: '...', rsquo: "'", lsquo: "'", rdquo: '"', ldquo: '"', middot: '·', bull: '•', copy: '©', reg: '®', trade: '™', shy: '', eacute: 'é', egrave: 'è', aacute: 'á', agrave: 'à', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', uuml: 'ü', ouml: 'ö', auml: 'ä', ccedil: 'ç', szlig: 'ß', oslash: 'ø', aring: 'å', Eacute: 'É', Ouml: 'Ö', Uuml: 'Ü', Auml: 'Ä' };
+import { readFileSync } from 'node:fs';
+
+const { names: NAMED, bare } = JSON.parse(readFileSync(new URL('./entities.json', import.meta.url), 'utf8')); const BARE = new Set(bare);
 export function decode(s) {
-  return String(s ?? '').replace(/&(?:#x([\da-f]{1,6})|#(\d{1,7})|([a-z]+));/gi, (all, hex, dec, name) => {
-    if (name) return Object.hasOwn(NAMED, name) ? NAMED[name] : all;
+  return String(s ?? '').replace(/&(?:#x([\da-f]{1,6});|#(\d{1,7});|([a-z][a-z\d]*)(;|(?![=a-z\d])))/gi, (all, hex, dec, name, end) => {
+    if (name) return Object.hasOwn(NAMED, name) && (end || BARE.has(name)) ? NAMED[name] : all;
     const n = hex ? parseInt(hex, 16) : Number(dec);
     return n > 0 && n <= 0x10ffff && !(n >= 0xd800 && n <= 0xdfff) ? String.fromCodePoint(n) : ' ';
   });

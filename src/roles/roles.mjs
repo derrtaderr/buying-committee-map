@@ -28,15 +28,14 @@ export function assignRoles(people, selling, rules) {
     let runner = [];
     for (const d of offer.runs) { const l = inside([d], 2, 5).filter((x) => !deciders.includes(x)); if (l.length) { runner = top(l); break; } }
     for (const x of runner) add(x, 'runs', `${x.rank >= 4 ? 'leads' : 'works as a lead in'} ${team(x.dept)}, the team that would likely own this`);
-    for (const x of inside(offer.uses, 1, 3)) if (!runner.includes(x)) add(x, 'uses', `works in ${team(x.dept)}, where this would be used`);
+    for (const x of inside(offer.uses, 1, 2)) if (!runner.includes(x)) add(x, 'uses', `works in ${team(x.dept)}, where this would be used`);
   }
+  const money = inside([rules.signs.department], rules.signs.minRank ?? 7); const signers = money.length ? top(money) : here.filter((x) => x.rank === 9);
   for (const d of new Set([...rules.alwaysStops, ...(offer?.stops ?? [])])) {
-    const l = inside([d], 3).filter((x) => !deciders.includes(x) && !roles.some((r) => r.personId === x.p.id && r.role === 'runs'));
+    const l = inside([d], 3).filter((x) => !deciders.includes(x) && !signers.includes(x) && !roles.some((r) => r.personId === x.p.id && r.role === 'runs'));
     if (l.length) for (const x of top(l)) add(x, 'stops', `leads ${team(d)}, which often reviews a new vendor`);
   }
-  const money = inside([rules.signs.department], rules.signs.minRank ?? 7);
-  const chiefs = here.filter((x) => x.rank === 9);
-  for (const x of money.length ? top(money) : chiefs) add(x, 'signs', money.length ? `leads ${team(x.dept)}, which often signs new contracts` : 'runs the company, and no finance chief was found');
+  for (const x of signers) add(x, 'signs', money.length ? `leads ${team(x.dept)}, which often signs new contracts` : 'runs the company, and no finance chief was found');
   const filled = new Set(roles.map((r) => r.role));
   return { roles, offer: offer?.id ?? null, gaps: ROLE_IDS.filter((r) => !filled.has(r)).map((role) => ({ role, ask: ROLES[role].ask })) };
 }

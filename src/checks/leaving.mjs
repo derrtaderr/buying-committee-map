@@ -2,10 +2,10 @@
 import { findAll, sentences } from '../research/text.mjs';
 import { blockAt, headingsOver } from '../research/page.mjs';
 import { CAP } from './company.mjs';
+import { TITLE_WORD } from './words.mjs';
 
 const SIDE = /\b(board|advis\w+|trustees?|council|committee|panel|podcast|webinar|speakers?|stage|conference|summit)\b/i;
 const BIO = /\b(before|prior to|earlier|began|start(?:ed|ing) (?:his|her|their) career|after (?:working|serving|leaving|stints?|roles?)|spent|years? ago|where (?:he|she|they)|originally)\b/i;
-const TITLE_WORD = /^(?:Chief|Executive|Vice|Senior|President|Officer|Director|Manager|Head|VP|SVP|EVP|C[A-Z]{1,3}O|Lead|General|Counsel|Controller|Financial|Operating|Technology|Information|Security|Revenue|Marketing|Sales|Finance|People|Product|Data|Customer|Success|Procurement|Operations|Engineering|Legal|IT|HR|Supply|Chain|Human|Resources|Global|Regional|Interim|Acting|Deputy|Group|Plant|Commercial|Growth|Chairman|Chair|of|and|&|the|North|South|America|Europe|EMEA|APAC|Mr|Ms|Dr)$/;
 const NOW_HERE = /\b(is now|now (?:serves|leads|runs|heads)|has been (?:promoted|named|appointed)|was (?:promoted|named|appointed)|promoted|becomes|became|takes over as|steps into|current(?:ly)?)\b/i;
 const FORMER = /\b(former|formerly|ex|past|previous|previously|outgoing|onetime|one-time|retired|departing|departed)[- ]/gi;
 const GO = /\b(left|leaves|leaving|departed|departs|departing|stepped down|steps down|stepping down|resigned|resigns|retired|retires|retiring|exited|parted ways|no longer (?:works|with|at|serves|holds))\b/i;

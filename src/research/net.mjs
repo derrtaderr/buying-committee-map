@@ -19,7 +19,7 @@ export function isPrivate(ip) {
 
 const SKIP = ['linkedin.com', 'facebook.com', 'instagram.com', 'x.com', 'twitter.com', 'tiktok.com', 'zoominfo.com', 'rocketreach.co', 'apollo.io', 'contactout.com', 'signalhire.com', 'lusha.com'];
 /** Sites this tool does not read: ones that need a login, and people-data sites whose pages are not a source. */
-export const isSkipped = (url) => { try { const h = new URL(url).hostname.toLowerCase(); return SKIP.some((s) => h === s || h.endsWith(`.${s}`)); } catch { return true; } };
+export const isSkipped = (url) => { try { const h = new URL(url).hostname.toLowerCase().replace(/\.$/, ''); return SKIP.some((s) => h === s || h.endsWith(`.${s}`)); } catch { return true; } };
 
 const refuse = (m) => new PlainError(m);
 export function makeFetcher({ resolve = dns.lookup, blocked = isPrivate, ports = ['', '80', '443'], maxBytes = 3_000_000, timeoutMs = 15_000, maxHops = 5, now = () => new Date() } = {}) {

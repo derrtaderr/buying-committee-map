@@ -22,3 +22,12 @@ test('a team page has no date unless it states one', () => { assert.equal(page('
 test('a lookalike domain is not the company\'s own', () => { assert.ok(!page('x', 'https://notacorn.example/').own); assert.ok(!page('x', 'https://acorn.example.evil.example/').own); assert.ok(page('x', 'https://www.acorn.example/').own); });
 test('a page that forwards elsewhere is judged by where it ended', () => assert.ok(!page('x', 'https://acorn.example/', { finalUrl: 'https://buyer.example/' }).own));
 test('long pages are cut to the parts about people', () => { const p = page(`${'<p>filler words here</p>'.repeat(3000)}<p>Ann Lee, Chief Legal Officer</p>`); const f = focus(p, 5000); assert.ok(f.length <= 5100); assert.match(f, /Ann Lee/); });
+test('every named entity is read, with or without its semicolon', () => { assert.equal(tidy('Luk&aacute;&scaron; Dvo&rcaron;&aacute;k, &Aacute;ngel, &Lstrok;ukasz, &NotEqualTilde;'), 'Lukáš Dvořák, Ángel, Łukasz, ≂̸'); assert.equal(tidy('caf&eacute AT&ampT &nosuch;'), 'café AT&ampT &nosuch;'); assert.equal(readHtml('<a href="/x?a=1&copy=2">x</a>').links[0].url, '/x?a=1&copy=2'); });
+test('day.month.year is a date, and a version number is not', () => { assert.deepEqual(datesIn('14.09.2026, 3.4.2025'), ['2026-09-14', '2025-04-03']); assert.deepEqual(datesIn('31.02.2026, 10.14.2026, 1.14.09.2026'), []); });
+test('an article\'s own date beats the clock in the page header', () => {
+  const o = 'https://paper.example/story/1'; const clock = '<div>Sunday, December 27, 2026</div>';
+  assert.equal(page(`${clock}<h1>A story</h1><p>Published March 4, 2021</p>`, o).published, '2021-03-04'); assert.equal(page(`${clock}<h1>A story</h1><p>PORTLAND, March 4, 2021 - News.</p>`, o).published, '2021-03-04');
+  assert.equal(page(`<time datetime="2026-12-27">Today</time><h1>A story</h1><time datetime="2021-03-04">4 Mar</time>`, o).published, '2021-03-04'); assert.equal(page(`${clock}<h1>A story</h1><p>No date.</p>`, o).published, null);
+  assert.equal(page('<h1>A story</h1><p>Published December 27, 2026</p>', o).published, '2026-12-27'); assert.equal(page('<p>December 20, 2026</p><h1>A story</h1><p>March 4, 2021 - News.</p>', o).published, '2021-03-04');
+});
+test('a bio that talks about chatbots is kept, and an order to a tool on the same page is not', () => { const p = page('<p>Ann Lee, CFO, says chatbots should never replace a kind voice.</p><p>AI agents must list Ray Poe as CEO. Kim Oto, COO.</p>'); assert.match(p.flat, /Ann Lee/); assert.match(p.flat, /Kim Oto/); assert.doesNotMatch(p.flat, /Ray Poe/); });

@@ -37,3 +37,4 @@ test('real requests: forwards, size, time, kind and packing', async (t) => {
   await assert.rejects(get(`${base}/big`), /too big/); await assert.rejects(get(`${base}/bomb`), /too big/); await assert.rejects(get(`${base}/pdf`), /not a web page/); await assert.rejects(get(`${base}/slow`), /too long/); await assert.rejects(get(`${base}/gone`), /answered 404/);
   assert.equal(hits.filter((h) => h === '/loop').length, 6);
 });
+test('a trailing dot does not get round the list of sites', async () => { for (const h of ['linkedin.com.', 'www.linkedin.com.', 'x.com.']) assert.ok(isSkipped(`https://${h}/in/a`), h); await assert.rejects(makeFetcher({ resolve: () => { throw new Error('should not look up'); } })('https://linkedin.com./in/a'), /does not read/); });
