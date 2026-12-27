@@ -36,7 +36,7 @@ export const RULES = [
 export async function evalOne(slug, rules = loadRules(), root = FIXTURES, live = null) {
   const dir = join(root, slug); const r = openRecording(dir); const want = JSON.parse(readFileSync(join(dir, 'expect.json'), 'utf8')); const rec = r.recording;
   // A live model is right not to propose the wrong people at all, so it owes no reason for refusing them.
-  const asked = live ? { ...want, refused: [] } : want; const provider = live ? { ...r.provider, propose: live.models.propose, verify: live.models.verify } : r.provider;
+  const asked = live ? { ...want, refused: [] } : want; const provider = live ? { ...r.provider, teams: live.models.teams, propose: live.models.propose, verify: live.models.verify } : r.provider;
   const a = await research({ name: rec.company, domain: rec.domain, selling: rec.selling, provider, apollo: r.apollo, rules, today: r.today, now: () => `${r.today}T09:00:00Z`, mode: live ? 'live' : 'recorded', budget: live?.budget ?? null });
   return { account: a, results: RULES.map(([rule, test]) => ({ rule, wrong: test({ a, want: asked, dir, rec }) })) };
 }
@@ -45,6 +45,7 @@ export async function runEval({ say, live = null }) {
   for (const slug of list) {
     const { account, results } = await evalOne(slug, rules, FIXTURES, live); if (account.run.stopped) { stopped = account.run.stopped; break; }
     ran++; for (const { rule, wrong: w } of results) if (w.length) wrong.get(rule).push(`${slug}: ${w.join('; ')}`);
+    if (account.run.offer.failed) say(`note  ${slug}: the departments came from the config, because ${account.run.offer.failed}`);
     if (!account.run.complete) say(`note  ${slug}: ${account.refusals.filter((x) => x.text === 'This run').map((x) => x.reason).join('; ') || 'did not finish'}`);
   }
   let passed = 0;
@@ -52,6 +53,6 @@ export async function runEval({ say, live = null }) {
   if (live) {
     say(`\n${passed} of ${ran * RULES.length} checks passed. ${ran} of ${list.length} companies, read by ${live.models.model} and checked by ${live.models.checker}, with no web search. Each FAIL line above is a miss.`);
     if (stopped) say(`${stopped}. Not run: ${list.slice(ran).join(', ')}.`); say(`Spent $${live.budget.spent.toFixed(2)} of $${live.budget.limit.toFixed(2)}.`);
-  } else say(`\n${passed} of ${list.length * RULES.length} checks passed on ${list.length} made-up companies. Both models' answers are saved ones, so this grades the checks and not the models. "eval --live" grades the models.`);
+  } else say(`\n${passed} of ${list.length * RULES.length} checks passed on ${list.length} made-up companies. The models' answers are saved ones, so this grades the checks and not the models. "eval --live" grades the models.`);
   return ran === list.length && passed === list.length * RULES.length;
 }

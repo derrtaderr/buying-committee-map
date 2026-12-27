@@ -4,7 +4,8 @@ import { makeCompany } from '../checks/company.mjs';
 import { checkPeople } from '../checks/people.mjs';
 import { checkReports } from '../checks/reports.mjs';
 import { applySecond, passagesFor } from '../checks/second.mjs';
-import { assignRoles, guessReports, readOffer } from '../roles/roles.mjs';
+import { askTeams, fromWords } from '../roles/offer.mjs';
+import { assignRoles, guessReports } from '../roles/roles.mjs';
 import { readTitle } from '../roles/titles.mjs';
 import { readRecord } from './apollo.mjs';
 import { LimitReached } from './budget.mjs';
@@ -15,7 +16,7 @@ import { GUESSES, ownLinks, orderHits, queries } from './plan.mjs';
 const MAX_PAGES = 16; const PAGE_CHARS = 24_000; const BATCH_CHARS = 60_000;
 const SECOND_PEOPLE = 12; const SECOND_CHARS = 40_000; // how much one call of the second check holds
 
-export async function research({ name, domain, selling, provider, apollo = null, rules, today, now = () => new Date().toISOString(), mode, previous = null, maxPeople = 30, budget = null, log = () => {} }) {
+export async function research({ name, domain, selling, provider, apollo = null, rules, today, now = () => new Date().toISOString(), mode, previous = null, teams = null, maxPeople = 30, budget = null, log = () => {} }) {
   const company = makeCompany(name, domain); const notes = []; const pages = []; const tried = new Set(); let stopped = null;
   const note = (reason, text = 'This run') => notes.push({ text, reason });
   // A run that hits its limit keeps what it has and says so.
@@ -43,10 +44,12 @@ export async function research({ name, domain, selling, provider, apollo = null,
   // 2. Pages that named someone last time, so a rerun checks the same people again.
   await readAll([...new Set((previous?.people ?? []).flatMap((p) => p.sources.map((s) => s.url)).filter(Boolean))].slice(0, 6), true);
   // 3. Searches.
-  const offer = readOffer(selling, rules); const teams = [...new Set([...(offer?.decides ?? []), ...(offer?.runs ?? [])])].map((d) => rules.departments.find((x) => x.id === d).name.toLowerCase());
+  let plan = teams ?? fromWords(selling, rules); await guard(async () => { plan = await askTeams({ selling, teams, provider, rules }); });
+  if (plan.failed) note(`the model's answer about which departments buy this could not be used (${plan.failed}), so the words in config/title-rules.json were used`);
+  const searchFor = [...new Set([...plan.decides, ...plan.runs])].map((d) => rules.departments.find((x) => x.id === d).name.toLowerCase());
   const hits = new Map();
   await guard(async () => {
-    for (const q of queries({ company, selling, today, departments: teams })) {
+    for (const q of queries({ company, selling, today, departments: searchFor })) {
       try { for (const h of await provider.search(q)) if (!hits.has(h.url)) hits.set(h.url, h); } catch (e) { if (e instanceof LimitReached || e.fatal) throw e; note(`one search failed: ${e.message}`); }
     }
   });
@@ -70,7 +73,7 @@ export async function research({ name, domain, selling, provider, apollo = null,
   });
 
   const checked = checkPeople({ proposals: said.people, pages, records, company, rules, today, previous: previous?.people ?? [] });
-  const rank = (p) => readTitle(p.title, rules).rank; const parts = new Set(assignRoles(checked.people, selling, rules).roles.map((r) => r.personId));
+  const rank = (p) => readTitle(p.title, rules).rank; const parts = new Set(assignRoles(checked.people, plan, rules).roles.map((r) => r.personId));
   const sorted = [...checked.people].sort((a, b) => Number(parts.has(b.id)) - Number(parts.has(a.id)) || rank(b) - rank(a) || a.name.localeCompare(b.name));
   // 6. A second model, one that never sees the first one's answer, has to agree about everyone who came from a page.
   const people = []; const refused = []; const queue = [...sorted];
@@ -94,15 +97,15 @@ export async function research({ name, domain, selling, provider, apollo = null,
   const kept = new Set(people.map((p) => p.id));
   const sourced = checkReports({ proposals: said.reports, pages, lookup: (n) => checked.lookup(n).filter((p) => kept.has(p.id)), company, today });
   const guesses = guessReports(people, rules, new Set(sourced.lines.map((l) => l.personId)));
-  const { roles, gaps } = assignRoles(people, selling, rules);
-  if (!offer) note('what is being sold matched nothing in config/title-rules.json, so nobody was guessed as its owner');
+  const { roles, gaps } = assignRoles(people, plan, rules);
+  if (!plan.decides.length && !plan.runs.length) note(`${plan.source === 'model' ? 'the model named no department that buys this' : 'what is being sold matched nothing in config/title-rules.json'}, so nobody was guessed as its owner. Say who buys it with --teams`);
   if (!pages.length && !records.length) note('no page could be read, so nobody could be checked');
   if (stopped) note(stopped);
   const spend = budget ? { usd: Number(budget.spent.toFixed(4)), limitUsd: budget.limit } : { usd: 0, limitUsd: 0 };
   return {
     version: VERSION, company: { name: company.name, domain: company.domain }, selling, generatedAt: now(), mode, spend,
     // complete is false when some of the looking did not happen. Then "not found" means nothing.
-    run: { complete: !stopped && !failed && !apolloFailed && (pages.length > 0 || records.length > 0), pagesRead: pages.length, offer: offer?.id ?? null, stopped,
+    run: { complete: !stopped && !failed && !apolloFailed && (pages.length > 0 || records.length > 0), pagesRead: pages.length, offer: plan, stopped,
       // Found, but past --max-people. A rerun must not call them missing.
       leftOut: cut.map((p) => p.id) },
     people, roles, reports: [...sourced.lines, ...guesses], gaps, changes: [], refusals: [...checked.refusals, ...refused, ...sourced.refusals, ...notes], edits: emptyEdits(),

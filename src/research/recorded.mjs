@@ -22,6 +22,8 @@ export function openRecording(dir) {
       },
       // The whole saved answer comes back once, with items for pages that were never read. The checks have to refuse those.
       async propose() { const a = r.answer ?? {}; const first = !asked; asked = true; return { people: (first && a.people) || [], reports: (first && a.reports) || [] }; },
+      // The saved answer about departments belongs to the saved offer only.
+      teams: async ({ selling }) => (r.selling?.trim().toLowerCase() === selling.trim().toLowerCase() ? r.teams : undefined),
       // The second model's saved answers, found by name. "for" picks one of two people who share a name.
       async verify({ people }) { return people.flatMap((p) => (r.second ?? []).filter((s) => s.name === p.name && (!s.for || s.for === p.title)).map(({ name, for: _, ...s }) => ({ ...s, person: p.person }))); },
     },

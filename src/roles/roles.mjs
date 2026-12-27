@@ -1,43 +1,39 @@
 // Who likely plays which part, and who likely reports to whom. Both come from titles, and both leave a blank when titles do not say.
 import { ROLES, ROLE_IDS } from '../account-file.mjs';
-import { findAll, tidy } from '../research/text.mjs';
-import { readTitle } from './titles.mjs';
+import { fromWords } from './offer.mjs';
+import { isRegional, readTitle } from './titles.mjs';
 
-/** Which kind of thing is being sold. Null when the words match nothing, and then nobody is guessed as its owner. */
-export function readOffer(selling, rules) {
-  const t = tidy(selling); let best = null;
-  for (const o of rules.offers) {
-    const hits = o.words.filter((w) => findAll(t, w).length).length;
-    if (hits && (!best || hits > best.hits)) best = { o, hits };
-  }
-  return best?.o ?? null;
-}
-
-export function assignRoles(people, selling, rules) {
-  const offer = readOffer(selling, rules); const roles = [];
+/** @param offer a plan from offer.mjs, or the text of what is being sold, read with the words in the config */
+export function assignRoles(people, offer, rules) {
+  const plan = typeof offer === 'string' ? fromWords(offer, rules) : offer; const roles = [];
   const team = (id) => rules.departments.find((d) => d.id === id).name.replace(/^(?!IT)./, (c) => c.toLowerCase());
   const here = people.filter((p) => p.status !== 'left').map((p) => ({ p, ...readTitle(p.title, rules) })).filter((x) => x.rank > 0);
+  const because = plan.why ? `. Why that team: ${plan.why}` : '';
   const add = (x, role, why) => { if (!roles.some((r) => r.personId === x.p.id && r.role === role)) roles.push({ personId: x.p.id, role, why }); };
   const top = (list) => { const m = Math.max(...list.map((x) => x.rank)); return list.filter((x) => x.rank === m); };
   const inside = (depts, min, max = 9) => here.filter((x) => depts.includes(x.dept) && x.rank >= min && x.rank <= max);
-  let deciders = [];
-  if (offer) {
-    // The departments are in order: a later one is used only when the first has nobody.
-    for (const d of offer.decides) { const l = inside([d], 4); if (l.length) { deciders = top(l); break; } }
-    for (const x of deciders) add(x, 'decides', `leads ${team(x.dept)}, whose budget this would likely come from`);
-    let runner = [];
-    for (const d of offer.runs) { const l = inside([d], 2, 5).filter((x) => !deciders.includes(x)); if (l.length) { runner = top(l); break; } }
-    for (const x of runner) add(x, 'runs', `${x.rank >= 4 ? 'leads' : 'works as a lead in'} ${team(x.dept)}, the team that would likely own this`);
-    for (const x of inside(offer.uses, 1, 2)) if (!runner.includes(x)) add(x, 'uses', `works in ${team(x.dept)}, where this would be used`);
-  }
-  const money = inside([rules.signs.department], rules.signs.minRank ?? 7); const signers = money.length ? top(money) : here.filter((x) => x.rank === 9);
-  for (const d of new Set([...rules.alwaysStops, ...(offer?.stops ?? [])])) {
-    const l = inside([d], 3).filter((x) => !deciders.includes(x) && !signers.includes(x) && !roles.some((r) => r.personId === x.p.id && r.role === 'runs'));
+  const oneRegion = (x) => x.rank === 2 && isRegional(x.p.title, rules); // a manager for one region uses it, and does not run it for everyone
+  // The first department in the list that has a lead decides. With nobody at VP or above there, its most senior person runs
+  // it and nobody is put down as the one who decides: a later department is not pulled in to fill the seat.
+  let deciders = []; let runner = [];
+  for (const d of plan.decides) { const l = inside([d], 2).filter((x) => !oneRegion(x)); if (!l.length) continue; const t = top(l); if (t[0].rank >= 5) deciders = t; else runner = t; break; }
+  for (const x of deciders) add(x, 'decides', `leads ${team(x.dept)}, whose budget this would likely come from${because}`);
+  if (!runner.length) for (const d of plan.runs) { const l = inside([d], 2, 5).filter((x) => !deciders.includes(x) && !oneRegion(x)); if (l.length) { runner = top(l); break; } }
+  for (const x of runner) add(x, 'runs', `${x.rank >= 4 ? 'leads' : 'works as a lead in'} ${team(x.dept)}, the team that would likely own this${because}`);
+  for (const x of inside(plan.uses, 1, 2)) if (!runner.includes(x)) add(x, 'uses', `works in ${team(x.dept)}, where this would be used${because}`);
+  const money = inside([rules.signs.department], rules.signs.minRank ?? 7); let boss = here.filter((x) => x.rank === 9);
+  if (!boss.length) { const p = here.filter((x) => x.rank === 8 && /\bpresident\b/i.test(x.p.title)); if (p.length === 1) boss = p; }
+  const signers = money.length ? top(money) : boss;
+  // A department that buys it, or could, does not also review it.
+  const buys = new Set([...plan.decides, ...[...deciders, ...runner].map((x) => x.dept)]);
+  for (const d of new Set([...rules.alwaysStops, ...plan.stops])) {
+    if (buys.has(d)) continue;
+    const l = inside([d], 3).filter((x) => !signers.includes(x));
     if (l.length) for (const x of top(l)) add(x, 'stops', `leads ${team(d)}, which often reviews a new vendor`);
   }
   for (const x of signers) add(x, 'signs', money.length ? `leads ${team(x.dept)}, which often signs new contracts` : 'runs the company, and no finance chief was found');
   const filled = new Set(roles.map((r) => r.role));
-  return { roles, offer: offer?.id ?? null, gaps: ROLE_IDS.filter((r) => !filled.has(r)).map((role) => ({ role, ask: ROLES[role].ask })) };
+  return { roles, gaps: ROLE_IDS.filter((r) => !filled.has(r)).map((role) => ({ role, ask: ROLES[role].ask })) };
 }
 
 /** Dotted lines. One clear boss or no line at all. `taken` holds people whose line a source already gave. */

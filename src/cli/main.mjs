@@ -12,6 +12,7 @@ import { makeFetcher } from '../research/net.mjs';
 import { openRecording } from '../research/recorded.mjs';
 import { research } from '../research/run.mjs';
 import { PlainError, scrubber } from '../research/secrets.mjs';
+import { fromTeams, sayTeams } from '../roles/offer.mjs';
 import { loadRules } from '../roles/titles.mjs';
 import { mergeInto, previousRun, readAccount, writeAccount } from './files.mjs';
 import { runEval } from './eval.mjs';
@@ -22,6 +23,7 @@ export const HELP = `buying-committee-map: who has to say yes at a company, with
 
   map "<company>" --domain <d> --selling "<text>"    make or update an account file
       --out <f.account.json>    where to save it (default: <company>.account.json)
+      --teams "<a>, <b>"        the departments that buy it, if you know them, like "Operations, IT"
       --live --max-cost <usd>   read the web with your ANTHROPIC_API_KEY, and stop before this amount
       --apollo                  also ask Apollo with your APOLLO_API_KEY (needs --live)
       --recorded <dir>          replay a saved run instead; no keys, no cost
@@ -35,8 +37,8 @@ export const HELP = `buying-committee-map: who has to say yes at a company, with
 
 About --max-cost: ${SEARCH_NOTE}
 `;
-const OPTIONS = { domain: { type: 'string' }, selling: { type: 'string' }, out: { type: 'string' }, recorded: { type: 'string' }, live: { type: 'boolean' }, 'max-cost': { type: 'string' }, apollo: { type: 'boolean' }, 'max-people': { type: 'string' }, model: { type: 'string' }, port: { type: 'string' }, 'no-open': { type: 'boolean' }, 'email-command': { type: 'string' }, help: { type: 'boolean', short: 'h' } };
-const ALLOWED = { map: ['domain', 'selling', 'out', 'recorded', 'live', 'max-cost', 'apollo', 'max-people', 'model'], open: ['port', 'no-open', 'email-command'], check: [], eval: ['live', 'max-cost', 'model'], demo: ['out', 'port', 'no-open', 'email-command'] };
+const OPTIONS = { domain: { type: 'string' }, selling: { type: 'string' }, teams: { type: 'string' }, out: { type: 'string' }, recorded: { type: 'string' }, live: { type: 'boolean' }, 'max-cost': { type: 'string' }, apollo: { type: 'boolean' }, 'max-people': { type: 'string' }, model: { type: 'string' }, port: { type: 'string' }, 'no-open': { type: 'boolean' }, 'email-command': { type: 'string' }, help: { type: 'boolean', short: 'h' } };
+const ALLOWED = { map: ['domain', 'selling', 'teams', 'out', 'recorded', 'live', 'max-cost', 'apollo', 'max-people', 'model'], open: ['port', 'no-open', 'email-command'], check: [], eval: ['live', 'max-cost', 'model'], demo: ['out', 'port', 'no-open', 'email-command'] };
 const whole = (v, name, min, max) => { const n = Number(v); if (!Number.isInteger(n) || n < min || n > max) throw new PlainError(`--${name} needs a whole number from ${min} to ${max}`); return n; };
 
 export async function main(argv, { env = process.env, out = (s) => process.stdout.write(`${s}\n`), err = (s) => process.stderr.write(`${s}\n`), fetchImpl = fetch, fetchPage, chart = CHART } = {}) {
@@ -82,10 +84,10 @@ async function map(name, o, { env, say, warn = () => {}, fetchImpl, fetchPage })
   if (!o.recorded && !o.live) throw new PlainError('nothing is looked up by default. Add --live --max-cost <usd> to read the web, or --recorded <dir> to replay a saved run');
   if (o.recorded && (o.live || o['max-cost'] || o.model)) throw new PlainError('--recorded costs nothing and cannot be used with --live, --max-cost or --model');
   if (o.live && o['max-cost'] === undefined) throw new PlainError('--live needs --max-cost, the most this run may spend in dollars');
-  const maxPeople = whole(o['max-people'] ?? 30, 'max-people', 1, 200); const rules = loadRules();
+  const maxPeople = whole(o['max-people'] ?? 30, 'max-people', 1, 200); const rules = loadRules(); const teams = o.teams === undefined ? null : fromTeams(o.teams, rules);
   const slug = name.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'company';
   const file = resolve(o.out ?? `${slug}.account.json`); const before = previousRun(file, domain);
-  const base = { name, domain, selling: o.selling.trim(), rules, previous: before, maxPeople }; let fresh; let budget = null;
+  const base = { name, domain, selling: o.selling.trim(), teams, rules, previous: before, maxPeople }; let fresh; let budget = null;
   if (o.recorded) {
     const r = openRecording(resolve(o.recorded));
     if (cleanDomain(r.recording.domain) !== domain) throw new PlainError(`that saved run is about ${r.recording.domain}, not ${domain}`);
@@ -104,7 +106,7 @@ async function map(name, o, { env, say, warn = () => {}, fetchImpl, fetchPage })
 }
 
 export function summary(a, before, fresh, file) {
-  const v = view(a); const name = (id) => a.people.find((p) => p.id === id)?.name ?? id; const lines = [`${a.company.name}: ${v.people.length} ${v.people.length === 1 ? 'person' : 'people'}`, ''];
+  const v = view(a); const name = (id) => a.people.find((p) => p.id === id)?.name ?? id; const lines = [`${a.company.name}: ${v.people.length} ${v.people.length === 1 ? 'person' : 'people'}`, sayTeams(fresh.run.offer, loadRules()), ''];
   for (const r of ROLE_IDS) {
     const who = v.people.filter((p) => v.roles[p.id].some((x) => x.role === r)).map((p) => `${p.name}, ${p.title} (${v.roles[p.id].find((x) => x.role === r).label}${p.status === 'check' ? ', check' : ''})`);
     lines.push(`  ${ROLES[r].name.padEnd(12)} ${who.join('; ') || `empty. Ask: ${v.gaps.find((g) => g.role === r)?.ask}`}`);

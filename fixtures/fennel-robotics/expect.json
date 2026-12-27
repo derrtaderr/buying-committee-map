@@ -26,9 +26,6 @@
     ]
   },
   "roles": {
-    "decides": [
-      "ximena-halloran"
-    ],
     "runs": [
       "cosima-wray"
     ],
@@ -37,6 +34,7 @@
     ]
   },
   "gaps": [
+    "decides",
     "uses",
     "signs"
   ],
