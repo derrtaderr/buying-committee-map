@@ -1,0 +1,837 @@
+{
+  "version": 1,
+  "company": {
+    "name": "Harborline Freight",
+    "domain": "harborline.example"
+  },
+  "selling": "a tool that researches accounts for sales reps",
+  "generatedAt": "2026-12-21T09:00:00Z",
+  "mode": "recorded",
+  "spend": {
+    "usd": 0,
+    "limitUsd": 1
+  },
+  "people": [
+    {
+      "id": "ingrid-halvorsen",
+      "name": "Ingrid Halvorsen",
+      "title": "Chief Executive Officer",
+      "team": "Executive",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/leadership",
+          "title": "Executive | Harborline Freight",
+          "quote": "Ingrid Halvorsen, Chief Executive Officer at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "rafael-quintero",
+      "name": "Rafael Quintero",
+      "title": "Chief Revenue Officer",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/rafael-quintero",
+          "title": "Sales | Harborline Freight",
+          "quote": "Rafael Quintero, Chief Revenue Officer, reports to Ingrid Halvorsen",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "mei-ling-zhou",
+      "name": "Mei-Ling Zhou",
+      "title": "Chief Financial Officer",
+      "team": "Finance",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/mei-ling-zhou",
+          "title": "Finance | Harborline Freight",
+          "quote": "Mei-Ling Zhou, Chief Financial Officer, reports to Ingrid Halvorsen",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "tobias-adeyemi",
+      "name": "Tobias Adeyemi",
+      "title": "Chief Information Officer",
+      "team": "IT",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/tobias-adeyemi",
+          "title": "IT | Harborline Freight",
+          "quote": "Tobias Adeyemi, Chief Information Officer, reports to Ingrid Halvorsen",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "charlotte-beaumont",
+      "name": "Charlotte Beaumont",
+      "title": "Chief Marketing Officer",
+      "team": "Marketing",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/charlotte-beaumont",
+          "title": "Marketing | Harborline Freight",
+          "quote": "Charlotte Beaumont, Chief Marketing Officer at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "samir-haddad",
+      "name": "Samir Haddad",
+      "title": "Chief Operating Officer",
+      "team": "Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/samir-haddad",
+          "title": "Operations | Harborline Freight",
+          "quote": "Samir Haddad, Chief Operating Officer at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "naomi-fitzgerald",
+      "name": "Naomi Fitzgerald",
+      "title": "General Counsel",
+      "team": "Legal",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/naomi-fitzgerald",
+          "title": "Legal | Harborline Freight",
+          "quote": "Naomi Fitzgerald, General Counsel at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "owen-castellanos",
+      "name": "Owen Castellanos",
+      "title": "VP Sales, North America",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/owen-castellanos",
+          "title": "Sales | Harborline Freight",
+          "quote": "Owen Castellanos, VP Sales, North America, reports to Rafael Quintero",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "beatrix-lindholm",
+      "name": "Beatrix Lindholm",
+      "title": "VP Sales, Europe",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/beatrix-lindholm",
+          "title": "Sales | Harborline Freight",
+          "quote": "Beatrix Lindholm, VP Sales, Europe at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "jamal-whitaker",
+      "name": "Jamal Whitaker",
+      "title": "VP Revenue Operations",
+      "team": "Revenue Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/jamal-whitaker",
+          "title": "Revenue Operations | Harborline Freight",
+          "quote": "Jamal Whitaker, VP Revenue Operations, reports to Rafael Quintero",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "yuki-tanabe",
+      "name": "Yuki Tanabe",
+      "title": "Director of Sales Development",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "provider",
+          "provider": "Apollo",
+          "fetchedAt": "2026-12-21T09:00:00Z"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "carmen-villalobos",
+      "name": "Carmen Villalobos",
+      "title": "Regional Sales Director",
+      "team": "Sales",
+      "status": "left",
+      "statusReason": "a newer page names them as VP Sales at another company",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/carmen-villalobos",
+          "title": "Sales | Harborline Freight",
+          "quote": "Carmen Villalobos, Regional Sales Director at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "patrick-o-rourke",
+      "name": "Patrick O'Rourke",
+      "title": "Enterprise Sales Manager",
+      "team": "Sales",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/patrick-o-rourke",
+          "title": "Sales | Harborline Freight",
+          "quote": "Patrick O'Rourke, Enterprise Sales Manager at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "leila-farrokhzad",
+      "name": "Leila Farrokhzad",
+      "title": "Sales Systems Manager",
+      "team": "Revenue Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/leila-farrokhzad",
+          "title": "Revenue Operations | Harborline Freight",
+          "quote": "Leila Farrokhzad, Sales Systems Manager, reports to Jamal Whitaker",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "dominic-asante",
+      "name": "Dominic Asante",
+      "title": "Sales Enablement Lead",
+      "team": "Revenue Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/dominic-asante",
+          "title": "Revenue Operations | Harborline Freight",
+          "quote": "Dominic Asante, Sales Enablement Lead at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "hannah-bergstrom",
+      "name": "Hannah Bergstrom",
+      "title": "VP Finance",
+      "team": "Finance",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/hannah-bergstrom",
+          "title": "Finance | Harborline Freight",
+          "quote": "Hannah Bergstrom, VP Finance at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "victor-nakamura",
+      "name": "Victor Nakamura",
+      "title": "Director of Procurement",
+      "team": "Finance",
+      "status": "check",
+      "statusReason": "the newest source is over 12 months old",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/victor-nakamura",
+          "title": "Finance | Harborline Freight",
+          "quote": "Victor Nakamura, Director of Procurement, reports to Mei-Ling Zhou",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2025-08-04"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "adaeze-obi",
+      "name": "Adaeze Obi",
+      "title": "Financial Planning Manager",
+      "team": "Finance",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/adaeze-obi",
+          "title": "Finance | Harborline Freight",
+          "quote": "Adaeze Obi, Financial Planning Manager at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "stefan-kowalczyk",
+      "name": "Stefan Kowalczyk",
+      "title": "Chief Information Security Officer",
+      "team": "Security",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/stefan-kowalczyk",
+          "title": "Security | Harborline Freight",
+          "quote": "Stefan Kowalczyk, Chief Information Security Officer, reports to Tobias Adeyemi",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "rosalind-mbeki",
+      "name": "Rosalind Mbeki",
+      "title": "Director of Enterprise Applications and Business Systems",
+      "team": "IT",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/rosalind-mbeki",
+          "title": "IT | Harborline Freight",
+          "quote": "Rosalind Mbeki, Director of Enterprise Applications and Business Systems at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "gustavo-pereira",
+      "name": "Gustavo Pereira",
+      "title": "Data Platform Manager",
+      "team": "IT",
+      "status": "check",
+      "statusReason": "not found in the latest run",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/gustavo-pereira",
+          "title": "IT | Harborline Freight",
+          "quote": "Gustavo Pereira, Data Platform Manager at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2025-08-04"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "fiona-gallagher",
+      "name": "Fiona Gallagher",
+      "title": "Director of Demand Generation",
+      "team": "Marketing",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/fiona-gallagher",
+          "title": "Marketing | Harborline Freight",
+          "quote": "Fiona Gallagher, Director of Demand Generation at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "arjun-mehta",
+      "name": "Arjun Mehta",
+      "title": "Marketing Operations Manager",
+      "team": "Marketing",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/arjun-mehta",
+          "title": "Marketing | Harborline Freight",
+          "quote": "Arjun Mehta, Marketing Operations Manager at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "sofia-papadakis",
+      "name": "Sofia Papadakis",
+      "title": "VP Supply Chain",
+      "team": "Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/sofia-papadakis",
+          "title": "Operations | Harborline Freight",
+          "quote": "Sofia Papadakis, VP Supply Chain at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "elliot-marchetti",
+      "name": "Elliot Marchetti",
+      "title": "Director of Customer Support",
+      "team": "Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/elliot-marchetti",
+          "title": "Operations | Harborline Freight",
+          "quote": "Elliot Marchetti, Director of Customer Support at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "kwame-boateng",
+      "name": "Kwame Boateng",
+      "title": "Deputy General Counsel",
+      "team": "Legal",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/kwame-boateng",
+          "title": "Legal | Harborline Freight",
+          "quote": "Kwame Boateng, Deputy General Counsel at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "astrid-nygaard",
+      "name": "Astrid Nygaard",
+      "title": "Privacy Counsel",
+      "team": "Legal",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/astrid-nygaard",
+          "title": "Legal | Harborline Freight",
+          "quote": "Astrid Nygaard, Privacy Counsel at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "lucas-fontaine",
+      "name": "Lucas Fontaine",
+      "title": "Head of Partnerships",
+      "team": "Partnerships",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/lucas-fontaine",
+          "title": "Partnerships | Harborline Freight",
+          "quote": "Lucas Fontaine, Head of Partnerships at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "miriam-goldstein",
+      "name": "Miriam Goldstein",
+      "title": "Transformation Program Lead",
+      "team": "Strategy",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/miriam-goldstein",
+          "title": "Strategy | Harborline Freight",
+          "quote": "Miriam Goldstein, Transformation Program Lead at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    },
+    {
+      "id": "theo-vandenberg",
+      "name": "Theo Vandenberg",
+      "title": "Senior Sales Analyst",
+      "team": "Revenue Operations",
+      "status": "current",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "https://harborline.example/team/theo-vandenberg",
+          "title": "Revenue Operations | Harborline Freight",
+          "quote": "Theo Vandenberg, Senior Sales Analyst at Harborline Freight",
+          "fetchedAt": "2026-12-21T09:00:00Z",
+          "publishedAt": "2026-10-12"
+        }
+      ],
+      "links": {},
+      "email": null
+    }
+  ],
+  "roles": [
+    {
+      "personId": "jamal-whitaker",
+      "role": "runs",
+      "why": "runs revenue operations, the team that would own this"
+    },
+    {
+      "personId": "rafael-quintero",
+      "role": "decides",
+      "why": "leads sales, whose budget this comes from"
+    },
+    {
+      "personId": "yuki-tanabe",
+      "role": "uses",
+      "why": "manages the reps who would use it"
+    },
+    {
+      "personId": "owen-castellanos",
+      "role": "uses",
+      "why": "the sales team in this region would use it"
+    },
+    {
+      "personId": "leila-farrokhzad",
+      "role": "uses",
+      "why": "keeps the sales systems this would connect to"
+    },
+    {
+      "personId": "stefan-kowalczyk",
+      "role": "stops",
+      "why": "security reviews every new vendor"
+    },
+    {
+      "personId": "victor-nakamura",
+      "role": "stops",
+      "why": "procurement checks new contracts"
+    },
+    {
+      "personId": "naomi-fitzgerald",
+      "role": "stops",
+      "why": "legal reviews contract terms"
+    },
+    {
+      "personId": "mei-ling-zhou",
+      "role": "stops",
+      "why": "finance often reviews new spend"
+    }
+  ],
+  "reports": [
+    {
+      "personId": "rafael-quintero",
+      "managerId": "ingrid-halvorsen",
+      "basis": "source",
+      "quote": "Rafael Quintero, Chief Revenue Officer, reports to Ingrid Halvorsen",
+      "url": "https://harborline.example/team/rafael-quintero"
+    },
+    {
+      "personId": "mei-ling-zhou",
+      "managerId": "ingrid-halvorsen",
+      "basis": "source",
+      "quote": "Mei-Ling Zhou, Chief Financial Officer, reports to Ingrid Halvorsen",
+      "url": "https://harborline.example/team/mei-ling-zhou"
+    },
+    {
+      "personId": "tobias-adeyemi",
+      "managerId": "ingrid-halvorsen",
+      "basis": "source",
+      "quote": "Tobias Adeyemi, Chief Information Officer, reports to Ingrid Halvorsen",
+      "url": "https://harborline.example/team/tobias-adeyemi"
+    },
+    {
+      "personId": "charlotte-beaumont",
+      "managerId": "ingrid-halvorsen",
+      "basis": "guess"
+    },
+    {
+      "personId": "samir-haddad",
+      "managerId": "ingrid-halvorsen",
+      "basis": "guess"
+    },
+    {
+      "personId": "naomi-fitzgerald",
+      "managerId": "ingrid-halvorsen",
+      "basis": "guess"
+    },
+    {
+      "personId": "owen-castellanos",
+      "managerId": "rafael-quintero",
+      "basis": "source",
+      "quote": "Owen Castellanos, VP Sales, North America, reports to Rafael Quintero",
+      "url": "https://harborline.example/team/owen-castellanos"
+    },
+    {
+      "personId": "beatrix-lindholm",
+      "managerId": "rafael-quintero",
+      "basis": "guess"
+    },
+    {
+      "personId": "jamal-whitaker",
+      "managerId": "rafael-quintero",
+      "basis": "source",
+      "quote": "Jamal Whitaker, VP Revenue Operations, reports to Rafael Quintero",
+      "url": "https://harborline.example/team/jamal-whitaker"
+    },
+    {
+      "personId": "yuki-tanabe",
+      "managerId": "owen-castellanos",
+      "basis": "guess"
+    },
+    {
+      "personId": "carmen-villalobos",
+      "managerId": "owen-castellanos",
+      "basis": "guess"
+    },
+    {
+      "personId": "patrick-o-rourke",
+      "managerId": "beatrix-lindholm",
+      "basis": "guess"
+    },
+    {
+      "personId": "leila-farrokhzad",
+      "managerId": "jamal-whitaker",
+      "basis": "source",
+      "quote": "Leila Farrokhzad, Sales Systems Manager, reports to Jamal Whitaker",
+      "url": "https://harborline.example/team/leila-farrokhzad"
+    },
+    {
+      "personId": "dominic-asante",
+      "managerId": "jamal-whitaker",
+      "basis": "guess"
+    },
+    {
+      "personId": "hannah-bergstrom",
+      "managerId": "mei-ling-zhou",
+      "basis": "guess"
+    },
+    {
+      "personId": "victor-nakamura",
+      "managerId": "mei-ling-zhou",
+      "basis": "source",
+      "quote": "Victor Nakamura, Director of Procurement, reports to Mei-Ling Zhou",
+      "url": "https://harborline.example/team/victor-nakamura"
+    },
+    {
+      "personId": "adaeze-obi",
+      "managerId": "mei-ling-zhou",
+      "basis": "guess"
+    },
+    {
+      "personId": "stefan-kowalczyk",
+      "managerId": "tobias-adeyemi",
+      "basis": "source",
+      "quote": "Stefan Kowalczyk, Chief Information Security Officer, reports to Tobias Adeyemi",
+      "url": "https://harborline.example/team/stefan-kowalczyk"
+    },
+    {
+      "personId": "rosalind-mbeki",
+      "managerId": "tobias-adeyemi",
+      "basis": "guess"
+    },
+    {
+      "personId": "gustavo-pereira",
+      "managerId": "tobias-adeyemi",
+      "basis": "guess"
+    },
+    {
+      "personId": "fiona-gallagher",
+      "managerId": "charlotte-beaumont",
+      "basis": "guess"
+    },
+    {
+      "personId": "arjun-mehta",
+      "managerId": "charlotte-beaumont",
+      "basis": "guess"
+    },
+    {
+      "personId": "sofia-papadakis",
+      "managerId": "samir-haddad",
+      "basis": "guess"
+    },
+    {
+      "personId": "elliot-marchetti",
+      "managerId": "samir-haddad",
+      "basis": "guess"
+    },
+    {
+      "personId": "kwame-boateng",
+      "managerId": "naomi-fitzgerald",
+      "basis": "guess"
+    },
+    {
+      "personId": "astrid-nygaard",
+      "managerId": "naomi-fitzgerald",
+      "basis": "guess"
+    }
+  ],
+  "gaps": [
+    {
+      "role": "signs",
+      "ask": "Who signs the contract, and what do they need first?"
+    }
+  ],
+  "changes": [
+    {
+      "at": "2026-12-21T09:00:00Z",
+      "kind": "new",
+      "personId": "miriam-goldstein",
+      "to": "Transformation Program Lead"
+    },
+    {
+      "at": "2026-12-21T09:00:00Z",
+      "kind": "left",
+      "personId": "carmen-villalobos",
+      "from": "Regional Sales Director"
+    },
+    {
+      "at": "2026-12-21T09:00:00Z",
+      "kind": "title",
+      "personId": "jamal-whitaker",
+      "from": "Director of Revenue Operations",
+      "to": "VP Revenue Operations"
+    },
+    {
+      "at": "2026-12-21T09:00:00Z",
+      "kind": "missing",
+      "personId": "gustavo-pereira",
+      "from": "Data Platform Manager"
+    },
+    {
+      "at": "2026-09-14T09:00:00Z",
+      "kind": "new",
+      "personId": "lucas-fontaine",
+      "to": "Head of Partnerships"
+    }
+  ],
+  "refusals": [
+    {
+      "text": "Joanna Price, VP Sales",
+      "reason": "the page is about a different company named Harborline"
+    },
+    {
+      "text": "Derek Stone, Head of IT",
+      "reason": "the quote was not on the page it named"
+    }
+  ],
+  "edits": {
+    "people": {},
+    "added": [],
+    "removed": [],
+    "roles": {},
+    "reports": {}
+  }
+}
