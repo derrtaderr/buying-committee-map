@@ -1,30 +1,764 @@
 {
   "about": "25 made-up offers, to grade the one model call that picks departments. expect.decides and expect.runs list the departments that would be right as the FIRST one in the answer. expect.not_stops lists departments that buy it, so they must not be in stops. answer is what a model said, or null until someone who saw only the request has answered.",
   "offers": [
-    { "id": "01", "selling": "accounts payable automation for mid-sized companies", "expect": { "decides": ["finance"], "runs": ["finance"], "not_stops": ["finance"] }, "answer": null },
-    { "id": "02", "selling": "endpoint detection and response with a 24/7 monitoring team", "expect": { "decides": ["security"], "runs": ["security"], "not_stops": ["security"] }, "answer": null },
-    { "id": "03", "selling": "applicant tracking system", "expect": { "decides": ["people"], "runs": ["people"], "not_stops": ["people"] }, "answer": null },
-    { "id": "04", "selling": "a tool that records sales calls and coaches reps", "expect": { "decides": ["sales"], "runs": ["revops", "sales"], "not_stops": ["sales"] }, "answer": null },
-    { "id": "05", "selling": "email marketing platform for online stores", "expect": { "decides": ["marketing"], "runs": ["marketing"], "not_stops": ["marketing"] }, "answer": null },
-    { "id": "06", "selling": "contract lifecycle management", "expect": { "decides": ["legal"], "runs": ["legal"], "not_stops": ["legal"] }, "answer": null },
-    { "id": "07", "selling": "calibration tracking for lab and shop floor instruments", "expect": { "decides": ["quality"], "runs": ["quality"], "not_stops": ["quality"] }, "answer": null },
-    { "id": "08", "selling": "route planning for delivery vans", "expect": { "decides": ["logistics", "operations"], "runs": ["logistics"], "not_stops": ["logistics"] }, "answer": null },
-    { "id": "09", "selling": "mobile app for HVAC technicians to close jobs and take payment", "expect": { "decides": ["field service", "operations"], "runs": ["field service"], "not_stops": ["field service"] }, "answer": null },
-    { "id": "10", "selling": "online giving pages and recurring gift tools for charities", "expect": { "decides": ["fundraising"], "runs": ["fundraising"], "not_stops": ["fundraising"] }, "answer": null },
-    { "id": "11", "selling": "help desk software with an AI agent that answers tickets from customers", "expect": { "decides": ["success"], "runs": ["success"], "not_stops": ["success"] }, "answer": null },
-    { "id": "12", "selling": "laptop leasing and device management", "expect": { "decides": ["it"], "runs": ["it"], "not_stops": ["it"] }, "answer": null },
-    { "id": "13", "selling": "feature flags and staged rollouts", "expect": { "decides": ["engineering", "product"], "runs": ["engineering", "product"], "not_stops": ["engineering"] }, "answer": null },
-    { "id": "14", "selling": "user research panel and interview scheduling", "expect": { "decides": ["product"], "runs": ["product"], "not_stops": ["product"] }, "answer": null },
-    { "id": "15", "selling": "data catalog and lineage", "expect": { "decides": ["data"], "runs": ["data"], "not_stops": ["data"] }, "answer": null },
-    { "id": "16", "selling": "supplier onboarding and risk scoring", "expect": { "decides": ["procurement"], "runs": ["procurement"], "not_stops": ["procurement"] }, "answer": null },
-    { "id": "17", "selling": "predictive maintenance sensors for packaging lines", "expect": { "decides": ["operations"], "runs": ["operations"], "not_stops": ["operations"] }, "answer": null },
-    { "id": "18", "selling": "CRM data cleanup and lead routing", "expect": { "decides": ["revops", "sales"], "runs": ["revops"], "not_stops": ["revops", "sales"] }, "answer": null },
-    { "id": "19", "selling": "SOC 2 and ISO 27001 readiness", "expect": { "decides": ["security"], "runs": ["security"], "not_stops": ["security"] }, "answer": null },
-    { "id": "20", "selling": "leadership coaching for new managers", "expect": { "decides": ["people"], "runs": ["people"], "not_stops": ["people"] }, "answer": null },
-    { "id": "21", "selling": "warehouse picking robots", "expect": { "decides": ["logistics", "operations"], "runs": ["logistics", "operations"], "not_stops": ["logistics"] }, "answer": null },
-    { "id": "22", "selling": "sales tax filing in every state", "expect": { "decides": ["finance"], "runs": ["finance"], "not_stops": ["finance"] }, "answer": null },
-    { "id": "23", "selling": "podcast production for B2B brands", "expect": { "decides": ["marketing"], "runs": ["marketing"], "not_stops": ["marketing"] }, "answer": null },
-    { "id": "24", "selling": "single sign-on and password manager", "expect": { "decides": ["it", "security"], "runs": ["it", "security"], "not_stops": [] }, "answer": null },
-    { "id": "25", "selling": "private flying lessons for hobby pilots", "expect": { "decides": [], "runs": [], "not_stops": [] }, "answer": null }
+    {
+      "id": "01",
+      "selling": "accounts payable automation for mid-sized companies",
+      "expect": {
+        "decides": [
+          "finance"
+        ],
+        "runs": [
+          "finance"
+        ],
+        "not_stops": [
+          "finance"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "finance"
+        ],
+        "runs": [
+          "finance"
+        ],
+        "uses": [
+          "finance"
+        ],
+        "stops": [
+          "security",
+          "it"
+        ],
+        "why": "Finance owns accounts payable and its budget, so the finance lead signs off on this purchase."
+      }
+    },
+    {
+      "id": "02",
+      "selling": "endpoint detection and response with a 24/7 monitoring team",
+      "expect": {
+        "decides": [
+          "security"
+        ],
+        "runs": [
+          "security"
+        ],
+        "not_stops": [
+          "security"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "security"
+        ],
+        "runs": [
+          "security"
+        ],
+        "uses": [
+          "security",
+          "it"
+        ],
+        "stops": [
+          "it"
+        ],
+        "why": "Security owns the threat budget and the SOC, so the CISO or security lead is the buyer."
+      }
+    },
+    {
+      "id": "03",
+      "selling": "applicant tracking system",
+      "expect": {
+        "decides": [
+          "people"
+        ],
+        "runs": [
+          "people"
+        ],
+        "not_stops": [
+          "people"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "people"
+        ],
+        "runs": [
+          "people"
+        ],
+        "uses": [
+          "people"
+        ],
+        "stops": [
+          "security",
+          "legal"
+        ],
+        "why": "People owns recruiting and the hiring budget, so the head of talent acquisition or HR is the buyer."
+      }
+    },
+    {
+      "id": "04",
+      "selling": "a tool that records sales calls and coaches reps",
+      "expect": {
+        "decides": [
+          "sales"
+        ],
+        "runs": [
+          "revops",
+          "sales"
+        ],
+        "not_stops": [
+          "sales"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "sales",
+          "revops"
+        ],
+        "runs": [
+          "revops"
+        ],
+        "uses": [
+          "sales"
+        ],
+        "stops": [
+          "legal",
+          "security"
+        ],
+        "why": "Sales leadership owns the coaching budget and the rep outcomes it promises, so the CRO is the buyer."
+      }
+    },
+    {
+      "id": "05",
+      "selling": "email marketing platform for online stores",
+      "expect": {
+        "decides": [
+          "marketing"
+        ],
+        "runs": [
+          "marketing"
+        ],
+        "not_stops": [
+          "marketing"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "marketing"
+        ],
+        "runs": [
+          "marketing"
+        ],
+        "uses": [
+          "marketing"
+        ],
+        "stops": [
+          "legal"
+        ],
+        "why": "Marketing owns the email budget and the revenue it drives, so the head of marketing or growth is the buyer."
+      }
+    },
+    {
+      "id": "06",
+      "selling": "contract lifecycle management",
+      "expect": {
+        "decides": [
+          "legal"
+        ],
+        "runs": [
+          "legal"
+        ],
+        "not_stops": [
+          "legal"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "legal",
+          "procurement"
+        ],
+        "runs": [
+          "legal"
+        ],
+        "uses": [
+          "legal",
+          "procurement"
+        ],
+        "stops": [
+          "security",
+          "it"
+        ],
+        "why": "Legal owns contract work and the risk in it, so the general counsel is the buyer."
+      }
+    },
+    {
+      "id": "07",
+      "selling": "calibration tracking for lab and shop floor instruments",
+      "expect": {
+        "decides": [
+          "quality"
+        ],
+        "runs": [
+          "quality"
+        ],
+        "not_stops": [
+          "quality"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "quality"
+        ],
+        "runs": [
+          "quality"
+        ],
+        "uses": [
+          "operations",
+          "quality"
+        ],
+        "stops": [],
+        "why": "Quality owns calibration compliance and the audit risk it carries, so the quality manager is the buyer."
+      }
+    },
+    {
+      "id": "08",
+      "selling": "route planning for delivery vans",
+      "expect": {
+        "decides": [
+          "logistics",
+          "operations"
+        ],
+        "runs": [
+          "logistics"
+        ],
+        "not_stops": [
+          "logistics"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "logistics"
+        ],
+        "runs": [
+          "logistics"
+        ],
+        "uses": [
+          "logistics"
+        ],
+        "stops": [
+          "it"
+        ],
+        "why": "Logistics owns the fleet and delivery budget, so the transport or fleet manager is the buyer."
+      }
+    },
+    {
+      "id": "09",
+      "selling": "mobile app for HVAC technicians to close jobs and take payment",
+      "expect": {
+        "decides": [
+          "field service",
+          "operations"
+        ],
+        "runs": [
+          "field service"
+        ],
+        "not_stops": [
+          "field service"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "field service"
+        ],
+        "runs": [
+          "field service"
+        ],
+        "uses": [
+          "field service"
+        ],
+        "stops": [
+          "finance",
+          "security"
+        ],
+        "why": "Field service owns the technicians and the job close process, so the field service manager is the buyer."
+      }
+    },
+    {
+      "id": "10",
+      "selling": "online giving pages and recurring gift tools for charities",
+      "expect": {
+        "decides": [
+          "fundraising"
+        ],
+        "runs": [
+          "fundraising"
+        ],
+        "not_stops": [
+          "fundraising"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "fundraising"
+        ],
+        "runs": [
+          "fundraising"
+        ],
+        "uses": [
+          "fundraising"
+        ],
+        "stops": [
+          "finance",
+          "security"
+        ],
+        "why": "Fundraising owns the donor budget and the giving targets, so the director of development is the buyer."
+      }
+    },
+    {
+      "id": "11",
+      "selling": "help desk software with an AI agent that answers tickets from customers",
+      "expect": {
+        "decides": [
+          "success"
+        ],
+        "runs": [
+          "success"
+        ],
+        "not_stops": [
+          "success"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "success"
+        ],
+        "runs": [
+          "success"
+        ],
+        "uses": [
+          "success"
+        ],
+        "stops": [
+          "security",
+          "legal"
+        ],
+        "why": "Customer support owns the ticket queue and its cost, so the head of support or success is the buyer."
+      }
+    },
+    {
+      "id": "12",
+      "selling": "laptop leasing and device management",
+      "expect": {
+        "decides": [
+          "it"
+        ],
+        "runs": [
+          "it"
+        ],
+        "not_stops": [
+          "it"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "it",
+          "finance"
+        ],
+        "runs": [
+          "it"
+        ],
+        "uses": [
+          "it"
+        ],
+        "stops": [
+          "security",
+          "procurement"
+        ],
+        "why": "IT owns the device fleet and its support load, so the IT lead or CIO is the buyer."
+      }
+    },
+    {
+      "id": "13",
+      "selling": "feature flags and staged rollouts",
+      "expect": {
+        "decides": [
+          "engineering",
+          "product"
+        ],
+        "runs": [
+          "engineering",
+          "product"
+        ],
+        "not_stops": [
+          "engineering"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "engineering",
+          "product"
+        ],
+        "runs": [
+          "engineering"
+        ],
+        "uses": [
+          "engineering",
+          "product"
+        ],
+        "stops": [],
+        "why": "Engineering owns the release pipeline and its tooling, so the engineering lead or CTO is the buyer."
+      }
+    },
+    {
+      "id": "14",
+      "selling": "user research panel and interview scheduling",
+      "expect": {
+        "decides": [
+          "product"
+        ],
+        "runs": [
+          "product"
+        ],
+        "not_stops": [
+          "product"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "product",
+          "marketing"
+        ],
+        "runs": [
+          "product"
+        ],
+        "uses": [
+          "product"
+        ],
+        "stops": [
+          "legal"
+        ],
+        "why": "Product owns discovery research and the questions it answers, so the head of product is the buyer."
+      }
+    },
+    {
+      "id": "15",
+      "selling": "data catalog and lineage",
+      "expect": {
+        "decides": [
+          "data"
+        ],
+        "runs": [
+          "data"
+        ],
+        "not_stops": [
+          "data"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "data"
+        ],
+        "runs": [
+          "data"
+        ],
+        "uses": [
+          "data",
+          "engineering"
+        ],
+        "stops": [
+          "security"
+        ],
+        "why": "Data owns the warehouse and the trust in it, so the head of data or CDO is the buyer."
+      }
+    },
+    {
+      "id": "16",
+      "selling": "supplier onboarding and risk scoring",
+      "expect": {
+        "decides": [
+          "procurement"
+        ],
+        "runs": [
+          "procurement"
+        ],
+        "not_stops": [
+          "procurement"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "procurement"
+        ],
+        "runs": [
+          "procurement"
+        ],
+        "uses": [
+          "procurement",
+          "quality"
+        ],
+        "stops": [
+          "legal",
+          "security"
+        ],
+        "why": "Procurement owns the supplier base and the vendor risk checks, so the procurement lead is the buyer."
+      }
+    },
+    {
+      "id": "17",
+      "selling": "predictive maintenance sensors for packaging lines",
+      "expect": {
+        "decides": [
+          "operations"
+        ],
+        "runs": [
+          "operations"
+        ],
+        "not_stops": [
+          "operations"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "operations"
+        ],
+        "runs": [
+          "operations"
+        ],
+        "uses": [
+          "operations",
+          "engineering"
+        ],
+        "stops": [
+          "security",
+          "it"
+        ],
+        "why": "Operations owns the packaging lines and their downtime, so the plant or operations lead is the buyer."
+      }
+    },
+    {
+      "id": "18",
+      "selling": "CRM data cleanup and lead routing",
+      "expect": {
+        "decides": [
+          "revops",
+          "sales"
+        ],
+        "runs": [
+          "revops"
+        ],
+        "not_stops": [
+          "revops",
+          "sales"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "revops"
+        ],
+        "runs": [
+          "revops"
+        ],
+        "uses": [
+          "sales",
+          "revops"
+        ],
+        "stops": [],
+        "why": "RevOps owns CRM data and lead routing rules, so the revenue operations lead is the buyer."
+      }
+    },
+    {
+      "id": "19",
+      "selling": "SOC 2 and ISO 27001 readiness",
+      "expect": {
+        "decides": [
+          "security"
+        ],
+        "runs": [
+          "security"
+        ],
+        "not_stops": [
+          "security"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "security"
+        ],
+        "runs": [
+          "security"
+        ],
+        "uses": [
+          "security",
+          "it"
+        ],
+        "stops": [
+          "legal"
+        ],
+        "why": "Security owns the compliance program and audit risk, so the CISO or GRC lead is the buyer."
+      }
+    },
+    {
+      "id": "20",
+      "selling": "leadership coaching for new managers",
+      "expect": {
+        "decides": [
+          "people"
+        ],
+        "runs": [
+          "people"
+        ],
+        "not_stops": [
+          "people"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "people"
+        ],
+        "runs": [
+          "people"
+        ],
+        "uses": [
+          "people"
+        ],
+        "stops": [],
+        "why": "People owns manager development and its budget, so the HR or people lead is the buyer."
+      }
+    },
+    {
+      "id": "21",
+      "selling": "warehouse picking robots",
+      "expect": {
+        "decides": [
+          "logistics",
+          "operations"
+        ],
+        "runs": [
+          "logistics",
+          "operations"
+        ],
+        "not_stops": [
+          "logistics"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "logistics"
+        ],
+        "runs": [
+          "logistics"
+        ],
+        "uses": [
+          "logistics"
+        ],
+        "stops": [
+          "finance",
+          "it"
+        ],
+        "why": "Logistics runs the warehouse and its throughput targets, so the warehouse or supply chain lead is the buyer."
+      }
+    },
+    {
+      "id": "22",
+      "selling": "sales tax filing in every state",
+      "expect": {
+        "decides": [
+          "finance"
+        ],
+        "runs": [
+          "finance"
+        ],
+        "not_stops": [
+          "finance"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "finance"
+        ],
+        "runs": [
+          "finance"
+        ],
+        "uses": [
+          "finance"
+        ],
+        "stops": [
+          "legal"
+        ],
+        "why": "Finance owns tax compliance and its filing budget, so the controller or tax lead is the buyer."
+      }
+    },
+    {
+      "id": "23",
+      "selling": "podcast production for B2B brands",
+      "expect": {
+        "decides": [
+          "marketing"
+        ],
+        "runs": [
+          "marketing"
+        ],
+        "not_stops": [
+          "marketing"
+        ]
+      },
+      "answer": {
+        "decides": [
+          "marketing"
+        ],
+        "runs": [
+          "marketing"
+        ],
+        "uses": [
+          "marketing"
+        ],
+        "stops": [],
+        "why": "Marketing owns brand and demand programs and their budget, so the head of marketing is the buyer."
+      }
+    },
+    {
+      "id": "24",
+      "selling": "single sign-on and password manager",
+      "expect": {
+        "decides": [
+          "it",
+          "security"
+        ],
+        "runs": [
+          "it",
+          "security"
+        ],
+        "not_stops": []
+      },
+      "answer": {
+        "decides": [
+          "it",
+          "security"
+        ],
+        "runs": [
+          "it"
+        ],
+        "uses": [
+          "it"
+        ],
+        "stops": [],
+        "why": "IT runs employee access and its support load, so the IT lead or CIO is the buyer."
+      }
+    },
+    {
+      "id": "25",
+      "selling": "private flying lessons for hobby pilots",
+      "expect": {
+        "decides": [],
+        "runs": [],
+        "not_stops": []
+      },
+      "answer": {
+        "decides": [],
+        "runs": [],
+        "uses": [],
+        "stops": [],
+        "why": "No department at a typical buyer buys this; it is a personal purchase."
+      }
+    }
   ]
 }
