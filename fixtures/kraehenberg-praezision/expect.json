@@ -43,19 +43,19 @@
   },
   "refused": [],
   "roles": {
-    "runs": [
-      "zaneta-konigsberger"
-    ],
     "stops": [
       "francoise-grunwald-petit",
       "anouk-desiree-fassler"
     ],
     "signs": [
       "jordis-krahenbuhl"
+    ],
+    "decides": [
+      "zaneta-konigsberger"
     ]
   },
   "gaps": [
-    "decides",
+    "runs",
     "uses"
   ],
   "lines": {}

@@ -37,8 +37,10 @@ test('the call holds the offer and the departments, and nothing about the compan
   const poor = makeClaude({ key: 'k', budget: makeBudget(0.001), fetchImpl: async (u) => { assert.ok(u.endsWith('count_tokens')); return new Response('{"input_tokens":900}'); } }); await assert.rejects(poor.teams({ selling: 'x', departments: rules.departments }), LimitReached);
 });
 
-test('a deciding department without a VP: its most senior person runs it, and "decides" stays empty', () => {
-  for (const t of ['Director of Operations', 'Operations Manager', 'Head of Operations']) { const r = parts([P('a', t), P('c', 'CFO')], checkTeams(said({ stops: [] }), rules)); assert.deepEqual(r.got, ['a:runs', 'c:signs'], t); assert.ok(r.gaps.includes('decides')); }
+test('a deciding department led by a director or manager: they run it, and "decides" stays empty; a "Head of" with nobody above decides', () => {
+  assert.deepEqual(parts([P('h', 'Head of Operations'), P('c', 'CFO')], checkTeams(said({ stops: [] }), rules)).got, ['c:signs', 'h:decides']);
+  assert.deepEqual(parts([P('h', 'Head of Operations'), P('v', 'VP Operations')], checkTeams(said({ stops: [] }), rules)).got.filter((x) => x.endsWith('decides')), ['v:decides']);
+  for (const t of ['Director of Operations', 'Operations Manager']) { const r = parts([P('a', t), P('c', 'CFO')], checkTeams(said({ stops: [] }), rules)); assert.deepEqual(r.got, ['a:runs', 'c:signs'], t); assert.ok(r.gaps.includes('decides')); }
   assert.deepEqual(parts([P('v', 'VP Operations'), P('a', 'Fleet Manager')], checkTeams(said(), rules)).got, ['a:runs', 'v:decides']);
   assert.deepEqual(parts([P('a', 'Director of Procurement'), P('c', 'CFO')], checkTeams(said({ decides: ['procurement', 'finance'], runs: ['procurement'], uses: [] }), rules)).got, ['a:runs', 'c:signs']); // the next department is not pulled in
   assert.deepEqual(parts([P('x', 'Operations Analyst')], checkTeams(said({ uses: [] }), rules)).got, []);

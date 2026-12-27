@@ -13,10 +13,10 @@ export function assignRoles(people, offer, rules) {
   const top = (list) => { const m = Math.max(...list.map((x) => x.rank)); return list.filter((x) => x.rank === m); };
   const inside = (depts, min, max = 9) => here.filter((x) => depts.includes(x.dept) && x.rank >= min && x.rank <= max);
   const oneRegion = (x) => x.rank === 2 && isRegional(x.p.title, rules); // a manager for one region uses it, and does not run it for everyone
-  // The first department in the list that has a lead decides. With nobody at VP or above there, its most senior person runs
+  // The first department in the list that has a lead decides. With nobody at "Head of" or above there, its most senior person runs
   // it and nobody is put down as the one who decides: a later department is not pulled in to fill the seat.
   let deciders = []; let runner = [];
-  for (const d of plan.decides) { const l = inside([d], 2).filter((x) => !oneRegion(x)); if (!l.length) continue; const t = top(l); if (t[0].rank >= 5) deciders = t; else runner = t; break; }
+  for (const d of plan.decides) { const l = inside([d], 2).filter((x) => !oneRegion(x)); if (!l.length) continue; const t = top(l); if (t[0].rank >= 4) deciders = t; else runner = t; break; }
   for (const x of deciders) add(x, 'decides', `leads ${team(x.dept)}, whose budget this would likely come from${because}`);
   if (!runner.length) for (const d of plan.runs) { const l = inside([d], 2, 5).filter((x) => !deciders.includes(x) && !oneRegion(x)); if (l.length) { runner = top(l); break; } }
   for (const x of runner) add(x, 'runs', `${x.rank >= 4 ? 'leads' : 'works as a lead in'} ${team(x.dept)}, the team that would likely own this${because}`);
