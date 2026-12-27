@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { view, problems } from '../src/account-file.mjs';
-import { layout, CARD_W } from '../src/chart/layout.mjs';
+import { layout, topPeople, CARD_W } from '../src/chart/layout.mjs';
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../fixtures/${f}.account.json`, import.meta.url)));
 const place = (v, h = () => 90) => layout({
@@ -76,3 +76,25 @@ test('a deep chain and a manager with 14 reports still place cleanly', () => {
   noOverlap(l); inside(l); assert.equal(l.nodes.p0.w, CARD_W);
 });
 test('an empty chart does not break', () => assert.ok(layout({ ids: [], managers: {}, lines: {}, heights: {} }).width >= 0));
+
+const who = (...titles) => titles.map((t, i) => ({ id: `p${i}`, title: t, status: 'current' }));
+const tops = (people, managers = {}) => topPeople({ people, managers, company: { name: 'Northwind Robotics' } });
+test('the top job is known by its title', () => {
+  for (const t of ['CEO', 'C.E.O.', 'Chief Executive Officer', 'chief executive', 'President', 'Managing Director', 'Owner', 'Founder and CEO', 'Co-Founder & CEO', 'President and Chief Executive Officer', 'Chairman, CEO', 'Interim CEO', 'CEO of Northwind Robotics', 'President and COO']) assert.deepEqual(tops(who('Buyer', t)), ['p1'], t);
+  for (const t of ['Vice President', 'Senior Vice President, Sales', 'Office of the CEO', 'Chief of Staff, Office of the CEO', 'Executive Assistant to the CEO', 'Chief of Staff, CEO', 'Product Owner', 'President, Europe', 'Managing Director, EMEA', 'Founder', 'Chief Financial Officer']) assert.deepEqual(tops(who(t)), [], t);
+});
+test('a president is the top job only when there is no CEO, and someone who left only when nobody current is', () => {
+  assert.deepEqual(tops(who('President', 'CEO')), ['p1']); assert.deepEqual(tops(who('Co-CEO', 'CEO')), ['p0', 'p1']);
+  const p = who('CEO', 'CEO'); p[0].status = 'left'; assert.deepEqual(tops(p), ['p1']); assert.deepEqual(tops([p[0]]), ['p0']);
+});
+test('a CEO the chart says reports to someone stays under them', () => assert.deepEqual(tops(who('CEO', 'Chair'), { p0: 'p1' }), ['p1']));
+test('a CEO with no known reports is at the top, with no line drawn, and never under "No known manager"', () => {
+  const a = load('northwind'); a.reports = a.reports.filter((r) => r.managerId !== 'dana-whitfield'); const v = view(a);
+  const l = layout({ ids: v.people.map((p) => p.id), managers: v.managers, lines: v.lines, heights: Object.fromEntries(v.people.map((p) => [p.id, 90])), top: topPeople(v) });
+  const label = l.labels.find((x) => x.text === 'No known manager'); assert.equal(l.nodes['dana-whitfield'].y, 0); assert.ok(l.nodes['marcus-oyelaran'].y > label.y && l.nodes['elena-voss'].y > label.y);
+  assert.deepEqual(l.edges.filter((e) => e.to).map((e) => e.to).sort(), Object.keys(v.managers).sort()); noOverlap(l); inside(l);
+});
+test('two people in the top job are side by side at the top', () => {
+  const l = layout({ ids: ['a', 'b', 'c'], managers: { c: 'a' }, lines: { c: 'guess' }, heights: { a: 90, b: 90, c: 90 }, top: ['a', 'b'] });
+  assert.equal(l.nodes.a.y, 0); assert.equal(l.nodes.b.y, 0); assert.deepEqual(l.labels, []); noOverlap(l); inside(l);
+});

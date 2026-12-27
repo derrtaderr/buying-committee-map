@@ -106,3 +106,7 @@ test('find email: missing program is said plainly, and an edit made meanwhile is
   const p = await open(t, 'northwind', { emailCommand: [process.execPath, cmd] }); await p.click(card('priya-raman')); await p.click('#find'); assert.match(await p.text('#find'), /Searching/); await p.click('#champion');
   await until(() => p.js("document.getElementById('email').value === 'priya@northwind.example'"), 'the email'); await p.ready(); const e = p.read().edits; assert.equal(e.people['priya-raman'].email, 'priya@northwind.example'); assert.ok(e.roles['priya-raman'].champion);
 });
+test('a CEO with no known reports is drawn at the top', { skip }, async (t) => {
+  const p = await open(t, 'northwind', { change: (a) => { a.reports = a.reports.filter((r) => r.managerId !== 'dana-whitfield'); } }); await p.shot('ceo-no-reports');
+  const [, ceo] = await p.at(card('dana-whitfield')); const label = await p.js("[...document.querySelectorAll('#chart text')].find((x) => x.textContent === 'No known manager').getBoundingClientRect().y"); assert.ok(ceo < label); assert.ok((await p.at(card('marcus-oyelaran')))[1] > label); assert.deepEqual(p.errors, []);
+});

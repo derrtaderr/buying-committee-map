@@ -1,6 +1,6 @@
 // Draws the chart as one SVG. The screen and the saved image use the same drawing, so they always match.
 import { ROLES } from '/account-file.mjs';
-import { layout, CARD_W } from '/chart/layout.mjs';
+import { layout, topPeople, CARD_W } from '/chart/layout.mjs';
 import { s, day } from './dom.mjs';
 
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
@@ -76,7 +76,7 @@ const HINTS = { 'No known manager': 'We don\'t know who these people report to.'
 /** The whole chart as one <g>, with its size. */
 export function drawChart(v, selected) {
   const cards = Object.fromEntries(v.people.map((p) => [p.id, card(p, v)]));
-  const l = layout({ ids: v.people.map((p) => p.id), managers: v.managers, lines: v.lines, heights: Object.fromEntries(Object.entries(cards).map(([id, c]) => [id, c.h])),
+  const l = layout({ ids: v.people.map((p) => p.id), managers: v.managers, lines: v.lines, top: topPeople(v), heights: Object.fromEntries(Object.entries(cards).map(([id, c]) => [id, c.h])),
     seats: v.gaps.map((g) => ({ role: g.role, h: 44 + seatText(g).length * 16 })) });
   const person = new Map(v.people.map((p) => [p.id, p]));
   const g = s('g', { 'font-family': FONT },

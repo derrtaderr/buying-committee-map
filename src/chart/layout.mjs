@@ -62,19 +62,45 @@ function tree(root, kids, heights, lines, stack) {
   return { nodes, edges, w: top.w, h: height };
 }
 
-export function layout({ ids, managers, lines, heights, seats = [] }) {
+const TOP = /^(co-?)?(ceo|chief executive( officer)?|managing director|owner)$/;
+const PRESIDENT = /^(co-?)?president$/;
+const BESIDE = /^((co-?)?founder|(co-?|executive )?chair(man|woman|person)?( of the board)?|chief [a-z ]+ officer|c[a-z]o)$/;
+
+/** Which top job a title names: 'ceo', 'president' or null. Every part must be a company-wide job, so "President, Europe" is not one. */
+function topJob(title, company) {
+  let t = title.toLowerCase().replace(/\./g, '').trim();
+  for (const w of [' of ', ' at ', ', ']) { const end = w + company.toLowerCase().replace(/\./g, '').trim(); if (t.endsWith(end)) t = t.slice(0, -end.length); }
+  const parts = t.split(/\s*(?:,|&|\/|\||\band\b)\s*/).filter(Boolean).map((p) => p.replace(/^(interim|acting|group|global) /, ''));
+  if (!parts.every((p) => TOP.test(p) || PRESIDENT.test(p) || BESIDE.test(p))) return null;
+  return parts.some((p) => TOP.test(p)) ? 'ceo' : parts.some((p) => PRESIDENT.test(p)) ? 'president' : null;
+}
+
+/** Who belongs at the top of the chart by title. When the chart says one of them has a manager, it is whoever they report up to. */
+export function topPeople({ people, managers, company }) {
+  const pick = (job, left) => people.filter((p) => (p.status === 'left') === left && topJob(p.title, company.name) === job);
+  const found = [['ceo', false], ['president', false], ['ceo', true], ['president', true]].map(([j, l]) => pick(j, l)).find((x) => x.length) ?? [];
+  const root = (id) => { while (managers[id]) id = managers[id]; return id; };
+  return [...new Set(found.map((p) => root(p.id)))];
+}
+
+export function layout({ ids, managers, lines, heights, seats = [], top = [] }) {
   const kids = {}; for (const id of ids) if (managers[id]) (kids[managers[id]] ??= []).push(id);
   const size = (id) => 1 + sum((kids[id] ?? []).map(size));
   const tops = ids.filter((id) => !managers[id]);
-  // The largest team is the chart. Nobody else is hung under it without a line that says so.
-  const main = tops.filter((id) => kids[id]?.length).reduce((best, id) => (best === null || size(id) > size(best) ? id : best), null);
-  const out = { nodes: {}, edges: [], seats: [], labels: [], main, width: 0, height: 0 };
+  // The top job leads the chart. With no such title, the largest team does. Nobody is hung under them without a line that says so.
+  const largest = tops.filter((id) => kids[id]?.length).reduce((best, id) => (best === null || size(id) > size(best) ? id : best), null);
+  const lead = top.length ? top : largest ? [largest] : [];
+  const out = { nodes: {}, edges: [], seats: [], labels: [], main: lead[0] ?? null, width: 0, height: 0 };
   const add = (t, x, y) => {
     for (const [id, n] of Object.entries(t.nodes)) out.nodes[id] = { ...n, x: n.x + x, y: n.y + y };
     for (const e of t.edges) out.edges.push({ ...e, points: e.points.map(([a, b]) => [a + x, b + y]) });
     out.width = Math.max(out.width, x + t.w); out.height = Math.max(out.height, y + t.h);
   };
-  if (main) { let t = tree(main, kids, heights, lines, false); if (t.w > WIDE) t = tree(main, kids, heights, lines, true); add(t, 0, 0); }
+  if (lead.length) {
+    const draw = (stack) => lead.map((id) => tree(id, kids, heights, lines, stack)); let trees = draw(false);
+    if (sum(trees.map((t) => t.w + GAP)) - GAP > WIDE) trees = draw(true);
+    let x = 0; for (const t of trees) { add(t, x, 0); x += t.w + GAP; }
+  }
 
   const rowW = Math.max(out.width, 4 * CARD_W + 3 * GAP);
   const row = (text, items, place) => {
@@ -83,7 +109,7 @@ export function layout({ ids, managers, lines, heights, seats = [] }) {
     for (const i of items) { if (x && x + i.w > rowW) { x = 0; y += h + GAP; h = 0; } place(i, x, y); x += i.w + GAP; h = Math.max(h, i.h); }
     out.width = Math.max(out.width, CARD_W);
   };
-  row('No known manager', tops.filter((id) => id !== main).map((id) => tree(id, kids, heights, lines, true)), add);
+  row('No known manager', tops.filter((id) => !lead.includes(id)).map((id) => tree(id, kids, heights, lines, true)), add);
   row('Open seats', seats.map((s) => ({ ...s, w: CARD_W })), (s, x, y) => { out.seats.push({ ...s, x, y }); out.width = Math.max(out.width, x + s.w); out.height = Math.max(out.height, y + s.h); });
   return out;
 }
