@@ -1,6 +1,6 @@
 // Where every card and line goes. No page here: ids and heights in, boxes and line pieces out.
-export const CARD_W = 216;
-const GAP = 20, LAYER = 48, INDENT = 28, RAIL = 12, STACK_GAP = 12, COLUMN = 6, LABEL = 44, SECTION = 40;
+export const CARD_W = 204;
+const GAP = 16, LAYER = 48, INDENT = 28, RAIL = 12, STACK_GAP = 12, COLUMN = 6, LABEL = 34, SECTION = 40;
 const WIDE = 1300;
 
 const sum = (xs) => xs.reduce((a, b) => a + b, 0);
