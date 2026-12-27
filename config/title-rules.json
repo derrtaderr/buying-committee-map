@@ -1,0 +1,50 @@
+{
+  "about": "Edit this file to change how titles are read. Words match whole words, in any case. Within a part of a title, the first level that matches wins, so order matters. Read by src/roles/titles.mjs and src/roles/roles.mjs.",
+  "levels": [
+    { "id": "outside", "rank": 0, "words": ["board member", "board observer", "board of directors", "member of the board", "non-executive director", "non executive director", "independent director", "board director", "trustee", "chair", "chairman", "chairwoman", "chairperson", "advisor", "adviser", "investor", "limited partner"] },
+    { "id": "staff", "rank": 1, "words": ["assistant to", "executive assistant", "personal assistant", "administrative assistant", "office of the", "coordinator", "intern"] },
+    { "id": "director", "rank": 3, "words": ["chief of staff"] },
+    { "id": "top", "rank": 9, "words": ["chief executive officer", "chief executive", "ceo"] },
+    { "id": "senior vp", "rank": 6, "words": ["executive vice president", "senior vice president", "evp", "svp"] },
+    { "id": "vp", "rank": 5, "words": ["vice president", "vp", "avp", "rvp", "general manager"] },
+    { "id": "president", "rank": 8, "words": ["president", "managing director"] },
+    { "id": "chief", "rank": 7, "words": ["chief", "cfo", "cto", "cio", "ciso", "cmo", "cro", "coo", "chro", "clo", "cso", "cpo", "cdo", "founder", "co-founder", "cofounder", "owner", "general counsel"] },
+    { "id": "head", "rank": 4, "words": ["head", "controller", "treasurer"] },
+    { "id": "manager", "rank": 2, "words": ["associate director", "assistant director", "product manager", "account manager", "project manager"] },
+    { "id": "director", "rank": 3, "words": ["director"] },
+    { "id": "manager", "rank": 2, "words": ["manager", "lead", "leader", "supervisor", "principal"] }
+  ],
+  "departments": [
+    { "id": "executive", "name": "Executive", "words": ["chief executive officer", "chief executive", "ceo", "managing director", "founder", "co-founder", "cofounder", "owner", "president"] },
+    { "id": "security", "name": "Security", "words": ["information security", "chief information security officer", "cyber security", "cybersecurity", "security", "ciso"] },
+    { "id": "it", "name": "IT", "words": ["information technology", "chief information officer", "it", "cio", "information systems", "business systems", "enterprise applications", "infrastructure"] },
+    { "id": "legal", "name": "Legal", "words": ["legal", "general counsel", "counsel", "clo", "compliance", "privacy", "contracts"] },
+    { "id": "procurement", "name": "Procurement", "words": ["procurement", "purchasing", "sourcing", "vendor management", "supplier management"] },
+    { "id": "finance", "name": "Finance", "words": ["finance", "financial", "cfo", "accounting", "controller", "treasurer", "treasury", "accounts payable", "tax", "fp&a"] },
+    { "id": "people", "name": "People", "words": ["people", "people operations", "human resources", "hr", "chro", "talent", "talent acquisition", "recruiting", "payroll", "benefits"] },
+    { "id": "revops", "name": "Revenue Operations", "words": ["revenue operations", "sales operations", "revops", "gtm operations", "sales enablement", "gtm systems"] },
+    { "id": "sales", "name": "Sales", "words": ["sales", "revenue", "cro", "commercial", "business development", "sales development", "account executive", "partnerships"] },
+    { "id": "marketing", "name": "Marketing", "words": ["marketing", "marketing operations", "cmo", "brand", "demand generation", "growth", "communications", "content"] },
+    { "id": "success", "name": "Customer Success", "words": ["customer success", "customer experience", "customer support", "customer service", "support", "client services", "patient services"] },
+    { "id": "product", "name": "Product", "words": ["product", "product management", "design", "user experience"] },
+    { "id": "data", "name": "Data", "words": ["data", "analytics", "business intelligence", "data science", "cdo"] },
+    { "id": "engineering", "name": "Engineering", "words": ["engineering", "engineer", "software", "technology", "cto", "platform", "developer", "devops"] },
+    { "id": "logistics", "name": "Supply Chain", "words": ["supply chain", "logistics", "fulfillment", "distribution", "transportation", "fleet", "warehouse", "freight"] },
+    { "id": "operations", "name": "Operations", "words": ["operations", "operating", "coo", "plant", "manufacturing", "production", "facilities", "maintenance"] }
+  ],
+  "offers": [
+    { "id": "sales tools", "words": ["sales", "reps", "pipeline", "crm", "prospecting", "outbound", "forecasting", "quota", "revenue"], "runs": ["revops", "sales"], "decides": ["sales"], "uses": ["sales"], "stops": [] },
+    { "id": "marketing tools", "words": ["marketing", "ads", "advertising", "campaign", "campaigns", "content", "seo", "brand"], "runs": ["marketing"], "decides": ["marketing"], "uses": ["marketing"], "stops": [] },
+    { "id": "finance tools", "words": ["finance", "accounting", "invoice", "invoices", "expense", "expenses", "billing", "payables", "audit", "close", "budgeting", "spend"], "runs": ["finance"], "decides": ["finance"], "uses": ["finance"], "stops": [] },
+    { "id": "people tools", "words": ["hr", "payroll", "recruiting", "hiring", "benefits", "onboarding", "learning", "employee", "employees"], "runs": ["people"], "decides": ["people"], "uses": ["people"], "stops": ["finance"] },
+    { "id": "security tools", "words": ["security", "cybersecurity", "identity", "phishing", "vulnerability", "threat", "endpoint", "access"], "runs": ["security", "it"], "decides": ["security"], "uses": ["security", "it"], "stops": [] },
+    { "id": "it tools", "words": ["it", "helpdesk", "laptops", "devices", "networking", "integration", "saas"], "runs": ["it"], "decides": ["it"], "uses": ["it"], "stops": [] },
+    { "id": "engineering tools", "words": ["engineering", "developer", "developers", "code", "testing", "deployment", "observability", "api"], "runs": ["engineering"], "decides": ["engineering"], "uses": ["engineering"], "stops": [] },
+    { "id": "data tools", "words": ["data", "analytics", "warehouse", "dashboards", "reporting"], "runs": ["data"], "decides": ["data", "engineering"], "uses": ["data"], "stops": [] },
+    { "id": "support tools", "words": ["support", "tickets", "chatbot", "customer", "customers", "helpline"], "runs": ["success"], "decides": ["success"], "uses": ["success"], "stops": [] },
+    { "id": "supply chain tools", "words": ["freight", "shipping", "logistics", "fleet", "inventory", "routing", "warehousing", "supply"], "runs": ["logistics"], "decides": ["logistics", "operations"], "uses": ["logistics"], "stops": [] },
+    { "id": "plant tools", "words": ["maintenance", "manufacturing", "plant", "factory", "machines", "production", "safety"], "runs": ["operations"], "decides": ["operations"], "uses": ["operations"], "stops": [] }
+  ],
+  "alwaysStops": ["security", "legal", "procurement", "it"],
+  "signs": { "department": "finance", "minRank": 7 }
+}
