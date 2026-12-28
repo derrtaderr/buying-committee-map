@@ -12,7 +12,7 @@
     { "id": "senior vp", "rank": 6, "words": ["executive vice president", "senior vice president", "evp", "svp"] },
     { "id": "vp", "rank": 5, "words": ["vice president", "vp", "avp", "rvp", "general manager", "chief accounting officer"] },
     { "id": "president", "rank": 8, "words": ["president", "managing director"] },
-    { "id": "chief", "rank": 7, "words": ["chief", "cfo", "cto", "cio", "ciso", "cmo", "cro", "coo", "chro", "clo", "cso", "cpo", "cdo", "founder", "co-founder", "cofounder", "owner", "general counsel", "finance director"] },
+    { "id": "chief", "rank": 7, "words": ["chief", "cfo", "cto", "cio", "ciso", "cmo", "cro", "coo", "chro", "clo", "cso", "cpo", "cdo", "founder", "co-founder", "cofounder", "owner", "general counsel", "finance director", "revenue officer", "global commercial officer", "global marketing officer", "global sales officer", "global financial officer", "global operating officer"] },
     { "id": "head", "rank": 4, "words": ["head", "leiter", "leiterin"] },
     { "id": "manager", "rank": 2, "words": ["associate director", "assistant director", "product manager", "account manager", "project manager"] },
     { "id": "director", "rank": 3, "words": ["director", "controller", "treasurer"] },

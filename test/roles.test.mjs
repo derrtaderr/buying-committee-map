@@ -62,3 +62,10 @@ test('someone a recent page says is going gives way to the current person as sen
   const plan = { decides: ['sales'], runs: ['sales'], uses: ['sales'], stops: [] }; const who = (l) => assign(l, plan, rules).roles.filter((r) => r.role === 'decides').map((r) => r.personId);
   assert.deepEqual(who([going, now]), ['ray']); assert.deepEqual(who([going]), ['ann']);
 });
+// 2026-12-27, a real company: its head of revenue was read as sales staff, so nobody was put down as the one who decides.
+test('a revenue officer leads sales with or without the word chief; a compliance or security officer is still staff', () => {
+  for (const t of ['Interim Global Revenue Officer', 'Global Revenue Officer', 'Chief Revenue Officer']) { const r = readTitle(t, rules); assert.deepEqual([r.rank, r.dept], [7, 'sales'], t); }
+  assert.equal(readTitle('Deputy Chief Revenue Officer', rules).rank, 5); assert.equal(readTitle('Global Revenue Officer, EMEA', rules).rank, 5);
+  for (const t of ['Compliance Officer', 'Security Officer', 'Marketing Officer']) assert.equal(readTitle(t, rules).rank, 1, t);
+  assert.deepEqual(assignRoles([P('ann', 'Interim Global Revenue Officer')], { decides: ['sales'], runs: ['revops', 'sales'], uses: ['sales'], stops: [] }, rules).roles.map((r) => r.role), ['decides']);
+});
