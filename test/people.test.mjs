@@ -85,3 +85,13 @@ test('on a speakers page, the next card\'s name does not run into our company na
     [['Ann Lee', 'Head of Procurement', S, 'Ann Lee Head of Procurement Acorn Mills'], ['Dario Penn', 'CTO', S, 'Dario Penn CTO Acorn Mills']]);
   assert.deepEqual(r.people.map((p) => p.name).sort(), ['Ann Lee', 'Dario Penn'], JSON.stringify(r.refusals));
 });
+// 2026-12-27, real companies: two current executives read as gone, and a chief executive dropped.
+test('joining as the head of a team is not leaving for a company with the team\'s name', () => {
+  const P = 'https://acorn.example/newsroom/x';
+  for (const s of ['Acorn Mills today announced Ann Lee has joined as EVP, GM of Software Solutions.', 'Ann Lee joins as Global Head of Services and Support and a member of the Executive Team at Acorn Mills.'])
+    assert.notEqual(run([[T, '<p>Ann Lee, CPO</p>'], [P, `<p>November 5, 2026</p><p>${s}</p>`]], [['Ann Lee', 'CPO', T, 'Ann Lee, CPO']]).people[0].status, 'left', s);
+});
+test('leaving to run a team somewhere else is still leaving', () => {
+  for (const s of ['Ann Lee of Acorn Mills has joined as Head of Growth Markets at Birch Foods.', 'Ann Lee of Acorn Mills was named CEO of Birch Foods.', 'Ann Lee of Acorn Mills has joined Birch Foods as VP of Sales.', 'Ann Lee, formerly CFO of Acorn Mills, is now Director of Growth Markets.'])
+    assert.equal(run([[T, '<p>Ann Lee, CFO</p>'], [N, `<p>November 5, 2026</p><p>${s}</p>`]], [['Ann Lee', 'CFO', T, 'Ann Lee, CFO']]).people[0].status, 'left', s);
+});

@@ -27,7 +27,12 @@ function judge(raw, others, ctx) {
   const left = (why) => ({ kind: 'left', why }); const unsure = (why) => ({ kind: 'unsure', why });
 
   // "§ joined Other as ..."
-  const move = after.match(new RegExp(`^(.{0,110}?)\\b(joined|joins|joining|moved to|moves to|moving to|hired by|headed to|now (?:at|with)|new role at|starts at|started at|left for|(?:is|as|now|named|appointed|becomes|became|hired)\\b[^.]{0,70}? (?:at|of|with|by)) (?:the )?(${CAP}|¤)`, 'u'));
+  let move = after.match(new RegExp(`^(.{0,110}?)\\b(joined|joins|joining|moved to|moves to|moving to|hired by|headed to|now (?:at|with)|new role at|starts at|started at|left for|(?:is|as|now|named|appointed|becomes|became|hired)\\b[^.]{0,70}? (?:at|of|with|by)) (?:the )?(${CAP}|¤)`, 'u'));
+  // "§ has joined as GM of Software Solutions": that is a team, not a new employer. A company named after it still counts.
+  if (move && !move[3].startsWith('¤') && /\b(?:head|gm|general manager|vp|vice president|director|manager|lead|leader) of$/i.test(`${move[1]}${move[2]}`)) {
+    const next = after.slice(move[0].length).match(new RegExp(`^([^.;]{0,60}?) (?:at|with) (?:the )?(${CAP}|¤)`, 'u'));
+    if (next && !has(next[1])) move = [move[0] + next[0], move[1], `${move[2]} ${move[3]}${next[1]}`, next[2]]; else if (usNear && !/\bformer(?:ly)?\b[^,]*¤/i.test(move[1])) move = null;
+  }
   if (move && !has(move[1])) {
     const target = move[3]; const lead = move[1] + move[2];
     if (target.startsWith('¤')) { // an arrival, unless the words before it are about going
