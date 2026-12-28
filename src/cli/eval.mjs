@@ -35,15 +35,20 @@ export const RULES = [
 /** `live` holds the real models: they read the made-up pages, and the search results stay the saved ones. */
 export async function evalOne(slug, rules = loadRules(), root = FIXTURES, live = null) {
   const dir = join(root, slug); const r = openRecording(dir); const want = JSON.parse(readFileSync(join(dir, 'expect.json'), 'utf8')); const rec = r.recording;
-  // A live model is right not to propose the wrong people at all, so it owes no reason for refusing them.
-  const asked = live ? { ...want, refused: [] } : want; const provider = live ? { ...r.provider, teams: live.models.teams, propose: live.models.propose, verify: live.models.verify } : r.provider;
+  // A live model is right not to propose the wrong people at all, so it owes no reason for refusing them. Where a saved answer
+  // has a title wrong on purpose, a live one reads it right, and "live" in expect.json holds the right answer for that.
+  // The live department call is made and any other pick is reported, but the saved departments are used: the key was written for them.
+  const asked = live ? { ...want, ...want.live, refused: [] } : want; let picked = null;
+  const teams = async (x) => { picked = await live.models.teams(x); return r.provider.teams(x); };
+  const provider = live ? { ...r.provider, teams, propose: live.models.propose, verify: live.models.verify } : r.provider;
   const a = await research({ name: rec.company, domain: rec.domain, selling: rec.selling, provider, apollo: r.apollo, rules, today: r.today, now: () => `${r.today}T09:00:00Z`, mode: live ? 'live' : 'recorded', budget: live?.budget ?? null });
-  return { account: a, results: RULES.map(([rule, test]) => ({ rule, wrong: test({ a, want: asked, dir, rec }) })) };
+  const other = picked && rec.teams && picked.decides?.[0] !== rec.teams.decides[0] ? `the live model put ${picked.decides?.[0] ?? 'no department'} first, and the answer key has ${rec.teams.decides[0] ?? 'none'}` : '';
+  return { account: a, other, results: RULES.map(([rule, test]) => ({ rule, wrong: test({ a, want: asked, dir, rec }) })) };
 }
 export async function runEval({ say, live = null }) {
   const list = companies(); const rules = loadRules(); const wrong = new Map(RULES.map(([r]) => [r, []])); let ran = 0; let stopped = '';
   for (const slug of list) {
-    const { account, results } = await evalOne(slug, rules, FIXTURES, live); if (account.run.stopped) { stopped = account.run.stopped; break; }
+    const { account, results, other } = await evalOne(slug, rules, FIXTURES, live); if (other) say(`note  ${slug}: ${other}`); if (account.run.stopped) { stopped = account.run.stopped; break; }
     ran++; for (const { rule, wrong: w } of results) if (w.length) wrong.get(rule).push(`${slug}: ${w.join('; ')}`);
     if (account.run.offer.failed) say(`note  ${slug}: the departments came from the config, because ${account.run.offer.failed}`);
     if (!account.run.complete) say(`note  ${slug}: ${account.refusals.filter((x) => x.text === 'This run').map((x) => x.reason).join('; ') || 'did not finish'}`);

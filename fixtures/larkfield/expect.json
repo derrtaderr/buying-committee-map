@@ -25,5 +25,60 @@
     "uses",
     "stops"
   ],
-  "lines": {}
+  "lines": {},
+  "live": {
+    "people": {
+      "colm-dacey": [
+        "Chief Executive Officer",
+        "current"
+      ],
+      "thandeka-nkosi": [
+        "Deputy Chief Information Security Officer",
+        "current"
+      ],
+      "bertil-hagen": [
+        "Vice President, Human Resources",
+        "current"
+      ],
+      "yolanda-prewitt": [
+        "Executive Assistant, Office of the Chief Financial Officer",
+        "current"
+      ],
+      "lena-sorby": [
+        "Chief Technology Officer",
+        "current"
+      ],
+      "ivo-castell": [
+        "Chief Risk Officer",
+        "current"
+      ]
+    },
+    "roles": {
+      "signs": [
+        "colm-dacey"
+      ],
+      "decides": [
+        "thandeka-nkosi"
+      ]
+    },
+    "gaps": [
+      "runs",
+      "uses",
+      "stops"
+    ],
+    "lines": {
+      "thandeka-nkosi": [
+        "colm-dacey",
+        "guess"
+      ],
+      "bertil-hagen": [
+        "colm-dacey",
+        "guess"
+      ],
+      "lena-sorby": [
+        "colm-dacey",
+        "guess"
+      ]
+    }
+  }
 }
