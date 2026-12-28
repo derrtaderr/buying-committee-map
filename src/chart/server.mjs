@@ -14,7 +14,7 @@ const at = (p) => new URL(p, import.meta.url);
 // The only files that can be served. Paths mirror src/ so the page's imports work in tests too.
 const FILES = {
   '/account-file.mjs': [at('../account-file.mjs'), JS],
-  ...Object.fromEntries(['layout', 'edits', 'csv', 'safe'].map((n) => [`/chart/${n}.mjs`, [at(`./${n}.mjs`), JS]])),
+  ...Object.fromEntries(['layout', 'edits', 'csv', 'safe', 'old'].map((n) => [`/chart/${n}.mjs`, [at(`./${n}.mjs`), JS]])),
   ...Object.fromEntries(['app', 'draw', 'panel', 'dom'].map((n) => [`/chart/page/${n}.mjs`, [at(`./page/${n}.mjs`), JS]])),
   '/chart/page/style.css': [at('./page/style.css'), 'text/css; charset=utf-8'],
 };

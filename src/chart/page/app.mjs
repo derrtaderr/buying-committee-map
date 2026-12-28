@@ -1,6 +1,7 @@
 import { view } from '/account-file.mjs';
 import * as ed from '/chart/edits.mjs';
 import { toCsv } from '/chart/csv.mjs';
+import { oldNames, withoutOld } from '/chart/old.mjs';
 import { drawChart, legend, toPng } from './draw.mjs';
 import { panelFor } from './panel.mjs';
 import { h, s, day } from './dom.mjs';
@@ -11,7 +12,8 @@ const svg = $('chart'), stage = $('stage'), panel = $('panel');
 
 // What is on disk, the changes still on their way there, and what Undo goes back to.
 let saved; let waiting = []; const undo = []; let stuck = null; let running = null;
-let v, drawn, open = null; const cam = { x: 0, y: 0, k: 1 }; let root;
+let v, drawn, open = null, showOld = false; const shown = () => (showOld ? v : withoutOld(v)); // the panel knows everyone; the chart and what is saved from it follow the button
+const cam = { x: 0, y: 0, k: 1 }; let root;
 
 async function call(method, path, body) {
   let r; try { r = await fetch(path, { method, headers: { 'x-token': token, ...(body && { 'content-type': 'application/json' }) }, body: body && JSON.stringify(body) }); } catch { throw Object.assign(new Error("Not saved. The program behind this page isn't running."), { offline: true }); }
@@ -75,7 +77,8 @@ function render({ panel: withPanel = true } = {}) {
   const fresh = v.changes.filter((c) => c.at === v.generatedAt).length;
   $('changes').textContent = fresh ? `What changed (${fresh})` : 'What changed'; $('refused').textContent = v.refusals.length ? `Left out (${v.refusals.length})` : 'Left out';
   const on = document.activeElement?.closest?.('.card, .seat'); const key = on?.dataset.id ?? on?.dataset.role;
-  drawn = drawChart(v, open?.kind === 'person' ? open.id : null); root = drawn.g; svg.replaceChildren(root); move();
+  const old = oldNames(v).size; $('old').hidden = !old; $('old').textContent = `${showOld ? 'Hide' : 'Show'} old names (${old})`; $('old').setAttribute('aria-pressed', String(showOld));
+  drawn = drawChart(shown(), open?.kind === 'person' ? open.id : null); root = drawn.g; svg.replaceChildren(root); move();
   if (key) [...svg.querySelectorAll('.card, .seat')].find((c) => (c.dataset.id ?? c.dataset.role) === key)?.focus({ preventScroll: true });
   if (withPanel) showPanel(); buttons();
 }
@@ -142,10 +145,10 @@ function goBack() { if (!undo.length || stuck) return; const to = undo.pop(); co
 function download(blob, end) { const url = URL.createObjectURL(blob); const a = h('a', { href: url, download: `${v.company.name.normalize('NFKD').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase() || 'company'}-buying-committee.${end}` }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 30000); }
 
 const app = { commit, edits, account, onDisk: () => saved.account, openPerson, closePanel, showPanel, findEmail, remove, confirming: null, lookingFor: null, emailSays: null };
-$('undo').onclick = goBack; $('add').onclick = () => openPanel({ kind: 'add' });
+$('undo').onclick = goBack; $('old').onclick = () => { showOld = !showOld; render(); fit(); }; $('add').onclick = () => openPanel({ kind: 'add' });
 for (const k of ['changes', 'refused']) $(k).onclick = () => (open?.kind === k ? closePanel() : openPanel({ kind: k }));
-$('csv').onclick = () => download(new Blob([toCsv(v)], { type: 'text/csv;charset=utf-8' }), 'csv');
-$('png').onclick = async () => { try { download(await toPng(v), 'png'); } catch { toast('The image could not be made in this browser.', true); } };
+$('csv').onclick = () => download(new Blob([toCsv(shown())], { type: 'text/csv;charset=utf-8' }), 'csv');
+$('png').onclick = async () => { try { download(await toPng(shown()), 'png'); } catch { toast('The image could not be made in this browser.', true); } };
 $('in').onclick = () => zoom(1.2); $('out').onclick = () => zoom(1 / 1.2); $('fit').onclick = fit;
 { const k = legend(); $('legend').append(s('svg', { width: k.w, height: k.h, role: 'img', 'aria-label': 'A solid line comes from a source or was set by you. A dotted line is a guess. A tick means someone confirmed it.' }, k.g)); }
 window.addEventListener('beforeunload', (e) => { if (waiting.length) e.preventDefault(); });

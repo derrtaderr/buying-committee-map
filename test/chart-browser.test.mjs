@@ -77,13 +77,13 @@ test('parts, confirm, champion, note, add, remove, put back', { skip }, async (t
   await p.click('#add'); await p.type('Sam Ortiz'); await p.click('#new-title'); await p.type('Buyer'); await p.click('#panel .main'); await p.ready(); assert.equal(p.read().edits.added[0].id, 'sam-ortiz'); assert.equal(await p.text('#panel h2'), 'Sam Ortiz'); assert.deepEqual(p.errors, []);
 });
 test('30 people, what changed, zoom and pan', { skip }, async (t) => {
-  const p = await open(t, 'harborline'); await p.shot('chart-30-people'); assert.equal(await p.js("document.querySelectorAll('.card').length"), 30); assert.match(await p.text('#changes'), /\(4\)/);
+  const p = await open(t, 'harborline'); await p.click('#old'); await p.shot('chart-30-people'); assert.equal(await p.js("document.querySelectorAll('.card').length"), 30); assert.match(await p.text('#changes'), /\(4\)/);
   await p.click('#changes'); await p.shot('what-changed'); assert.match(await p.text('#panel'), /Director of Revenue Operations is now VP Revenue Operations/); await p.click('#changes');
   await p.click('#fit'); await p.shot('chart-30-fit'); const before = await p.at(card('ingrid-halvorsen')); await p.click('#in'); assert.notEqual(await p.text('#level'), '100%'); const mid = await p.at(card('ingrid-halvorsen'));
   await p.send('Input.dispatchMouseEvent', { type: 'mouseWheel', x: 600, y: 400, deltaX: 0, deltaY: 100 }); await wait(60); assert.notDeepEqual(await p.at(card('ingrid-halvorsen')), mid); assert.notDeepEqual(before, mid); assert.deepEqual(p.read().edits.reports, {}); assert.deepEqual(p.errors, []);
 });
 test('CSV and image come out as files, and the image is the whole chart', { skip }, async (t) => {
-  const p = await open(t, 'harborline'); await p.click('#csv'); assert.equal(readFileSync(await p.download('.csv'), 'utf8').trim().split('\r\n').length, 31);
+  const p = await open(t, 'harborline'); await p.click('#old'); await p.click('#csv'); assert.equal(readFileSync(await p.download('.csv'), 'utf8').trim().split('\r\n').length, 31);
   await p.click('#png'); const png = readFileSync(await p.download('.png')); assert.equal(png.subarray(1, 4).toString(), 'PNG'); assert.ok(png.readUInt32BE(16) > 3000, `width ${png.readUInt32BE(16)}`); if (SHOTS) writeFileSync(join(SHOTS, 'export-30.png'), png); assert.deepEqual(p.errors, []);
 });
 test('hostile text is only text, and a bad link is not a link', { skip }, async (t) => {
@@ -109,4 +109,10 @@ test('find email: missing program is said plainly, and an edit made meanwhile is
 test('a CEO with no known reports is drawn at the top', { skip }, async (t) => {
   const p = await open(t, 'northwind', { change: (a) => { a.reports = a.reports.filter((r) => r.managerId !== 'dana-whitfield'); } }); await p.shot('ceo-no-reports');
   const [, ceo] = await p.at(card('dana-whitfield')); const label = await p.js("[...document.querySelectorAll('#chart text')].find((x) => x.textContent === 'No known manager').getBoundingClientRect().y"); assert.ok(ceo < label); assert.ok((await p.at(card('marcus-oyelaran')))[1] > label); assert.deepEqual(p.errors, []);
+});
+test('old names stay hidden until asked for, and the saved list follows', { skip }, async (t) => {
+  const p = await open(t, 'northwind', { change: (a) => { a.people.push({ ...a.people[0], id: 'old-name', name: 'Old Name', title: 'VP of Sales', status: 'check', statusReason: 'the newest source is over 12 months old (2020-01-31)' }); } });
+  const there = () => p.js(`Boolean(document.querySelector('${card('old-name')}'))`); assert.equal(await there(), false); const n = Number((await p.text('#old')).match(/^Show old names \((\d+)\)$/)[1]); assert.ok(n >= 1); await p.shot('old-hidden');
+  await p.click('#csv'); assert.doesNotMatch(readFileSync(await p.download('.csv'), 'utf8'), /Old Name/);
+  await p.click('#old'); assert.equal(await there(), true); assert.equal(await p.text('#old'), `Hide old names (${n})`); await p.shot('old-shown'); await p.click('#old'); assert.equal(await there(), false); assert.deepEqual(p.errors, []);
 });
