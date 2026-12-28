@@ -4,9 +4,11 @@ import { APOLLO_USD } from './budget.mjs';
 import { PlainError, scrubber } from './secrets.mjs';
 import { cleanDomain } from '../checks/company.mjs';
 import { cleanName, looksLikeName } from '../checks/names.mjs';
+import { isRegional, readTitle } from '../roles/titles.mjs';
 import { tidy } from './text.mjs';
 
 const API = 'https://api.apollo.io/api/v1/';
+const LEADS = 8; const USERS = 3; // records paid for in one company: the team that would run it, and managers of the team that would use it
 const SENIOR = ['owner', 'founder', 'c_suite', 'partner', 'vp', 'head', 'director', 'manager'];
 export function makeApollo({ key, budget, fetchImpl = fetch, timeoutMs = 20_000 }) {
   if (!key?.trim()) throw new PlainError('--apollo needs APOLLO_API_KEY in your environment');
@@ -18,13 +20,29 @@ export function makeApollo({ key, budget, fetchImpl = fetch, timeoutMs = 20_000 
     try { return await res.json(); } catch { throw new PlainError('Apollo sent an answer that is not JSON'); }
   }
   return {
-    async list(domain, max) {
-      const b = await post('mixed_people/api_search', { q_organization_domains_list: [domain], person_seniorities: SENIOR, page: 1, per_page: Math.min(max, 100) });
-      if (!Array.isArray(b.people)) throw new PlainError('Apollo sent an answer this tool does not know; its API may have changed');
-      return b.people.filter((p) => p.id && p.title).map((p) => ({ id: p.id, refreshed: p.last_refreshed_at ?? null }));
+    /**
+     * Whose records are worth paying for. The search is free and shows titles, so it is asked for the jobs a company's own
+     * site rarely lists: whoever leads the team that would run this, and a few managers where it would be used.
+     */
+    async list(domain, max, { plan = null, rules = null } = {}) {
+      const search = async (more) => {
+        const b = await post('mixed_people/api_search', { q_organization_domains_list: [domain], person_seniorities: SENIOR, page: 1, per_page: 100, ...more });
+        if (!Array.isArray(b.people)) throw new PlainError('Apollo sent an answer this tool does not know; its API may have changed');
+        return b.people.filter((p) => p.id && p.title).map((p) => ({ id: p.id, refreshed: p.last_refreshed_at ?? null, title: p.title }));
+      };
+      const out = (l) => l.map(({ id, refreshed }) => ({ id, refreshed })); const runs = plan?.runs[0]; const uses = plan?.uses.find((d) => d !== runs);
+      if (!runs && !uses) return out(await search({ per_page: Math.min(max, 100) }));
+      const words = (d) => rules.departments.find((x) => x.id === d).words; const picked = new Map();
+      const take = (found, dept, fits, n) => {
+        const l = found.map((p) => ({ ...p, ...readTitle(p.title, rules), region: isRegional(p.title, rules) })).filter((p) => p.dept === dept && fits(p.rank) && !picked.has(p.id));
+        for (const p of l.sort((a, b) => b.rank - a.rank || Number(a.region) - Number(b.region)).slice(0, n)) picked.set(p.id, p);
+      };
+      if (runs) take(await search({ person_titles: words(runs) }), runs, (r) => r >= 2, LEADS);
+      if (uses) take(await search({ person_titles: words(uses).map((w) => `${w} manager`), person_seniorities: ['manager'] }), uses, (r) => r === 2, USERS);
+      return out([...picked.values()].slice(0, max));
     },
     async record({ id, refreshed }) {
-      const b = await budget.pay(APOLLO_USD, 'the next Apollo record', () => post('people/match', { id }), () => APOLLO_USD);
+      const b = await budget.pay(APOLLO_USD, 'the next Apollo record', () => post('people/match', { id, reveal_personal_emails: false, reveal_phone_number: false }), () => APOLLO_USD);
       return b.person ? { ...b.person, last_refreshed_at: refreshed } : null;
     },
   };

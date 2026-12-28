@@ -69,7 +69,7 @@ export async function research({ name, domain, selling, provider, apollo = null,
   // 5. Apollo, when asked for.
   const records = []; let apolloFailed = false; let stopped2 = false;
   if (apollo) await guard(async () => {
-    try { for (const p of await apollo.list(company.domain, maxPeople)) { const r = await apollo.record(p); if (r) records.push(readRecord(r, { company, today, fetchedAt: now() })); } } catch (e) { if (e instanceof LimitReached) throw e; apolloFailed = true; note(`Apollo stopped: ${e.message}`); }
+    try { for (const p of await apollo.list(company.domain, maxPeople, { plan, rules })) { const r = await apollo.record(p); if (r) records.push(readRecord(r, { company, today, fetchedAt: now() })); } } catch (e) { if (e instanceof LimitReached) throw e; apolloFailed = true; note(`Apollo stopped: ${e.message}`); }
   });
 
   const checked = checkPeople({ proposals: said.people, pages, records, company, rules, today, previous: previous?.people ?? [] });
