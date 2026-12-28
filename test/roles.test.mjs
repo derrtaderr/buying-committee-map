@@ -54,3 +54,11 @@ test('an old name whose exact job has a current holder comes off the list, with 
   assert.match(r.refusals[0].reason, /2019-05-29/); assert.match(r.refusals[0].reason, /new-cfo/);
   assert.equal(replaced(people, loadRules(), new Set(['old-cfo'])).people.length, 5, 'someone the rep already has on the map stays');
 });
+// 2026-12-27, a real company: the outgoing chief revenue officer was put beside the new chief sales officer as the one who decides.
+test('someone a recent page says is going gives way to the current person as senior, and holds the part when nobody else does', async () => {
+  const { readFileSync } = await import('node:fs'); const { assignRoles: assign } = await import('../src/roles/roles.mjs');
+  const rules = JSON.parse(readFileSync(new URL('../config/title-rules.json', import.meta.url), 'utf8')); const src = [{ kind: 'page', url: 'https://acorn.example/n', fetchedAt: '2026-12-27T09:00:00Z', publishedAt: '2026-06-29' }];
+  const going = { id: 'ann', name: 'Ann Lee', title: 'Chief Revenue Officer', status: 'check', statusReason: 'the reader thought a page might say they left', sources: src }; const now = { id: 'ray', name: 'Ray Poe', title: 'Chief Sales Officer', status: 'current', sources: src };
+  const plan = { decides: ['sales'], runs: ['sales'], uses: ['sales'], stops: [] }; const who = (l) => assign(l, plan, rules).roles.filter((r) => r.role === 'decides').map((r) => r.personId);
+  assert.deepEqual(who([going, now]), ['ray']); assert.deepEqual(who([going]), ['ann']);
+});

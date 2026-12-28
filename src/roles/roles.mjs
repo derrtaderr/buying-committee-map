@@ -29,8 +29,9 @@ export function assignRoles(people, offer, rules) {
   const plan = typeof offer === 'string' ? fromWords(offer, rules) : offer; const roles = [];
   const team = (id) => rules.departments.find((d) => d.id === id).name.replace(/^(?!IT)./, (c) => c.toLowerCase());
   const here = people.filter((p) => p.status !== 'left').map((p) => ({ p, ...readTitle(p.title, rules) })).filter((x) => x.rank > 0);
-  // Someone known only from an old page gives way to someone current, as senior or more, in the same department.
-  const old = oldOnly(people); for (let i = here.length - 1; i >= 0; i--) { const x = here[i]; if (x.dept && old(x.p) && here.some((y) => y.p.status === 'current' && y.dept === x.dept && y.rank >= x.rank)) here.splice(i, 1); }
+  // Someone marked check because of an old page, or because a page says they are going, gives way to someone current, as senior or more, in the same department.
+  const old = oldOnly(people); const going = (p) => p.status === 'check' && /might say they left|says they are leaving/.test(p.statusReason ?? '');
+  for (let i = here.length - 1; i >= 0; i--) { const x = here[i]; if (x.dept && (old(x.p) || going(x.p)) && here.some((y) => y.p.status === 'current' && y.dept === x.dept && y.rank >= x.rank)) here.splice(i, 1); }
   const because = plan.why ? `. Why that team: ${plan.why}` : '';
   const add = (x, role, why) => { if (!roles.some((r) => r.personId === x.p.id && r.role === role)) roles.push({ personId: x.p.id, role, why }); };
   const top = (list) => { const m = Math.max(...list.map((x) => x.rank)); return list.filter((x) => x.rank === m); };
