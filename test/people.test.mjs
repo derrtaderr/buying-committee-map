@@ -80,3 +80,8 @@ test('ordinary headings and sentences do not make somebody else\'s employee', ()
   ]) assert.equal(one(html, q, t).people.length, 1, `${html} ${JSON.stringify(one(html, q, t).refusals)}`);
   for (const [html, q] of [['<p>Ann Lee, CFO of Birch Foods, likes us.</p>', 'Ann Lee, CFO'], ['<p>Acorn Mills is part of Oak Group.</p><h2>Oak Group</h2><p>Ann Lee, CFO</p>', 'Ann Lee, CFO'], ['<h2>Our clients</h2><p>Ann Lee, CFO</p>', 'Ann Lee, CFO']]) assert.equal(one(html, q).people.length, 0, html);
 });
+test('on a speakers page, the next card\'s name does not run into our company name', () => {
+  const S = 'https://forum.example/speakers'; const r = run([[S, '<h1>Forum</h1><h3>Ann Lee</h3><p>Head of Procurement</p><p>Acorn Mills</p><h3>Mina Holloway</h3><p>General Counsel</p><p>Birch Stores</p><h3>Dario Penn</h3><p>CTO</p><p>Acorn Mills</p>']],
+    [['Ann Lee', 'Head of Procurement', S, 'Ann Lee Head of Procurement Acorn Mills'], ['Dario Penn', 'CTO', S, 'Dario Penn CTO Acorn Mills']]);
+  assert.deepEqual(r.people.map((p) => p.name).sort(), ['Ann Lee', 'Dario Penn'], JSON.stringify(r.refusals));
+});

@@ -124,8 +124,10 @@ export function employerAt(page, at, titleEnd, company, related, names, also = [
   // On anyone else's page the company has to stand next to the person, under its own name and not a longer one.
   const from = Math.min(at.start, blockAt(page, at.start) >= 0 ? page.blocks[blockAt(page, at.start)].start : at.start);
   const prior = names.flatMap((n) => findAll(page.flat, n)).filter((x) => x.end <= at.start && x.end > from).reduce((a, x) => Math.max(a, x.end), from);
-  const beside = page.flat.slice(prior, Math.min(at.end + 120, next)); const ours = (t) => company.alone(t, names) || also.some((n) => findAll(t, n).length);
-  if (ours(beside) || ours(sentence) || over.some(ours)) return { ours: true };
+  const until = Math.min(at.end + 120, next); const ours = (t) => company.alone(t, names) || also.some((n) => findAll(t, n).length);
+  // Line by line: run together, "Kestrel Payments" and the next card's "Mina Holloway" would read as one longer company name.
+  const beside = page.blocks.filter((b) => b.end > prior && b.start < until).map((b) => page.flat.slice(Math.max(b.start, prior), Math.min(b.end, until)));
+  if (beside.some(ours) || ours(sentence) || over.some(ours)) return { ours: true };
   // A filing or a story about this company names it once, at the top. Then a title with no other employer after it is ours.
   const about = ours(page.title) || page.blocks.slice(0, 2).some((b) => ours(b.text));
   if (about && !related.length && !new RegExp(`^, ${CAP}`, 'u').test(line)) return { ours: true };
