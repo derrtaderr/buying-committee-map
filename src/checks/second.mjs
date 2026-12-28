@@ -11,9 +11,19 @@ import { titleKey } from '../roles/titles.mjs';
 
 export const EMPLOYERS = ['this_company', 'another_company', 'related_company', 'unclear'];
 export const TENURE = ['yes', 'leaving', 'left', 'unclear'];
-/** The same title, or one person's two top jobs with ours among them: "Board Chair & CEO" holds "Chief Executive Officer". Only for chiefs, so a cut title never passes. */
+/**
+ * The same title, or one person's two jobs with ours among them: "Board Chair & CEO" holds "Chief Executive Officer", and
+ * "Chief Legal Officer and Corporate Secretary" holds "Chief Legal Officer". Only for chiefs, and everything left over has to be
+ * a job of its own: "Chief Revenue Officer, EMEA" is a smaller job than "Chief Revenue Officer", so it is refused.
+ */
 const TOP = /^chief [a-z ]+ officer$/; const NOT_THEIRS = /\b(?:assistant|office of|deputy|vice|interim|acting|former|advis\w+|staff|to the)\b/i;
-const sameJob = (read, claimed) => { const want = titleKey(claimed); return titleKey(read) === want || (TOP.test(want) && !NOT_THEIRS.test(read) && read.split(/ ?& ?| and |\/|, /).some((x) => titleKey(x) === want)); };
+const A_JOB = /\b(?:officer|secretary|treasurer|president|chair(?:man|woman|person)?|counsel|(?:co-?)?founder|director|c[a-z]o)$/i;
+function sameJob(read, claimed) {
+  const want = titleKey(claimed); if (titleKey(read) === want) return true; if (!TOP.test(want) || NOT_THEIRS.test(read)) return false;
+  const parts = read.split(/ ?& ?| and |\/|, /).map((x) => x.trim()).filter(Boolean);
+  for (let a = 0; a < parts.length; a++) for (let b = a + 1; b <= parts.length; b++) if (titleKey(parts.slice(a, b).join(' ')) === want && [...parts.slice(0, a), ...parts.slice(b)].every((x) => A_JOB.test(x))) return true;
+  return false;
+}
 const MAX_CHARS = 20_000; const LONG = 700;
 
 /** Every place the pages mention this person, newest page first. `cut` is true when there was too much to send. */

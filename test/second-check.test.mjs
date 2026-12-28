@@ -88,3 +88,10 @@ test('two jobs in one title hold the one that was claimed, for chiefs only', () 
   for (const t of ['Assistant to the Chair and CFO', 'Deputy CFO', 'Interim CFO', 'Chair and Former CFO']) refused(/different title/, said(t), ann(), [pg(t)]);
   refused(/different title/, [yes({ title: 'Vice President, Fleet', title_quote: 'Ann Lee Vice President, Fleet' })], ann({ title: 'Vice President' }), [pg('Vice President, Fleet')]);
 });
+// 2026-12-27, a real company: the legal chief was lost because one page added "and Corporate Secretary".
+test('a second job added to the same title is still that title; a region or a division makes it a smaller job', () => {
+  const pg = (t) => page('https://acorn.example/board', `<title>Acorn Mills</title><h1>Acorn Mills</h1><p>Ann Lee</p><p>${t}</p>`); const said = (t) => [yes({ title: t, title_quote: `Ann Lee ${t}`, now_quote: `Ann Lee ${t}` })];
+  const both = 'Chief Administrative and Legal Officer'; assert.equal(status(said(`${both} and Corporate Secretary`), ann({ title: both }), [pg(`${both} and Corporate Secretary`)]).title, both);
+  for (const t of ['Chief Revenue Officer, EMEA', 'Chief Revenue Officer, Fleet Division', 'Chief Revenue Officer and President, EMEA']) refused(/different title/, said(t), ann({ title: 'Chief Revenue Officer' }), [pg(t)]);
+  refused(/different title/, said(both), ann({ title: 'Chief Legal Officer' }), [pg(both)]);
+});
