@@ -11,6 +11,9 @@ import { titleKey } from '../roles/titles.mjs';
 
 export const EMPLOYERS = ['this_company', 'another_company', 'related_company', 'unclear'];
 export const TENURE = ['yes', 'leaving', 'left', 'unclear'];
+/** The same title, or one person's two top jobs with ours among them: "Board Chair & CEO" holds "Chief Executive Officer". Only for chiefs, so a cut title never passes. */
+const TOP = /^chief [a-z ]+ officer$/; const NOT_THEIRS = /\b(?:assistant|office of|deputy|vice|interim|acting|former|advis\w+|staff|to the)\b/i;
+const sameJob = (read, claimed) => { const want = titleKey(claimed); return titleKey(read) === want || (TOP.test(want) && !NOT_THEIRS.test(read) && read.split(/ ?& ?| and |\/|, /).some((x) => titleKey(x) === want)); };
 const MAX_CHARS = 20_000; const LONG = 700;
 
 /** Every place the pages mention this person, newest page first. `cut` is true when there was too much to send. */
@@ -48,7 +51,7 @@ export function applySecond({ asked, answers, company, today }) {
     if (!EMPLOYERS.includes(a.employer)) return no('the second check did not answer in the agreed form');
 
     const title = tidy(a.title).replace(/[,.;:]+$/, ''); const proof = tidy(a.title_quote);
-    if (!title || titleKey(title) !== titleKey(person.title)) return no(title ? `the second check read a different title: ${title}` : 'the second check found no title for them');
+    if (!title || !sameJob(title, person.title)) return no(title ? `the second check read a different title: ${title}` : 'the second check found no title for them');
     if (!where(proof)) return no('the words the second check gave for the title are not on the pages');
     if (!person.variants.some((v) => findAll(proof, v).length) || !(findAll(proof, title).length || findAll(proof, person.title).length)) return no('the words the second check gave do not hold both the name and the title');
 

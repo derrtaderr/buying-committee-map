@@ -82,3 +82,9 @@ test('the heading of the next section is not sent as part of a person\'s card', 
 test('a title in the same size of heading as the name is still sent', () => {
   const pg = page('https://acorn.example/lead', '<h1>Leadership</h1><h3>Ann Lee</h3><h3>CFO</h3>'); assert.match(passagesFor(ann(), [pg]).passages[0].text, /CFO/);
 });
+test('two jobs in one title hold the one that was claimed, for chiefs only', () => {
+  const pg = (t) => page('https://acorn.example/board', `<title>Acorn Mills</title><h1>Acorn Mills</h1><p>Ann Lee</p><p>${t}</p>`); const said = (t) => [yes({ title: t, title_quote: `Ann Lee ${t}`, now_quote: `Ann Lee ${t}` })];
+  assert.equal(status(said('Board Chair & CFO'), ann(), [pg('Board Chair & CFO')]).title, 'CFO');
+  for (const t of ['Assistant to the Chair and CFO', 'Deputy CFO', 'Interim CFO', 'Chair and Former CFO']) refused(/different title/, said(t), ann(), [pg(t)]);
+  refused(/different title/, [yes({ title: 'Vice President, Fleet', title_quote: 'Ann Lee Vice President, Fleet' })], ann({ title: 'Vice President' }), [pg('Vice President, Fleet')]);
+});
