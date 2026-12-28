@@ -69,3 +69,10 @@ test('a revenue officer leads sales with or without the word chief; a compliance
   for (const t of ['Compliance Officer', 'Security Officer', 'Marketing Officer']) assert.equal(readTitle(t, rules).rank, 1, t);
   assert.deepEqual(assignRoles([P('ann', 'Interim Global Revenue Officer')], { decides: ['sales'], runs: ['revops', 'sales'], uses: ['sales'], stops: [] }, rules).roles.map((r) => r.role), ['decides']);
 });
+// 2026-12-27, ten real companies: once their operations people were found, the sales chiefs lost the decision to them.
+test('the sales chief decides over a revenue operations lead, who runs it; without a chief the lead still decides', () => {
+  const plan = { decides: ['revops', 'sales'], runs: ['revops', 'sales'], uses: ['sales', 'revops'], stops: [] }; const parts = (l) => Object.fromEntries(['decides', 'runs'].map((k) => [k, assignRoles(l, plan, rules).roles.filter((r) => r.role === k).map((r) => r.personId)]));
+  const cro = P('cro', 'Chief Revenue Officer'); const svp = P('svp', 'SVP, Revenue Operations'); const mgr = P('mgr', 'Manager, Revenue Operations');
+  assert.deepEqual(parts([cro, svp, mgr]), { decides: ['cro'], runs: ['svp'] }); assert.deepEqual(parts([cro, mgr]), { decides: ['cro'], runs: ['mgr'] });
+  assert.deepEqual(parts([svp, mgr]).decides, ['svp']); assert.deepEqual(parts([P('vp', 'VP of Sales'), svp]).decides, ['svp']);
+});

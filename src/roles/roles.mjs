@@ -41,6 +41,11 @@ export function assignRoles(people, offer, rules) {
   // it and nobody is put down as the one who decides: a later department is not pulled in to fill the seat.
   let deciders = []; let runner = [];
   for (const d of plan.decides) { const l = inside([d], 2).filter((x) => !oneRegion(x)); if (!l.length) continue; const t = top(l); if (t[0].rank >= 4) deciders = t; else runner = t; break; }
+  // Revenue operations works for the sales chief. When both could buy it, the chief decides and the operations lead runs it.
+  if (plan.decides[0] === 'revops' && plan.decides.includes('sales')) {
+    const chiefs = inside(['sales'], 7); const lead = inside(['revops'], 2, 6).filter((x) => !oneRegion(x));
+    if (chiefs.length && !deciders.some((x) => x.rank >= 7 && x.dept === 'revops')) { deciders = top(chiefs); if (lead.length) runner = top(lead); }
+  }
   for (const x of deciders) add(x, 'decides', `leads ${team(x.dept)}, whose budget this would likely come from${because}`);
   if (!runner.length) for (const d of plan.runs) { const l = inside([d], 2, 5).filter((x) => !deciders.includes(x) && !oneRegion(x)); if (l.length) { runner = top(l); break; } }
   for (const x of runner) add(x, 'runs', `${x.rank >= 4 ? 'leads' : 'works as a lead in'} ${team(x.dept)}, the team that would likely own this${because}`);
