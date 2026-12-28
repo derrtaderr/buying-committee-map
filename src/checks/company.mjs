@@ -10,6 +10,8 @@ const words = (s) => tidy(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').t
 const legal = (s) => { let w = words(s); if (w[0] === 'the') w = w.slice(1); while (w.length > 1 && LEGAL.has(w.at(-1))) w.pop(); return w; };
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 export const CAP = "(?:\\p{Lu}|\\d+\\p{Lu})[\\p{L}\\p{N}&'.-]*(?: (?:(?:of|and|&|the|de) )?\\p{Lu}[\\p{L}\\p{N}&'-]*){0,4}";
+// Words a contract or a filing uses for the parties: "the Company" is whoever the filing is about, never another business.
+const PARTY = /^(?:the )?(?:company|corporation|registrant|issuer|purchaser|buyer|seller|employer|employee|subsidiar(?:y|ies)|affiliated?|holder|investor|parent|agreement|shares?|partnership)s?(?: group)?$/i;
 const trimEnd = (s) => s.replace(/(?:'s|[.'])+$/, '').trim();
 
 export function cleanDomain(s) {
@@ -44,7 +46,7 @@ export function makeCompany(name, domain) {
 /** Companies these pages tie to ours: the parent, sisters, and anything that shares our first word. */
 export function relatedCompanies(pages, company, names = []) {
   const found = new Map(); const people = new Set(names.map((n) => tidy(n)));
-  const add = (s) => { const n = trimEnd(tidy(s)); if (n && legal(n).length && !company.is(n) && !company.in(n) && n.length < 60 && !NOT_A_COMPANY.test(n) && !people.has(n)) found.set(legal(n).join(' '), n); };
+  const add = (s) => { const n = trimEnd(tidy(s)); if (n && legal(n).length && !company.is(n) && !company.in(n) && n.length < 60 && !NOT_A_COMPANY.test(n) && !PARTY.test(n) && !people.has(n)) found.set(legal(n).join(' '), n); };
   const REL = '(?:(?:parent|holding|sister|affiliated) (?:company|firm|business)|parent)';
   const ours = esc(company.bare); const first = esc(company.bare.split(' ')[0]);
   const list = [
@@ -82,7 +84,7 @@ export function employerAt(page, at, titleEnd, company, related, names, also = [
   const whose = (raw) => {
     const t = trimEnd(raw.replace(/^the /i, '')); if (also.some((n) => legal(n).join(' ') === legal(t).join(' '))) return 'ours';
     if (company.longerName(t, names)) return company.longerName(t, names); if (company.in(t) || company.is(t)) return 'ours';
-    return PLACE.test(t) || TITLE_WORD.test(t.split(' ')[0]) || NOT_A_COMPANY.test(t) || [self, ...names].some((n) => n && findAll(t, n).length) ? '' : t;
+    return PLACE.test(t) || TITLE_WORD.test(t.split(' ')[0]) || NOT_A_COMPANY.test(t) || PARTY.test(t) || [self, ...names].some((n) => n && findAll(t, n).length) ? '' : t;
   };
   // The rest of the line the title is on.
   const line = page.flat.slice(titleEnd, Math.min(block.end, next, titleEnd + 140)).split(/[;!?]|\.(?= |$)/)[0];
@@ -130,6 +132,7 @@ export function employerAt(page, at, titleEnd, company, related, names, also = [
   if (beside.some(ours) || ours(sentence) || over.some(ours)) return { ours: true };
   // A filing or a story about this company names it once, at the top. Then a title with no other employer after it is ours.
   const about = ours(page.title) || page.blocks.slice(0, 2).some((b) => ours(b.text));
+  if (about && /^,? (?:of|at|for) the Company\b/.test(line)) return { ours: true };
   if (about && !related.length && !new RegExp(`^, ${CAP}`, 'u').test(line)) return { ours: true };
   return no(`the page does not say they work at ${company.name}`);
 }

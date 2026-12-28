@@ -95,3 +95,7 @@ test('leaving to run a team somewhere else is still leaving', () => {
   for (const s of ['Ann Lee of Acorn Mills has joined as Head of Growth Markets at Birch Foods.', 'Ann Lee of Acorn Mills was named CEO of Birch Foods.', 'Ann Lee of Acorn Mills has joined Birch Foods as VP of Sales.', 'Ann Lee, formerly CFO of Acorn Mills, is now Director of Growth Markets.'])
     assert.equal(run([[T, '<p>Ann Lee, CFO</p>'], [N, `<p>November 5, 2026</p><p>${s}</p>`]], [['Ann Lee', 'CFO', T, 'Ann Lee, CFO']]).people[0].status, 'left', s);
 });
+test('"the Company" in a filing is not another business', () => {
+  const F = 'https://filings.example/10k'; const filing = '<title>Acorn Mills annual report</title><p>December 1, 2026</p><p>Acorn Mills and its subsidiaries (the Company) sold a unit of the Company. Ray Poe is a member of the Company.</p>';
+  const r = run([[F, `${filing}<p>Ann Lee, Chief Executive Officer of the Company</p>`]], [['Ann Lee', 'Chief Executive Officer', F, 'Ann Lee, Chief Executive Officer']]); assert.equal(r.people.length, 1, JSON.stringify(r.refusals)); assert.ok(!r.related.includes('Company'));
+});
