@@ -1,13 +1,36 @@
 // Who likely plays which part, and who likely reports to whom. Both come from titles, and both leave a blank when titles do not say.
 import { ROLES, ROLE_IDS } from '../account-file.mjs';
 import { fromWords } from './offer.mjs';
-import { isRegional, readTitle } from './titles.mjs';
+import { isRegional, readTitle, titleKey } from './titles.mjs';
+
+const day = (s) => String(s.publishedAt ?? s.fetchedAt ?? '').slice(0, 10);
+const newest = (p) => (p.sources ?? []).map(day).sort().at(-1) ?? '';
+/** Known only from pages more than a year older than this run. */
+function oldOnly(people) {
+  const run = people.flatMap((p) => p.sources ?? []).map((s) => String(s.fetchedAt ?? '').slice(0, 10)).sort().at(-1); if (!run) return () => false;
+  const line = `${Number(run.slice(0, 4)) - 1}${run.slice(4)}`; return (p) => p.status === 'check' && !!newest(p) && newest(p) < line;
+}
+/**
+ * An old page's CFO comes off the list when a current page names today's CFO. Only for jobs one person holds: a chief of something. Presidents and managing directors can be many.
+ * `keep` holds the ids a rep already has on the map; those stay, marked.
+ */
+export function replaced(people, rules, keep = new Set()) {
+  const old = oldOnly(people); const refusals = [];
+  const kept = people.filter((p) => {
+    if (!old(p) || keep.has(p.id) || ![7, 9].includes(readTitle(p.title, rules).rank) || isRegional(p.title, rules)) return true;
+    const now = people.find((q) => q !== p && q.status === 'current' && titleKey(q.title) === titleKey(p.title)); if (!now) return true;
+    refusals.push({ text: `${p.name}, ${p.title}`, reason: `only an old page names them (${newest(p)}), and ${now.name} has that job now` }); return false;
+  });
+  return { people: kept, refusals };
+}
 
 /** @param offer a plan from offer.mjs, or the text of what is being sold, read with the words in the config */
 export function assignRoles(people, offer, rules) {
   const plan = typeof offer === 'string' ? fromWords(offer, rules) : offer; const roles = [];
   const team = (id) => rules.departments.find((d) => d.id === id).name.replace(/^(?!IT)./, (c) => c.toLowerCase());
   const here = people.filter((p) => p.status !== 'left').map((p) => ({ p, ...readTitle(p.title, rules) })).filter((x) => x.rank > 0);
+  // Someone known only from an old page gives way to someone current, as senior or more, in the same department.
+  const old = oldOnly(people); for (let i = here.length - 1; i >= 0; i--) { const x = here[i]; if (x.dept && old(x.p) && here.some((y) => y.p.status === 'current' && y.dept === x.dept && y.rank >= x.rank)) here.splice(i, 1); }
   const because = plan.why ? `. Why that team: ${plan.why}` : '';
   const add = (x, role, why) => { if (!roles.some((r) => r.personId === x.p.id && r.role === role)) roles.push({ personId: x.p.id, role, why }); };
   const top = (list) => { const m = Math.max(...list.map((x) => x.rank)); return list.filter((x) => x.rank === m); };

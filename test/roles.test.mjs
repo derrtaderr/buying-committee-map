@@ -4,7 +4,7 @@ import { writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadRules, readTitle, titleKey } from '../src/roles/titles.mjs';
-import { assignRoles, guessReports } from '../src/roles/roles.mjs';
+import { assignRoles, guessReports, replaced } from '../src/roles/roles.mjs';
 import { fromWords } from '../src/roles/offer.mjs';
 const rules = loadRules(); const P = (id, title, status = 'current') => ({ id, name: id, title, status });
 for (const [t, rank, dept] of [
@@ -30,4 +30,27 @@ test('nobody at the normal level leaves the part empty', () => {
   const parts = (list, sell = 'expense tools') => assignRoles(list, sell, rules).roles.map((r) => `${r.personId}:${r.role}`);
   assert.deepEqual(parts([P('c', 'Controller')]), ['c:runs']); assert.deepEqual(parts([P('d', 'HR Director'), P('e', 'Director of Talent'), P('h', 'Head of People')], 'payroll').filter((x) => x.endsWith('uses')), []);
   assert.deepEqual(parts([P('m', 'CEO, Canada')]), []); assert.deepEqual(parts([P('f', 'Finance Director'), P('p', 'Chief People Officer')], 'payroll').sort(), ['f:signs', 'p:decides']);
+});
+
+// 2026-12-27, the first real company: three finance chiefs, two of them from pages years old.
+const at = (d, own = false) => [{ kind: 'page', url: 'https://x.example/p', quote: 'q', fetchedAt: '2026-12-27T09:00:00Z', ...(own ? {} : { publishedAt: d }) }];
+const who = (id, title, status, sources) => ({ id, name: id, title, status, sources });
+test('someone known only from an old page gives way to someone current in the same department', () => {
+  const people = [who('new-cfo', 'Chief Financial Officer', 'current', at('', true)), who('old-cfo', 'Chief Financial Officer', 'check', at('2019-05-29')), who('new-cco', 'Chief Commercial Officer', 'current', at('', true)), who('old-cro', 'Chief Revenue Officer', 'check', at('2023-08-02'))];
+  const plan = { decides: ['sales'], runs: ['sales'], uses: [], stops: [] }; const { roles } = assignRoles(people, plan, loadRules()); const has = (r) => roles.filter((x) => x.role === r).map((x) => x.personId);
+  assert.deepEqual(has('signs'), ['new-cfo']); assert.deepEqual(has('decides'), ['new-cco']);
+});
+test('with nobody current in the job, the old name still fills it, and stays marked', () => {
+  const { roles } = assignRoles([who('old-cfo', 'Chief Financial Officer', 'check', at('2019-05-29')), who('ceo', 'Chief Executive Officer', 'current', at('', true))], { decides: [], runs: [], uses: [], stops: [] }, loadRules());
+  assert.deepEqual(roles.filter((r) => r.role === 'signs').map((r) => r.personId), ['old-cfo']);
+});
+test('a "check" with a recent source keeps its part', () => {
+  const { roles } = assignRoles([who('a', 'Chief Financial Officer', 'current', at('', true)), who('b', 'Chief Financial Officer', 'check', at('2026-11-02'))], { decides: [], runs: [], uses: [], stops: [] }, loadRules());
+  assert.equal(roles.filter((r) => r.role === 'signs').length, 2);
+});
+test('an old name whose exact job has a current holder comes off the list, with the reason', () => {
+  const people = [who('new-cfo', 'CFO', 'current', at('', true)), who('old-cfo', 'Chief Financial Officer', 'check', at('2019-05-29')), who('old-vp', 'VP of Sales', 'check', at('2023-01-01')), who('new-vp', 'VP of Sales', 'current', at('', true)), who('left-cfo', 'CFO', 'left', at('2019-01-01'))];
+  const r = replaced(people, loadRules()); assert.deepEqual(r.people.map((p) => p.id), ['new-cfo', 'old-vp', 'new-vp', 'left-cfo']); // a company can have several VPs of Sales
+  assert.match(r.refusals[0].reason, /2019-05-29/); assert.match(r.refusals[0].reason, /new-cfo/);
+  assert.equal(replaced(people, loadRules(), new Set(['old-cfo'])).people.length, 5, 'someone the rep already has on the map stays');
 });

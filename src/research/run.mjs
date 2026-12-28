@@ -5,7 +5,7 @@ import { checkPeople } from '../checks/people.mjs';
 import { checkReports } from '../checks/reports.mjs';
 import { applySecond, passagesFor } from '../checks/second.mjs';
 import { askTeams, fromWords } from '../roles/offer.mjs';
-import { assignRoles, guessReports } from '../roles/roles.mjs';
+import { assignRoles, guessReports, replaced } from '../roles/roles.mjs';
 import { readTitle } from '../roles/titles.mjs';
 import { readRecord } from './apollo.mjs';
 import { LimitReached } from './budget.mjs';
@@ -76,7 +76,7 @@ export async function research({ name, domain, selling, provider, apollo = null,
   const rank = (p) => readTitle(p.title, rules).rank; const parts = new Set(assignRoles(checked.people, plan, rules).roles.map((r) => r.personId));
   const sorted = [...checked.people].sort((a, b) => Number(parts.has(b.id)) - Number(parts.has(a.id)) || rank(b) - rank(a) || a.name.localeCompare(b.name));
   // 6. A second model, one that never sees the first one's answer, has to agree about everyone who came from a page.
-  const people = []; const refused = []; const queue = [...sorted];
+  let people = []; const refused = []; const queue = [...sorted];
   while (queue.length && people.length < maxPeople) {
     const group = []; let chars = 0; let room = maxPeople - people.length;
     while (queue.length && room > 0 && group.length < SECOND_PEOPLE) {
@@ -94,6 +94,8 @@ export async function research({ name, domain, selling, provider, apollo = null,
   }
   const cut = queue;
   for (const p of cut) note(`left out, because the list stops at ${maxPeople} people`, `${p.name}, ${p.title}`);
+  // 7. Old names whose job a current person holds. After the second check, so the person who replaced them is checked too.
+  const now2 = replaced(people, rules, new Set((previous?.people ?? []).map((p) => p.id))); people = now2.people; refused.push(...now2.refusals);
   const kept = new Set(people.map((p) => p.id));
   const sourced = checkReports({ proposals: said.reports, pages, lookup: (n) => checked.lookup(n).filter((p) => kept.has(p.id)), company, today });
   const guesses = guessReports(people, rules, new Set(sourced.lines.map((l) => l.personId)));
