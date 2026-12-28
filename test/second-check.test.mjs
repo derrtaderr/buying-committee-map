@@ -67,3 +67,11 @@ test('the worst a hostile page can do: add a person whose name and title are pri
 test('and a hostile page can print false news of a departure, which is shown with its link', async () => {
   const E = 'https://evil.example/acorn'; const a = await run({ [E]: '<p>December 1, 2026</p><p>Ann Lee has left Acorn Mills.</p>' }, { propose: async () => ({ people: real, reports: [] }), verify: agree }); const p = a.people.find((x) => x.id === 'ann-lee'); assert.equal(p.status, 'left'); assert.equal(p.sources[0].url, E);
 });
+
+// 2026-12-27, the first run with real models. The passage shows headings joined as "Team < Company", and the model copied the join.
+test('headings copied joined, the way the passage shows them, are proof; a made-up join is not', () => {
+  const pg = page('https://acorn.example/company', '<title>Company</title><h1>Acorn Mills</h1><h2>Executives</h2><p>Ann Lee</p><p>CFO</p><h2>Directors</h2><p>Ray Poe</p><p>Independent Director</p>');
+  assert.equal(status([yes({ employer_quote: 'Executives < Acorn Mills' })], ann(), [pg]).status, 'current');
+  refused(/employer.*not on the pages/, [yes({ employer_quote: 'Executives < Birch Foods' })], ann(), [pg]);
+  refused(/employer.*not on the pages/, [yes({ employer_quote: 'Directors < Acorn Mills' })], ann(), [pg]);
+});

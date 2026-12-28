@@ -40,7 +40,8 @@ export function applySecond({ asked, answers, company, today }) {
   asked.forEach(({ person, passages, cut }, i) => {
     const no = (reason) => refusals.push({ text: `${person.name}, ${person.title}`, reason }); const mine = list.filter((a) => a.person === i + 1);
     if (!mine.length) return no('the second check did not answer about them'); if (mine.length > 1) return no('the second check gave two answers about them');
-    const a = mine[0]; const where = (q) => { const t = tidy(q); return t ? passages.find((p) => [p.text, p.page_title, ...p.headings].some((x) => findAll(tidy(x), t).length)) : null; };
+    const a = mine[0]; // The passage shows headings joined as "Team < Company", so a quote may be that join. Then it has to be the join of one passage, word for word.
+    const where = (q) => { const t = tidy(q); return t ? passages.find((p) => [p.text, p.page_title, ...p.headings, p.headings.join(' < ')].some((x) => findAll(tidy(x), t).length)) : null; };
     if (!EMPLOYERS.includes(a.employer)) return no('the second check did not answer in the agreed form');
 
     const title = tidy(a.title).replace(/[,.;:]+$/, ''); const proof = tidy(a.title_quote);
