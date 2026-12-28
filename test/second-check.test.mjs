@@ -75,3 +75,10 @@ test('headings copied joined, the way the passage shows them, are proof; a made-
   refused(/employer.*not on the pages/, [yes({ employer_quote: 'Executives < Birch Foods' })], ann(), [pg]);
   refused(/employer.*not on the pages/, [yes({ employer_quote: 'Directors < Acorn Mills' })], ann(), [pg]);
 });
+test('the heading of the next section is not sent as part of a person\'s card', () => {
+  const pg = page('https://acorn.example/lead', '<title>Leadership | Acorn Mills</title><h1>Leadership</h1><h3>Ann Lee</h3><h4>CFO</h4><h2>Acorn Mills Nordic</h2><h3>Liv Dahl</h3><h4>CFO</h4>');
+  const { passages } = passagesFor(ann(), [pg]); assert.match(passages[0].text, /CFO/); assert.doesNotMatch(passages[0].text, /Nordic|Liv/);
+});
+test('a title in the same size of heading as the name is still sent', () => {
+  const pg = page('https://acorn.example/lead', '<h1>Leadership</h1><h3>Ann Lee</h3><h3>CFO</h3>'); assert.match(passagesFor(ann(), [pg]).passages[0].text, /CFO/);
+});

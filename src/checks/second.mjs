@@ -22,7 +22,10 @@ export function passagesFor(person, pages) {
     page.blocks.forEach((b, i) => {
       const inside = spots.filter((s) => s.start >= b.start && s.start < b.end); if (!inside.length) return;
       // The line before and the two after belong to the same card or the same story.
-      for (const j of [i - 1, i + 1, i + 2]) if (page.blocks[j] && !take.has(j)) take.set(j, page.blocks[j].text.slice(0, 300));
+      // A bigger heading below starts the next section: "Acorn Mills Nordic" under the last card is not that person's employer.
+      const over = b.level || (page.blocks.slice(0, i).findLast((x) => x.level)?.level ?? 0) + 1;
+      const ends = [i + 1, i + 2].find((j) => page.blocks[j]?.level && page.blocks[j].level < over) ?? Infinity;
+      for (const j of [i - 1, i + 1, i + 2]) if (page.blocks[j] && j < ends && !take.has(j)) take.set(j, page.blocks[j].text.slice(0, 300));
       if (b.text.length <= LONG) { take.set(i, b.text); return; }
       const list = sentences(b.text); const near = new Set(); list.forEach((s, n) => { if (inside.some((x) => x.start - b.start >= s.start && x.start - b.start < s.end)) for (const k of [n - 1, n, n + 1, n + 2]) near.add(k); });
       take.set(i, list.filter((_, n) => near.has(n)).map((s) => s.text).join(' '));
